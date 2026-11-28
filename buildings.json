@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-28T14:10:45.812777+00:00",
+ "checked_at": "2026-11-28T18:09:07.159167+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -22,7 +22,7 @@
    "landlord": "Related",
    "page": "https://www.relatedrentals.com/search?city%5B%5D=New%20York%20City&property%5B%5D=The%20Westminster",
    "ok": true,
-   "units_listed": 7,
+   "units_listed": 6,
    "matches": 0
   },
   {
@@ -102,8 +102,8 @@
    "landlord": "Brodsky",
    "page": "https://www.brodsky.com/rentals/chelsea/208-west-23rd-street",
    "ok": true,
-   "units_listed": 2,
-   "matches": 2
+   "units_listed": 1,
+   "matches": 1
   },
   {
    "building": "507 West Chelsea",
@@ -578,25 +578,6 @@
    "building": "The Carteret",
    "landlord": "Brodsky",
    "address": "208 West 23rd Street",
-   "unit": "214",
-   "beds": 0,
-   "baths": null,
-   "sqft": null,
-   "floor": null,
-   "rent": 3395,
-   "rent_note": "$1,000 Reduced Security Deposit for Qualified Applicants",
-   "available": null,
-   "available_now": true,
-   "url": "https://www.brodsky.com/rentals/chelsea/208-west-23rd-street/208-west-23rd-street-apartment-214",
-   "walk_min": 10,
-   "area": "Chelsea",
-   "first_seen": "2026-11-25",
-   "found_at": "2026-11-25T14:12:32.923489+00:00"
-  },
-  {
-   "building": "The Carteret",
-   "landlord": "Brodsky",
-   "address": "208 West 23rd Street",
    "unit": "1402",
    "beds": 0,
    "baths": null,
@@ -663,7 +644,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10064496407/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10064726321/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-25",
