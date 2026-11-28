@@ -1,6 +1,38 @@
 {
- "checked_at": "2026-11-28T14:06:51+00:00",
+ "checked_at": "2026-11-28T18:06:38+00:00",
  "listings": [
+  {
+   "path": "/building/226-west-4-street-new_york/3",
+   "url": "https://streeteasy.com/building/226-west-4-street-new_york/3",
+   "address": "226 West 4th Street #3",
+   "area": "West Village",
+   "rent": 4300,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-01",
+   "listed": "2026-11-27",
+   "walk_min": 12,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Central ac",
+    "View",
+    "Furnished",
+    "Hardwood floors",
+    "Private outdoor space",
+    "Doorman"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/fa6f5fca61a3f377632f71e691c430e2-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-11-28",
+   "found_at": "2026-11-28T18:08:57+00:00"
+  },
   {
    "path": "/building/ten23-500-west-23rd-street-new_york/09b",
    "url": "https://streeteasy.com/building/ten23-500-west-23rd-street-new_york/09b",
@@ -1026,8 +1058,8 @@
    "url": "https://streeteasy.com/building/207-west-11-street-new_york/1d",
    "address": "207 West 11th Street #1D",
    "area": "West Village",
-   "rent": 5075,
-   "prev_rent": null,
+   "rent": 5000,
+   "prev_rent": 5075,
    "beds": 1,
    "baths": 1.0,
    "sqft": null,
