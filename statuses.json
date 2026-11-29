@@ -3,11 +3,12 @@
   {
    "building": "433-west-24-street-new_york",
    "unit": "2FF",
-   "state": "tour_booked",
+   "state": "visited",
    "date": "2026-11-28",
    "time": "15:20",
    "notes": [
-    "Moved from 15:00 to 15:20"
+    "Moved from 15:00 to 15:20",
+    "Toured 11/28: top contender; a bit expensive, low natural light"
    ]
   },
   {
@@ -32,12 +33,12 @@
   {
    "building": "chelsea-tower",
    "unit": "21G",
-   "state": "visited",
+   "state": "dropped",
    "date": "2026-11-28",
-   "time": "12:15",
    "notes": [
     "$5,200, available now",
-    "Toured 11/28; Amy sent application link (heat, hot water, cooking gas included)"
+    "Toured 11/28; Amy sent application link (heat, hot water, cooking gas included)",
+    "Decided not to apply (11/28)"
    ]
   },
   {
