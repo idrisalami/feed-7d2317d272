@@ -42,7 +42,10 @@
   // Listing sites: the name shown on cards and the only host their links may point to.
   var SOURCES = {
     streeteasy: { name: "StreetEasy", host: "streeteasy.com" },
-    corcoran: { name: "Corcoran", host: "www.corcoran.com" }
+    corcoran: { name: "Corcoran", host: "www.corcoran.com" },
+    nestseekers: { name: "Nest Seekers", host: "www.nestseekers.com" },
+    craigslist: { name: "Craigslist", host: "www.craigslist.org" },
+    heller: { name: "Heller", host: "hellerorg.com" }
   };
   L.sourceInfo = function (source) {
     var s = Object.prototype.hasOwnProperty.call(SOURCES, source) ? SOURCES[source] : null;
