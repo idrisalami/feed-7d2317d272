@@ -71,7 +71,8 @@
    "date": "2026-11-29",
    "time": "14:00",
    "notes": [
-    "Request only, not confirmed"
+    "Request only, not confirmed",
+    "11/28: told Joseph unit 1R, asked for 1:30pm (2pm fallback)"
    ]
   },
   {
@@ -164,12 +165,12 @@
    "building": "251-west-26-street-new_york",
    "address": "251 West 26th Street",
    "unit": "4B",
-   "state": "tour_requested",
-   "date": "2026-11-30",
-   "time": "13:00",
+   "state": "tour_booked",
+   "date": "2026-11-29",
+   "time": "14:45",
    "notes": [
     "Requested on StreetEasy 11/26 (Mon 11/30 1:00pm or any time)",
-    "Not confirmed"
+    "Confirmed Sun 11/29 2:45pm with Gabriel (Bond) 11/28"
    ]
   },
   {
@@ -187,12 +188,13 @@
    "address": "239 9th Avenue",
    "unit": "1D",
    "state": "tour_requested",
-   "date": "2026-11-28",
-   "time": "16:10",
+   "date": "2026-11-29",
+   "time": "14:00",
    "notes": [
     "Open house slot requested on StreetEasy 11/27 (Sat 11/28 ~4:10pm)",
     "$3,795 1BR, Cooper & Cooper",
-    "Not confirmed"
+    "Not confirmed",
+    "Missed Sat 4–5pm; told Dayne 11/28 I'll come to Sun 2–3pm open house ~2pm, not confirmed"
    ]
   },
   {
