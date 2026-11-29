@@ -53,9 +53,13 @@
   {
    "address": "515 West 38th Street",
    "unit": "23J",
-   "state": "tour_booked",
+   "state": "visited",
    "date": "2026-11-29",
-   "time": "12:30"
+   "time": "12:30",
+   "notes": [
+    "Toured 11/29 12:30; leasing sent thank-you, apply link available on request",
+    "$5,100, above the $4,750 cap"
+   ]
   },
   {
    "address": "315 West 33rd Street",
@@ -67,12 +71,12 @@
   {
    "building": "225-west-23-street-new_york",
    "unit": "225-1R",
-   "state": "tour_requested",
+   "state": "dropped",
    "date": "2026-11-29",
-   "time": "14:00",
    "notes": [
     "Request only, not confirmed",
-    "11/28: told Joseph unit 1R, asked for 1:30pm (2pm fallback)"
+    "11/28: told Joseph unit 1R, asked for 1:30pm (2pm fallback)",
+    "11/29: Akelius says an application was approved, unit rented"
    ]
   },
   {
@@ -134,7 +138,8 @@
    "date": "2026-11-30",
    "notes": [
     "Requested on StreetEasy 11/26 (Sun 11/29 2:30pm or any time)",
-    "Booked Mon 11/30 12:50pm with Aleksandar Ristov (SIMPLR) via his scheduling link"
+    "Booked Mon 11/30 12:50pm with Aleksandar Ristov (SIMPLR) via his scheduling link",
+    "11/29: Aleksandar confirmed Mon 12:50pm"
    ],
    "time": "12:50"
   },
@@ -207,7 +212,8 @@
    "notes": [
     "Requested on StreetEasy 11/27 (Tue 12/1 12pm or any time)",
     "$3,695 1BR, Brown Harris Stevens",
-    "Not confirmed"
+    "Not confirmed",
+    "11/29: Geoffrey Wigdor offered Mon 11/30 2:30–3:30pm (not accepted yet)"
    ]
   },
   {
@@ -277,7 +283,8 @@
    "date": "2026-11-28",
    "notes": [
     "Tour inquiry sent on Corcoran 11/28; agent to reach out",
-    "$4,450 1BR, West Village (exact address hidden)"
+    "$4,450 1BR, West Village (exact address hidden)",
+    "11/29: Michael Turtora (Corcoran) replied, has two options in the area and price range, asks if in town this week"
    ]
   }
  ],
@@ -295,9 +302,8 @@
    "dir": "b35",
    "building": "225-west-23-street-new_york",
    "address": "225 West 23rd Street",
-   "state": "tour_requested",
-   "date": "2026-11-29",
-   "time": "14:00"
+   "state": "dropped",
+   "date": "2026-11-29"
   },
   {
    "name": "3 Eleven",
