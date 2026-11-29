@@ -131,10 +131,11 @@
    "address": "247 West 15th Street",
    "unit": "2F",
    "state": "tour_requested",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "notes": [
     "Requested on StreetEasy 11/26 (Sun 11/29 2:30pm or any time)",
-    "Not confirmed"
+    "11/28: agent (SIMPLR) offers Monday 11/30 viewings only, booked via his scheduling link",
+    "Not booked yet"
    ]
   },
   {
@@ -252,6 +253,19 @@
    "notes": [
     "Requested on StreetEasy 11/28 (Tue 12/1 12pm or any time)",
     "$3,950 1BR, Fortune Realty Management",
+    "Not confirmed"
+   ]
+  },
+  {
+   "building": "251-west-26-street-new_york",
+   "address": "251 West 26th Street",
+   "unit": "3C",
+   "state": "tour_requested",
+   "date": "2026-11-29",
+   "time": "15:30",
+   "notes": [
+    "Requested on StreetEasy 11/28 (Sun 11/29 3:30pm or any time)",
+    "$4,250 1BR, Bond New York (same agent as #4B)",
     "Not confirmed"
    ]
   }
