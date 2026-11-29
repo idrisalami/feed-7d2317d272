@@ -177,6 +177,11 @@
     var buildings = Array.isArray(statuses.buildings) ? statuses.buildings : [];
     var id = L.buildingId(rec), street = L.streetKey(rec && rec.address), u = L.listingUnit(rec);
     units.forEach(function (e) {
+      // Hidden-address listings (e.g. Corcoran) are pinned by their feed path instead.
+      if (e && e.listing) {
+        if (rec && rec.path === e.listing && !out.unit) out.unit = e;
+        return;
+      }
       if (!sameBuilding(e, id, street)) return;
       if (u && !out.unit && L.unitKey(e.unit) === u) out.unit = e;
       else if (!u || L.unitKey(e.unit) !== u) out.siblings.push(e);
