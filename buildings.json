@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-30T01:03:38.573847+00:00",
+ "checked_at": "2026-11-30T01:33:04.366173+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -7,7 +7,7 @@
    "page": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line",
    "ok": true,
    "units_listed": 20,
-   "matches": 0
+   "matches": 6
   },
   {
    "building": "21 Chelsea",
@@ -39,7 +39,7 @@
    "page": "https://www.stonehengenyc.com/apartments",
    "ok": true,
    "units_listed": 2,
-   "matches": 0
+   "matches": 1
   },
   {
    "building": "Stonehenge Gardens",
@@ -95,7 +95,7 @@
    "page": "https://www.brodsky.com/rentals/chelsea/208-west-23rd-street",
    "ok": true,
    "units_listed": 1,
-   "matches": 0
+   "matches": 1
   },
   {
    "building": "507 West Chelsea",
@@ -103,7 +103,7 @@
    "page": "https://engine.bklyngold.com/wp-json/lzn/v1/building_group_availabilities?building_group=Kadima%20Tenth%20Ave%20LLC",
    "ok": true,
    "units_listed": 4,
-   "matches": 0
+   "matches": 2
   },
   {
    "building": "Casa: 155 West 21 Street",
@@ -127,7 +127,7 @@
    "page": "https://inventory.g5marketingcloud.com/graphql",
    "ok": true,
    "units_listed": 2,
-   "matches": 0
+   "matches": 1
   },
   {
    "building": "433 West 21st Street",
@@ -143,7 +143,7 @@
    "page": "https://www.brodsky.com/rentals/west-village/140-waverly-place",
    "ok": true,
    "units_listed": 1,
-   "matches": 0
+   "matches": 1
   },
   {
    "building": "24 Fifth Avenue",
@@ -151,7 +151,7 @@
    "page": "https://www.brodsky.com/rentals/greenwich-village/24-fifth-avenue",
    "ok": true,
    "units_listed": 1,
-   "matches": 0
+   "matches": 1
   },
   {
    "building": "Chelsea Centro",
@@ -183,8 +183,275 @@
    "page": "https://theolivianyc.com/availabilities/",
    "ok": true,
    "units_listed": 2,
-   "matches": 0
+   "matches": 1
   }
  ],
- "units": []
+ "units": [
+  {
+   "building": "AVA High Line",
+   "landlord": "AvalonBay",
+   "address": "525 West 28th Street",
+   "unit": "461",
+   "beds": 0,
+   "baths": 1,
+   "sqft": 522,
+   "floor": 4,
+   "rent": 4583,
+   "rent_note": "incl. required monthly fees · 12-month lease",
+   "available": "2026-12-16",
+   "available_now": false,
+   "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-461",
+   "walk_min": 22,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "AVA High Line",
+   "landlord": "AvalonBay",
+   "address": "525 West 28th Street",
+   "unit": "162",
+   "beds": 0,
+   "baths": 1,
+   "sqft": 525,
+   "floor": 1,
+   "rent": 4593,
+   "rent_note": "incl. required monthly fees · 12-month lease",
+   "available": null,
+   "available_now": true,
+   "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-162",
+   "walk_min": 22,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "AVA High Line",
+   "landlord": "AvalonBay",
+   "address": "525 West 28th Street",
+   "unit": "442",
+   "beds": 0,
+   "baths": 1,
+   "sqft": 520,
+   "floor": 4,
+   "rent": 4593,
+   "rent_note": "incl. required monthly fees · 12-month lease",
+   "available": "2027-01-01",
+   "available_now": false,
+   "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-442",
+   "walk_min": 22,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "AVA High Line",
+   "landlord": "AvalonBay",
+   "address": "525 West 28th Street",
+   "unit": "857",
+   "beds": 0,
+   "baths": 1,
+   "sqft": 587,
+   "floor": 8,
+   "rent": 4604,
+   "rent_note": "incl. required monthly fees · 12-month lease",
+   "available": null,
+   "available_now": true,
+   "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-857",
+   "walk_min": 22,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "AVA High Line",
+   "landlord": "AvalonBay",
+   "address": "525 West 28th Street",
+   "unit": "441",
+   "beds": 0,
+   "baths": 1,
+   "sqft": 522,
+   "floor": 4,
+   "rent": 4623,
+   "rent_note": "incl. required monthly fees · 12-month lease",
+   "available": null,
+   "available_now": true,
+   "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-441",
+   "walk_min": 22,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "AVA High Line",
+   "landlord": "AvalonBay",
+   "address": "525 West 28th Street",
+   "unit": "742",
+   "beds": 0,
+   "baths": 1,
+   "sqft": 520,
+   "floor": 7,
+   "rent": 4643,
+   "rent_note": "incl. required monthly fees · 12-month lease",
+   "available": null,
+   "available_now": true,
+   "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-742",
+   "walk_min": 22,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "Stonehenge 18",
+   "landlord": "Stonehenge",
+   "address": "364 West 18th Street",
+   "unit": "005B",
+   "beds": 0,
+   "baths": 1,
+   "sqft": 464,
+   "floor": null,
+   "rent": 4395,
+   "rent_note": null,
+   "available": null,
+   "available_now": false,
+   "url": "https://www.stonehengenyc.com/apartments/364w18st-005b",
+   "walk_min": 5,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "The Carteret",
+   "landlord": "Brodsky",
+   "address": "208 West 23rd Street",
+   "unit": "1402",
+   "beds": 0,
+   "baths": null,
+   "sqft": null,
+   "floor": null,
+   "rent": 3800,
+   "rent_note": "$1,000 Reduced Security Deposit for Qualified Applicants",
+   "available": null,
+   "available_now": true,
+   "url": "https://www.brodsky.com/rentals/chelsea/208-west-23rd-street/208-west-23rd-street-apartment-1402",
+   "walk_min": 10,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "507 West Chelsea",
+   "landlord": "507 West Chelsea",
+   "address": "507 West 28th Street",
+   "unit": "4E",
+   "beds": 0,
+   "baths": null,
+   "sqft": null,
+   "floor": null,
+   "rent": 4107,
+   "rent_note": null,
+   "available": null,
+   "available_now": true,
+   "url": "https://507westchelsea.com/availability.html",
+   "walk_min": 20,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "507 West Chelsea",
+   "landlord": "507 West Chelsea",
+   "address": "507 West 28th Street",
+   "unit": "4G",
+   "beds": 0,
+   "baths": null,
+   "sqft": null,
+   "floor": null,
+   "rent": 4400,
+   "rent_note": null,
+   "available": null,
+   "available_now": true,
+   "url": "https://507westchelsea.com/availability.html",
+   "walk_min": 20,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "The Sierra Chelsea",
+   "landlord": "The Sierra Chelsea",
+   "address": "130 W 15th Street",
+   "unit": "03R",
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "floor": null,
+   "rent": 3035,
+   "rent_note": null,
+   "available": null,
+   "available_now": true,
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10066432407/",
+   "walk_min": 6,
+   "area": "Chelsea",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "140 Waverly Place",
+   "landlord": "Brodsky",
+   "address": "140 Waverly Place",
+   "unit": "2C",
+   "beds": 0,
+   "baths": null,
+   "sqft": null,
+   "floor": null,
+   "rent": 3595,
+   "rent_note": "$1,000 Reduced Security Deposit for Qualified Applicants",
+   "available": null,
+   "available_now": true,
+   "url": "https://www.brodsky.com/rentals/west-village/140-waverly-place/140-waverly-place-apartment-2c",
+   "walk_min": 15,
+   "area": "West Village",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "24 Fifth Avenue",
+   "landlord": "Brodsky",
+   "address": "24 Fifth Avenue",
+   "unit": "627",
+   "beds": 0,
+   "baths": null,
+   "sqft": null,
+   "floor": null,
+   "rent": 4300,
+   "rent_note": "$1,000 Reduced Security Deposit for Qualified Applicants",
+   "available": null,
+   "available_now": false,
+   "url": "https://www.brodsky.com/rentals/greenwich-village/24-fifth-avenue/24-fifth-avenue-apartment-627",
+   "walk_min": 17,
+   "area": "Greenwich Village",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "The Olivia",
+   "landlord": "The Olivia",
+   "address": "315 W 33rd Street, New York, NY 10001",
+   "unit": "0-11E",
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "floor": null,
+   "rent": 4200,
+   "rent_note": null,
+   "available": null,
+   "available_now": false,
+   "url": "https://theolivianyc.com/availabilities/",
+   "walk_min": 19,
+   "area": "Hudson Yards",
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T01:33:04.366173+00:00"
+  }
+ ]
 }
