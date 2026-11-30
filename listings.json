@@ -8178,6 +8178,31 @@
     "no-fee status unknown"
    ],
    "first_seen": "2026-11-16"
+  },
+  {
+   "path": "corcoran:24082985",
+   "url": "https://www.corcoran.com/listing/for-rent/445-west-19th-street-3d-manhattan-ny-10011/24082985/regionId/1",
+   "address": "445 West 19th Street #3D",
+   "area": "Chelsea",
+   "rent": 4500,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": "2026-11-09",
+   "listed": "2026-11-09",
+   "walk_min": 9,
+   "no_fee": false,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": "https://media-cloud.corcoranlabs.com/ListingFullAPI/NewTaxi/10364968/mediarouting.vestahub.com/Media/164124350",
+   "unknowns": [
+    "size unknown"
+   ],
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T02:14:42.150097+00:00",
+   "source": "corcoran"
   }
  ]
 }
