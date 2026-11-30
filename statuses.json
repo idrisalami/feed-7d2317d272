@@ -406,6 +406,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "listing": "craigslist:8004500856",
+      "address": "Hell's Kitchen Studio",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
