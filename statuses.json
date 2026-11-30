@@ -138,12 +138,13 @@
       "building": "249-west-15-street-new_york",
       "address": "247 West 15th Street",
       "unit": "2F",
-      "state": "tour_booked",
+      "state": "visited",
       "date": "2026-11-30",
       "notes": [
         "Requested on StreetEasy 11/26 (Sun 11/29 2:30pm or any time)",
         "Booked Mon 11/30 12:50pm with Aleksandar Ristov (SIMPLR) via his scheduling link",
-        "11/29: Aleksandar confirmed Mon 12:50pm"
+        "11/29: Aleksandar confirmed Mon 12:50pm",
+        "11/30: visited 12:50. Best one so far. Asked about lower rent if taken now; agent said put it in an email"
       ],
       "time": "12:50"
     },
@@ -817,6 +818,11 @@
     {
       "key": "corcoran:24082985",
       "label": "445 West 19th Street #3D",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "/building/249-west-15-street-new_york/2f",
+      "label": "247 West 15th Street #2F",
       "date": "2026-11-30"
     }
   ]
