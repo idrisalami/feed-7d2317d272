@@ -108,7 +108,8 @@
         "Asked 11/26 about studios/1BRs ready in early December",
         "Sidney 11/26: #2001 not available for December; offered studio #418 ($4,480) and 1BRs #501 ($5,625) and #604 ($5,882) for Saturday",
         "Plan: see #418, #501 and #604 during the Saturday visit",
-        "11/30: only Dec 1-10 studio is #418 ($4,490), the one already seen and not liked; passed, asked for other early-Dec studios"
+        "11/30: only Dec 1-10 studio is #418 ($4,490), the one already seen and not liked; passed, asked for other early-Dec studios",
+        "11/30: asked for 1BRs available in early December, with prices"
       ]
     },
     {
@@ -264,7 +265,7 @@
       "notes": [
         "Requested on StreetEasy 11/28 (Tue 12/1 12pm or any time)",
         "$3,950 1BR, Fortune Realty Management",
-        "Not confirmed"
+        "11/30: on hold, owner reviewing another applicant; agent to answer by Tue; asked for Tue 12pm if still available"
       ]
     },
     {
@@ -321,7 +322,8 @@
         "$4,675 studio (cut from $4,850)",
         "Not confirmed",
         "11/30: agent asked for times; offered Mon 1:10pm or Tue 12/1 1pm; asked for video tour + cheaper units nearby",
-        "11/30: agent offered after 4pm today or Tue; proposed Tue 12/1 2:15pm (or today 4:30pm); asked to resend video link"
+        "11/30: agent offered after 4pm today or Tue; proposed Tue 12/1 2:15pm (or today 4:30pm); asked to resend video link",
+        "11/30: video received; told agent will take it now if 1 month free, otherwise over budget; asked for cheaper units nearby"
       ]
     },
     {
@@ -603,6 +605,18 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "429-west-24-street-new_york",
+      "address": "429 West 24th Street",
+      "unit": "5D",
+      "state": "tour_requested",
+      "date": "2026-11-30",
+      "notes": [
+        "Requested on RentHop 11/30",
+        "$4,550 1BR on RentHop ($4,500 on StreetEasy), available Dec 1",
+        "11/30: agent replied; proposed Tue 12/1 11am or 3pm"
+      ]
     }
   ],
   "buildings": [
