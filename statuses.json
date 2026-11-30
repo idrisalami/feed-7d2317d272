@@ -561,6 +561,36 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "chelsea-park",
+      "unit": "10D",
+      "state": "tour_requested",
+      "date": "2026-11-30",
+      "notes": [
+        "Requested on StreetEasy 11/30 (Mon 1:30pm or any time today); no reply yet",
+        "$4,305 studio (was $4,501), Heller Organization, available Dec 4; size unknown"
+      ]
+    },
+    {
+      "building": "chatham-in-chelsea",
+      "unit": "2D",
+      "state": "tour_requested",
+      "date": "2026-11-30",
+      "notes": [
+        "Requested on RentHop 11/30; no reply yet",
+        "$4,350 1BR, available Jan 1 per StreetEasy"
+      ]
+    },
+    {
+      "address": "322 West 14th Street",
+      "unit": "4B",
+      "state": "tour_requested",
+      "date": "2026-11-30",
+      "notes": [
+        "Requested on RentHop 11/30; no reply yet",
+        "Same building as #4A (Tue 12/1 12:30pm request); hoping to see both"
+      ]
     }
   ],
   "buildings": [
