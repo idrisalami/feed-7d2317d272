@@ -1,572 +1,583 @@
 {
- "units": [
-  {
-   "building": "433-west-24-street-new_york",
-   "unit": "2FF",
-   "state": "visited",
-   "date": "2026-11-28",
-   "time": "15:20",
-   "notes": [
-    "Moved from 15:00 to 15:20",
-    "Toured 11/28: top contender; a bit expensive, low natural light"
-   ]
-  },
-  {
-   "building": "110-9-avenue-new_york",
-   "unit": "3A",
-   "state": "visited",
-   "date": "2026-11-29",
-   "notes": [
-    "The 11/25 showing was cancelled; this is the new slot",
-    "11/29 visited: inside great, fully renovated",
-    "Little natural light (windows face walls)",
-    "Constant noise from the AC (worst point)"
-   ]
-  },
-  {
-   "building": "110-9-avenue-new_york",
-   "unit": "3Z",
-   "state": "tour_requested",
-   "date": "2026-11-29",
-   "notes": [
-    "Asked for Sun 10:00 or any time; not confirmed",
-    "11/29: not shown or mentioned during the #3A tour"
-   ]
-  },
-  {
-   "building": "chelsea-tower",
-   "unit": "21G",
-   "state": "dropped",
-   "date": "2026-11-28",
-   "notes": [
-    "$5,200, available now",
-    "Toured 11/28; Amy sent application link (heat, hot water, cooking gas included)",
-    "Decided not to apply (11/28)"
-   ]
-  },
-  {
-   "building": "chelsea-tower",
-   "unit": "6H",
-   "state": "dropped",
-   "date": "2026-11-24",
-   "notes": [
-    "Rented"
-   ]
-  },
-  {
-   "address": "515 West 38th Street",
-   "unit": "23J",
-   "state": "dropped",
-   "date": "2026-11-29",
-   "notes": [
-    "$5,100, above the $4,750 cap",
-    "11/29: skipped the tour (above the $4,750 cap)"
-   ]
-  },
-  {
-   "address": "315 West 33rd Street",
-   "unit": "17A",
-   "state": "tour_booked",
-   "date": "2026-11-28",
-   "time": "11:00"
-  },
-  {
-   "building": "225-west-23-street-new_york",
-   "unit": "225-1R",
-   "state": "dropped",
-   "date": "2026-11-29",
-   "notes": [
-    "Request only, not confirmed",
-    "11/28: told Joseph unit 1R, asked for 1:30pm (2pm fallback)",
-    "11/29: Akelius says an application was approved, unit rented"
-   ]
-  },
-  {
-   "building": "ruby-chelsea",
-   "unit": "N19P",
-   "state": "dropped",
-   "date": "2026-11-24"
-  },
-  {
-   "building": "3-eleven",
-   "address": "311 11th Avenue",
-   "unit": "1920",
-   "state": "visited",
-   "date": "2026-11-25",
-   "time": "12:00"
-  },
-  {
-   "building": "avalon-west-chelsea",
-   "address": "282 Eleventh Avenue",
-   "unit": "2001",
-   "state": "tour_booked",
-   "date": "2026-11-28",
-   "time": "14:30",
-   "notes": [
-    "Self-guided tour",
-    "Confirmed by email 11/25",
-    "Asked 11/26 about studios/1BRs ready in early December",
-    "Sidney 11/26: #2001 not available for December; offered studio #418 ($4,480) and 1BRs #501 ($5,625) and #604 ($5,882) for Saturday",
-    "Plan: see #418, #501 and #604 during the Saturday visit",
-    "11/30: only Dec 1-10 studio is #418 ($4,490), the one already seen and not liked; passed, asked for other early-Dec studios"
-   ]
-  },
-  {
-   "address": "312 Eleventh Avenue",
-   "unit": "22J",
-   "state": "tour_requested",
-   "date": "2026-11-27",
-   "notes": [
-    "Requested on StreetEasy 11/23 (Fri 11/27 9am or any time)",
-    "Not confirmed; Ohm building tour booked Sat 11/28 13:30",
-    "Ohm toured 11/28: shown 31D 1BR at $5,795 (over cap); no studios, 1BRs from $5,495"
-   ]
-  },
-  {
-   "building": "3-eleven",
-   "address": "311 11th Avenue",
-   "unit": "1118",
-   "state": "visited",
-   "date": "2026-11-25",
-   "notes": [
-    "Seen during the 3 Eleven visit 11/25",
-    "StreetEasy tour request for Thu 11/26 3pm no longer needed"
-   ]
-  },
-  {
-   "building": "249-west-15-street-new_york",
-   "address": "247 West 15th Street",
-   "unit": "2F",
-   "state": "tour_booked",
-   "date": "2026-11-30",
-   "notes": [
-    "Requested on StreetEasy 11/26 (Sun 11/29 2:30pm or any time)",
-    "Booked Mon 11/30 12:50pm with Aleksandar Ristov (SIMPLR) via his scheduling link",
-    "11/29: Aleksandar confirmed Mon 12:50pm"
-   ],
-   "time": "12:50"
-  },
-  {
-   "building": "366-west-23-street-new_york",
-   "address": "366 West 23rd Street",
-   "unit": "2A",
-   "state": "tour_requested",
-   "date": "2026-11-30",
-   "time": "12:00",
-   "notes": [
-    "Requested on StreetEasy 11/26 (Mon 11/30 12:00pm or any time)",
-    "Not confirmed"
-   ]
-  },
-  {
-   "building": "226-west-15-street-new_york",
-   "address": "226 West 15th Street",
-   "unit": "1A",
-   "state": "tour_requested",
-   "date": "2026-11-30",
-   "time": "12:30",
-   "notes": [
-    "Requested on StreetEasy 11/26 (Mon 11/30 12:30pm or any time)",
-    "Not confirmed"
-   ]
-  },
-  {
-   "building": "251-west-26-street-new_york",
-   "address": "251 West 26th Street",
-   "unit": "4B",
-   "state": "visited",
-   "date": "2026-11-29",
-   "notes": [
-    "Requested on StreetEasy 11/26 (Mon 11/30 1:00pm or any time)",
-    "Confirmed Sun 11/29 2:45pm with Gabriel (Bond) 11/28",
-    "11/29 visited: best one so far, bedroom windows on the street",
-    "Shown by Florian (Bond); he texted asking about an application",
-    "Price is the blocker: asked for a lower rent or 1 month free (similar nearby at $3,850)"
-   ]
-  },
-  {
-   "address": "408 8th Avenue",
-   "unit": "203",
-   "state": "tour_requested",
-   "date": "2026-11-30",
-   "time": "13:30",
-   "notes": [
-    "Requested on StreetEasy 11/26 (Mon 11/30 1:30pm or any time)",
-    "Not confirmed"
-   ]
-  },
-  {
-   "address": "239 9th Avenue",
-   "unit": "1D",
-   "state": "dropped",
-   "date": "2026-11-29",
-   "notes": [
-    "Open house slot requested on StreetEasy 11/27 (Sat 11/28 ~4:10pm)",
-    "$3,795 1BR, Cooper & Cooper",
-    "Not confirmed",
-    "Missed Sat 4–5pm; told Dayne 11/28 I'll come to Sun 2–3pm open house ~2pm, not confirmed",
-    "11/29: didn't make it to the Sun 2–3pm open house",
-    "11/29: told Dayne it's not what I'm looking for; asked for other units in the area (incl. off-market)"
-   ]
-  },
-  {
-   "address": "325 West 4th Street",
-   "unit": "3R",
-   "state": "tour_booked",
-   "date": "2026-11-30",
-   "time": "14:30",
-   "notes": [
-    "Requested on StreetEasy 11/27 (Tue 12/1 12pm or any time)",
-    "$3,695 1BR, Brown Harris Stevens",
-    "11/29: confirmed Mon 11/30 2:30pm with Geoffrey Wigdor"
-   ]
-  },
-  {
-   "address": "322 West 14th Street",
-   "unit": "4A",
-   "state": "tour_requested",
-   "date": "2026-12-01",
-   "time": "12:30",
-   "notes": [
-    "Requested on StreetEasy 11/27 (Tue 12/1 12:30pm or any time)",
-    "$4,400 1BR, Metropolitan Property Group",
-    "Not confirmed"
-   ]
-  },
-  {
-   "address": "134 West 15th Street",
-   "unit": "4FE",
-   "state": "dropped",
-   "date": "2026-11-28",
-   "notes": [
-    "Rented (WVNY, 11/28)",
-    "$4,350 1BR, WVNY Real Estate"
-   ]
-  },
-  {
-   "address": "220 West 17th Street",
-   "unit": "3G",
-   "state": "tour_booked",
-   "date": "2026-12-01",
-   "time": "13:30",
-   "notes": [
-    "Requested on StreetEasy 11/28 (Tue 12/1 12pm or any time)",
-    "$4,200 1BR, 3rd Ave Real Estate Management",
-    "11/29: Phillip Bui confirmed Tue 12/1 1:30pm"
-   ]
-  },
-  {
-   "address": "207 West 20th Street",
-   "unit": "4A",
-   "state": "tour_requested",
-   "date": "2026-12-01",
-   "time": "12:00",
-   "notes": [
-    "Requested on StreetEasy 11/28 (Tue 12/1 12pm or any time)",
-    "$3,950 1BR, Fortune Realty Management",
-    "Not confirmed"
-   ]
-  },
-  {
-   "building": "251-west-26-street-new_york",
-   "address": "251 West 26th Street",
-   "unit": "3C",
-   "state": "dropped",
-   "date": "2026-11-29",
-   "notes": [
-    "Requested on StreetEasy 11/28 (Sun 11/29 3:30pm or any time)",
-    "$4,250 1BR, Bond New York (same agent as #4B)",
-    "Not confirmed",
-    "11/29 seen: too small, not well renovated → dropped"
-   ]
-  },
-  {
-   "listing": "corcoran:24036821",
-   "address": "Hudson Street",
-   "unit": "2B",
-   "state": "tour_requested",
-   "date": "2026-11-28",
-   "notes": [
-    "Tour inquiry sent on Corcoran 11/28; agent to reach out",
-    "$4,450 1BR, West Village (exact address hidden)",
-    "11/29: Michael Turtora (Corcoran) replied, has two options in the area and price range, asks if in town this week",
-    "11/29: replied, in town all week, asked for details on both options and times",
-    "11/29 Michael: it's 641 Hudson St, $4,500; also 319 W 13th St ($4,500, not on market yet, he'll follow up). No times given yet"
-   ]
-  },
-  {
-   "building": "345-west-30-street-new_york",
-   "address": "345 West 30th Street",
-   "unit": "2D",
-   "state": "tour_requested",
-   "date": "2026-11-29",
-   "notes": [
-    "Requested on StreetEasy 11/29",
-    "$3,850 1BR (1 month free on 18-mo lease, ~$3,636 net)",
-    "Not confirmed",
-    "11/29 Pierce replied: ASAP start; his showing times were last week's, need this week's",
-    "Same landlord nearby: 309 W 30th #5D $3,875, #6D $3,995; 337 W 30th #2B $4,000 (18 mo, 1 month free)"
-   ]
-  },
-  {
-   "building": "the-thomas-eddy",
-   "address": "85 8th Avenue",
-   "unit": "5J",
-   "state": "tour_requested",
-   "date": "2026-11-29",
-   "notes": [
-    "Requested on StreetEasy 11/29",
-    "$4,675 studio (cut from $4,850)",
-    "Not confirmed",
-    "11/30: agent asked for times; offered Mon 1:10pm or Tue 12/1 1pm; asked for video tour + cheaper units nearby",
-    "11/30: agent offered after 4pm today or Tue; proposed Tue 12/1 2:15pm (or today 4:30pm); asked to resend video link"
-   ]
-  },
-  {
-   "building": "221-west-21-street-new_york",
-   "address": "221 West 21st Street",
-   "unit": "2C",
-   "state": "tour_requested",
-   "date": "2026-11-29",
-   "notes": [
-    "Requested on StreetEasy 11/29",
-    "$4,550 1BR, co-op sublet (board approval)",
-    "Not confirmed"
-   ]
-  },
-  {
-   "listing": "craigslist:8001481440",
-   "address": "$3,499 / 1br - CREATIVE !! ONE BEDROOM WITH HOME OFFICE",
-   "unit": "?",
-   "state": "dropped",
-   "date": "2026-11-30",
-   "notes": [
-    "Dropped from the page"
-   ],
-   "undo": "remove"
-  },
-  {
-   "listing": "craigslist:8002183596",
-   "address": "LUXURY GREENWICH VILLAGE 1BR | W/D IN UNIT | RENOVATED | $3,995",
-   "unit": "?",
-   "state": "dropped",
-   "date": "2026-11-30",
-   "notes": [
-    "Dropped from the page"
-   ],
-   "undo": "remove"
-  },
-  {
-   "building": "777-6th-avenue",
-   "address": "777 6th Avenue",
-   "unit": "10B",
-   "state": "dropped",
-   "date": "2026-11-30",
-   "notes": [
-    "Dropped from the page"
-   ],
-   "undo": "remove"
-  },
-  {
-   "listing": "craigslist:7992895722",
-   "address": "CHARMING STUDIO IN THE HEART OF CHELSEA",
-   "unit": "?",
-   "state": "dropped",
-   "date": "2026-11-30",
-   "notes": [
-    "Dropped from the page"
-   ],
-   "undo": "remove"
-  },
-  {
-   "address": "121 W 3rd St",
-   "unit": "ER",
-   "state": "dropped",
-   "date": "2026-11-30",
-   "notes": [
-    "Dropped from the page"
-   ],
-   "undo": "remove"
-  },
-  {
-   "listing": "craigslist:8003547495",
-   "address": "oh1-2pm Meatpacking Jewel Huge Bright studio elevator bldg gym laundry",
-   "unit": "?",
-   "state": "dropped",
-   "date": "2026-11-30",
-   "notes": [
-    "Dropped from the page"
-   ],
-   "undo": "remove"
-  },
-  {
-   "address": "West 31st",
-   "unit": "39-D",
-   "state": "dropped",
-   "date": "2026-11-30",
-   "notes": [
-    "Dropped from the page"
-   ],
-   "undo": "remove"
-  },
-  {
-   "listing": "craigslist:8004500856",
-   "address": "Hell's Kitchen Studio",
-   "unit": "?",
-   "state": "dropped",
-   "date": "2026-11-30",
-   "notes": [
-    "Dropped from the page"
-   ],
-   "undo": "remove"
-  },
-  {
-   "listing": "craigslist:8004182805",
-   "address": "OVERSIZED OFF-MARKET WV STUDIO OASIS___FULLY LOADED DOORMAN BLDG!",
-   "unit": "?",
-   "state": "dropped",
-   "date": "2026-11-30",
-   "notes": [
-    "Dropped from the page"
-   ],
-   "undo": "remove"
-  }
- ],
- "buildings": [
-  {
-   "name": "144 West 23rd Street",
-   "dir": "b11",
-   "building": "144-west-23-street-new_york",
-   "address": "144 West 23rd Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "225 West 23rd Street",
-   "dir": "b35",
-   "building": "225-west-23-street-new_york",
-   "address": "225 West 23rd Street",
-   "state": "dropped",
-   "date": "2026-11-29"
-  },
-  {
-   "name": "3 Eleven",
-   "dir": "b51",
-   "building": "3-eleven",
-   "address": "311 Eleventh Avenue, New York, NY 10001",
-   "state": "visited",
-   "date": "2026-11-25",
-   "time": "12:00"
-  },
-  {
-   "name": "Avalon West Chelsea",
-   "dir": "b78",
-   "building": "avalon-west-chelsea",
-   "address": "282 Eleventh Avenue",
-   "state": "tour_booked",
-   "date": "2026-11-28",
-   "time": "14:30"
-  },
-  {
-   "name": "Chelsea Centro",
-   "dir": "b81",
-   "address": "200 West 26th Street, New York, NY 10001",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "London Terrace Gardens",
-   "dir": "b85",
-   "address": "415 West 23rd Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "London Terrace Gardens",
-   "dir": "b86",
-   "address": "420 West 24th Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "London Terrace Gardens",
-   "dir": "b87",
-   "address": "425 West 23rd Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "London Terrace Gardens",
-   "dir": "b88",
-   "address": "430 West 24th Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "London Terrace Gardens",
-   "dir": "b89",
-   "address": "435 West 23rd Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "London Terrace Gardens",
-   "dir": "b90",
-   "address": "440 West 24th Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "London Terrace Gardens",
-   "dir": "b91",
-   "address": "445 West 23rd Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "London Terrace Gardens",
-   "dir": "b92",
-   "address": "450 West 24th Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "London Terrace Gardens",
-   "dir": "b93",
-   "address": "455 West 23rd Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "London Terrace Gardens",
-   "dir": "b94",
-   "address": "460 West 24th Street",
-   "state": "contacted",
-   "date": "2026-11-25"
-  },
-  {
-   "name": "Ohm",
-   "dir": "b96",
-   "address": "312 Eleventh Avenue, New York, NY 10001",
-   "state": "visited",
-   "date": "2026-11-28",
-   "time": "13:30"
-  },
-  {
-   "name": "Ruby",
-   "dir": "b115",
-   "building": "ruby-chelsea",
-   "address": "243 W 28th Street, New York, NY 10001",
-   "state": "dropped",
-   "date": "2026-11-24"
-  },
-  {
-   "name": "The Olivia",
-   "dir": "b117",
-   "address": "315 W 33rd Street, New York, NY 10001",
-   "state": "tour_booked",
-   "date": "2026-11-28",
-   "time": "11:00"
-  }
- ]
+  "units": [
+    {
+      "building": "433-west-24-street-new_york",
+      "unit": "2FF",
+      "state": "visited",
+      "date": "2026-11-28",
+      "time": "15:20",
+      "notes": [
+        "Moved from 15:00 to 15:20",
+        "Toured 11/28: top contender; a bit expensive, low natural light"
+      ]
+    },
+    {
+      "building": "110-9-avenue-new_york",
+      "unit": "3A",
+      "state": "visited",
+      "date": "2026-11-29",
+      "notes": [
+        "The 11/25 showing was cancelled; this is the new slot",
+        "11/29 visited: inside great, fully renovated",
+        "Little natural light (windows face walls)",
+        "Constant noise from the AC (worst point)"
+      ]
+    },
+    {
+      "building": "110-9-avenue-new_york",
+      "unit": "3Z",
+      "state": "tour_requested",
+      "date": "2026-11-29",
+      "notes": [
+        "Asked for Sun 10:00 or any time; not confirmed",
+        "11/29: not shown or mentioned during the #3A tour"
+      ]
+    },
+    {
+      "building": "chelsea-tower",
+      "unit": "21G",
+      "state": "dropped",
+      "date": "2026-11-28",
+      "notes": [
+        "$5,200, available now",
+        "Toured 11/28; Amy sent application link (heat, hot water, cooking gas included)",
+        "Decided not to apply (11/28)"
+      ]
+    },
+    {
+      "building": "chelsea-tower",
+      "unit": "6H",
+      "state": "dropped",
+      "date": "2026-11-24",
+      "notes": [
+        "Rented"
+      ]
+    },
+    {
+      "address": "515 West 38th Street",
+      "unit": "23J",
+      "state": "dropped",
+      "date": "2026-11-29",
+      "notes": [
+        "$5,100, above the $4,750 cap",
+        "11/29: skipped the tour (above the $4,750 cap)"
+      ]
+    },
+    {
+      "address": "315 West 33rd Street",
+      "unit": "17A",
+      "state": "tour_booked",
+      "date": "2026-11-28",
+      "time": "11:00"
+    },
+    {
+      "building": "225-west-23-street-new_york",
+      "unit": "225-1R",
+      "state": "dropped",
+      "date": "2026-11-29",
+      "notes": [
+        "Request only, not confirmed",
+        "11/28: told Joseph unit 1R, asked for 1:30pm (2pm fallback)",
+        "11/29: Akelius says an application was approved, unit rented"
+      ]
+    },
+    {
+      "building": "ruby-chelsea",
+      "unit": "N19P",
+      "state": "dropped",
+      "date": "2026-11-24"
+    },
+    {
+      "building": "3-eleven",
+      "address": "311 11th Avenue",
+      "unit": "1920",
+      "state": "visited",
+      "date": "2026-11-25",
+      "time": "12:00"
+    },
+    {
+      "building": "avalon-west-chelsea",
+      "address": "282 Eleventh Avenue",
+      "unit": "2001",
+      "state": "tour_booked",
+      "date": "2026-11-28",
+      "time": "14:30",
+      "notes": [
+        "Self-guided tour",
+        "Confirmed by email 11/25",
+        "Asked 11/26 about studios/1BRs ready in early December",
+        "Sidney 11/26: #2001 not available for December; offered studio #418 ($4,480) and 1BRs #501 ($5,625) and #604 ($5,882) for Saturday",
+        "Plan: see #418, #501 and #604 during the Saturday visit",
+        "11/30: only Dec 1-10 studio is #418 ($4,490), the one already seen and not liked; passed, asked for other early-Dec studios"
+      ]
+    },
+    {
+      "address": "312 Eleventh Avenue",
+      "unit": "22J",
+      "state": "tour_requested",
+      "date": "2026-11-27",
+      "notes": [
+        "Requested on StreetEasy 11/23 (Fri 11/27 9am or any time)",
+        "Not confirmed; Ohm building tour booked Sat 11/28 13:30",
+        "Ohm toured 11/28: shown 31D 1BR at $5,795 (over cap); no studios, 1BRs from $5,495"
+      ]
+    },
+    {
+      "building": "3-eleven",
+      "address": "311 11th Avenue",
+      "unit": "1118",
+      "state": "visited",
+      "date": "2026-11-25",
+      "notes": [
+        "Seen during the 3 Eleven visit 11/25",
+        "StreetEasy tour request for Thu 11/26 3pm no longer needed"
+      ]
+    },
+    {
+      "building": "249-west-15-street-new_york",
+      "address": "247 West 15th Street",
+      "unit": "2F",
+      "state": "tour_booked",
+      "date": "2026-11-30",
+      "notes": [
+        "Requested on StreetEasy 11/26 (Sun 11/29 2:30pm or any time)",
+        "Booked Mon 11/30 12:50pm with Aleksandar Ristov (SIMPLR) via his scheduling link",
+        "11/29: Aleksandar confirmed Mon 12:50pm"
+      ],
+      "time": "12:50"
+    },
+    {
+      "building": "366-west-23-street-new_york",
+      "address": "366 West 23rd Street",
+      "unit": "2A",
+      "state": "tour_requested",
+      "date": "2026-11-30",
+      "time": "12:00",
+      "notes": [
+        "Requested on StreetEasy 11/26 (Mon 11/30 12:00pm or any time)",
+        "Not confirmed"
+      ]
+    },
+    {
+      "building": "226-west-15-street-new_york",
+      "address": "226 West 15th Street",
+      "unit": "1A",
+      "state": "tour_requested",
+      "date": "2026-11-30",
+      "time": "12:30",
+      "notes": [
+        "Requested on StreetEasy 11/26 (Mon 11/30 12:30pm or any time)",
+        "Not confirmed"
+      ]
+    },
+    {
+      "building": "251-west-26-street-new_york",
+      "address": "251 West 26th Street",
+      "unit": "4B",
+      "state": "visited",
+      "date": "2026-11-29",
+      "notes": [
+        "Requested on StreetEasy 11/26 (Mon 11/30 1:00pm or any time)",
+        "Confirmed Sun 11/29 2:45pm with Gabriel (Bond) 11/28",
+        "11/29 visited: best one so far, bedroom windows on the street",
+        "Shown by Florian (Bond); he texted asking about an application",
+        "Price is the blocker: asked for a lower rent or 1 month free (similar nearby at $3,850)"
+      ]
+    },
+    {
+      "address": "408 8th Avenue",
+      "unit": "203",
+      "state": "tour_requested",
+      "date": "2026-11-30",
+      "time": "13:30",
+      "notes": [
+        "Requested on StreetEasy 11/26 (Mon 11/30 1:30pm or any time)",
+        "Not confirmed"
+      ]
+    },
+    {
+      "address": "239 9th Avenue",
+      "unit": "1D",
+      "state": "dropped",
+      "date": "2026-11-29",
+      "notes": [
+        "Open house slot requested on StreetEasy 11/27 (Sat 11/28 ~4:10pm)",
+        "$3,795 1BR, Cooper & Cooper",
+        "Not confirmed",
+        "Missed Sat 4–5pm; told Dayne 11/28 I'll come to Sun 2–3pm open house ~2pm, not confirmed",
+        "11/29: didn't make it to the Sun 2–3pm open house",
+        "11/29: told Dayne it's not what I'm looking for; asked for other units in the area (incl. off-market)"
+      ]
+    },
+    {
+      "address": "325 West 4th Street",
+      "unit": "3R",
+      "state": "tour_booked",
+      "date": "2026-11-30",
+      "time": "14:30",
+      "notes": [
+        "Requested on StreetEasy 11/27 (Tue 12/1 12pm or any time)",
+        "$3,695 1BR, Brown Harris Stevens",
+        "11/29: confirmed Mon 11/30 2:30pm with Geoffrey Wigdor"
+      ]
+    },
+    {
+      "address": "322 West 14th Street",
+      "unit": "4A",
+      "state": "tour_requested",
+      "date": "2026-12-01",
+      "time": "12:30",
+      "notes": [
+        "Requested on StreetEasy 11/27 (Tue 12/1 12:30pm or any time)",
+        "$4,400 1BR, Metropolitan Property Group",
+        "Not confirmed"
+      ]
+    },
+    {
+      "address": "134 West 15th Street",
+      "unit": "4FE",
+      "state": "dropped",
+      "date": "2026-11-28",
+      "notes": [
+        "Rented (WVNY, 11/28)",
+        "$4,350 1BR, WVNY Real Estate"
+      ]
+    },
+    {
+      "address": "220 West 17th Street",
+      "unit": "3G",
+      "state": "tour_booked",
+      "date": "2026-12-01",
+      "time": "13:30",
+      "notes": [
+        "Requested on StreetEasy 11/28 (Tue 12/1 12pm or any time)",
+        "$4,200 1BR, 3rd Ave Real Estate Management",
+        "11/29: Phillip Bui confirmed Tue 12/1 1:30pm"
+      ]
+    },
+    {
+      "address": "207 West 20th Street",
+      "unit": "4A",
+      "state": "tour_requested",
+      "date": "2026-12-01",
+      "time": "12:00",
+      "notes": [
+        "Requested on StreetEasy 11/28 (Tue 12/1 12pm or any time)",
+        "$3,950 1BR, Fortune Realty Management",
+        "Not confirmed"
+      ]
+    },
+    {
+      "building": "251-west-26-street-new_york",
+      "address": "251 West 26th Street",
+      "unit": "3C",
+      "state": "dropped",
+      "date": "2026-11-29",
+      "notes": [
+        "Requested on StreetEasy 11/28 (Sun 11/29 3:30pm or any time)",
+        "$4,250 1BR, Bond New York (same agent as #4B)",
+        "Not confirmed",
+        "11/29 seen: too small, not well renovated → dropped"
+      ]
+    },
+    {
+      "listing": "corcoran:24036821",
+      "address": "Hudson Street",
+      "unit": "2B",
+      "state": "tour_requested",
+      "date": "2026-11-28",
+      "notes": [
+        "Tour inquiry sent on Corcoran 11/28; agent to reach out",
+        "$4,450 1BR, West Village (exact address hidden)",
+        "11/29: Michael Turtora (Corcoran) replied, has two options in the area and price range, asks if in town this week",
+        "11/29: replied, in town all week, asked for details on both options and times",
+        "11/29 Michael: it's 641 Hudson St, $4,500; also 319 W 13th St ($4,500, not on market yet, he'll follow up). No times given yet"
+      ]
+    },
+    {
+      "building": "345-west-30-street-new_york",
+      "address": "345 West 30th Street",
+      "unit": "2D",
+      "state": "tour_requested",
+      "date": "2026-11-29",
+      "notes": [
+        "Requested on StreetEasy 11/29",
+        "$3,850 1BR (1 month free on 18-mo lease, ~$3,636 net)",
+        "Not confirmed",
+        "11/29 Pierce replied: ASAP start; his showing times were last week's, need this week's",
+        "Same landlord nearby: 309 W 30th #5D $3,875, #6D $3,995; 337 W 30th #2B $4,000 (18 mo, 1 month free)"
+      ]
+    },
+    {
+      "building": "the-thomas-eddy",
+      "address": "85 8th Avenue",
+      "unit": "5J",
+      "state": "tour_requested",
+      "date": "2026-11-29",
+      "notes": [
+        "Requested on StreetEasy 11/29",
+        "$4,675 studio (cut from $4,850)",
+        "Not confirmed",
+        "11/30: agent asked for times; offered Mon 1:10pm or Tue 12/1 1pm; asked for video tour + cheaper units nearby",
+        "11/30: agent offered after 4pm today or Tue; proposed Tue 12/1 2:15pm (or today 4:30pm); asked to resend video link"
+      ]
+    },
+    {
+      "building": "221-west-21-street-new_york",
+      "address": "221 West 21st Street",
+      "unit": "2C",
+      "state": "tour_requested",
+      "date": "2026-11-29",
+      "notes": [
+        "Requested on StreetEasy 11/29",
+        "$4,550 1BR, co-op sublet (board approval)",
+        "Not confirmed"
+      ]
+    },
+    {
+      "listing": "craigslist:8001481440",
+      "address": "$3,499 / 1br - CREATIVE !! ONE BEDROOM WITH HOME OFFICE",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
+    },
+    {
+      "listing": "craigslist:8002183596",
+      "address": "LUXURY GREENWICH VILLAGE 1BR | W/D IN UNIT | RENOVATED | $3,995",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
+    },
+    {
+      "building": "777-6th-avenue",
+      "address": "777 6th Avenue",
+      "unit": "10B",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
+    },
+    {
+      "listing": "craigslist:7992895722",
+      "address": "CHARMING STUDIO IN THE HEART OF CHELSEA",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
+    },
+    {
+      "address": "121 W 3rd St",
+      "unit": "ER",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
+    },
+    {
+      "listing": "craigslist:8003547495",
+      "address": "oh1-2pm Meatpacking Jewel Huge Bright studio elevator bldg gym laundry",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
+    },
+    {
+      "address": "West 31st",
+      "unit": "39-D",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
+    },
+    {
+      "listing": "craigslist:8004500856",
+      "address": "Hell's Kitchen Studio",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
+    },
+    {
+      "listing": "craigslist:8004182805",
+      "address": "OVERSIZED OFF-MARKET WV STUDIO OASIS___FULLY LOADED DOORMAN BLDG!",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
+    },
+    {
+      "building": "beatrice-105-west-29th-street-new_york",
+      "address": "105 West 29th Street",
+      "unit": "41L",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
+    }
+  ],
+  "buildings": [
+    {
+      "name": "144 West 23rd Street",
+      "dir": "b11",
+      "building": "144-west-23-street-new_york",
+      "address": "144 West 23rd Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "225 West 23rd Street",
+      "dir": "b35",
+      "building": "225-west-23-street-new_york",
+      "address": "225 West 23rd Street",
+      "state": "dropped",
+      "date": "2026-11-29"
+    },
+    {
+      "name": "3 Eleven",
+      "dir": "b51",
+      "building": "3-eleven",
+      "address": "311 Eleventh Avenue, New York, NY 10001",
+      "state": "visited",
+      "date": "2026-11-25",
+      "time": "12:00"
+    },
+    {
+      "name": "Avalon West Chelsea",
+      "dir": "b78",
+      "building": "avalon-west-chelsea",
+      "address": "282 Eleventh Avenue",
+      "state": "tour_booked",
+      "date": "2026-11-28",
+      "time": "14:30"
+    },
+    {
+      "name": "Chelsea Centro",
+      "dir": "b81",
+      "address": "200 West 26th Street, New York, NY 10001",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "London Terrace Gardens",
+      "dir": "b85",
+      "address": "415 West 23rd Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "London Terrace Gardens",
+      "dir": "b86",
+      "address": "420 West 24th Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "London Terrace Gardens",
+      "dir": "b87",
+      "address": "425 West 23rd Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "London Terrace Gardens",
+      "dir": "b88",
+      "address": "430 West 24th Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "London Terrace Gardens",
+      "dir": "b89",
+      "address": "435 West 23rd Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "London Terrace Gardens",
+      "dir": "b90",
+      "address": "440 West 24th Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "London Terrace Gardens",
+      "dir": "b91",
+      "address": "445 West 23rd Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "London Terrace Gardens",
+      "dir": "b92",
+      "address": "450 West 24th Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "London Terrace Gardens",
+      "dir": "b93",
+      "address": "455 West 23rd Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "London Terrace Gardens",
+      "dir": "b94",
+      "address": "460 West 24th Street",
+      "state": "contacted",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "Ohm",
+      "dir": "b96",
+      "address": "312 Eleventh Avenue, New York, NY 10001",
+      "state": "visited",
+      "date": "2026-11-28",
+      "time": "13:30"
+    },
+    {
+      "name": "Ruby",
+      "dir": "b115",
+      "building": "ruby-chelsea",
+      "address": "243 W 28th Street, New York, NY 10001",
+      "state": "dropped",
+      "date": "2026-11-24"
+    },
+    {
+      "name": "The Olivia",
+      "dir": "b117",
+      "address": "315 W 33rd Street, New York, NY 10001",
+      "state": "tour_booked",
+      "date": "2026-11-28",
+      "time": "11:00"
+    }
+  ]
 }
