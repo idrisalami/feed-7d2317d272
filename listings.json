@@ -1,6 +1,70 @@
 {
- "checked_at": "2026-11-30T14:08:20+00:00",
+ "checked_at": "2026-11-30T23:07:06+00:00",
  "listings": [
+  {
+   "path": "/building/ruby-chelsea/n05m",
+   "url": "https://streeteasy.com/building/ruby-chelsea/n05m",
+   "address": "244 West 29th Street #N5M",
+   "area": "Chelsea",
+   "rent": 4444,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-13",
+   "listed": "2026-11-30",
+   "walk_min": 14,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Washer dryer",
+    "Bike room",
+    "Childrens playroom",
+    "Concierge",
+    "Shared outdoor space"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/a7f3640710be2d48085fa1947c5e9b26-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T23:10:26+00:00"
+  },
+  {
+   "path": "/building/30-east-22-street-new_york/4b",
+   "url": "https://streeteasy.com/building/30-east-22-street-new_york/4b",
+   "address": "30 East 22nd Street #4B",
+   "area": "Flatiron",
+   "rent": 4000,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-16",
+   "listed": "2026-11-30",
+   "walk_min": 19,
+   "no_fee": null,
+   "owner_direct": true,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Hardwood floors",
+    "Bike room",
+    "Elevator",
+    "Fios available",
+    "Laundry"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/174df0ba24fc26b601de82f6539dfcf5-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T23:10:26+00:00"
+  },
   {
    "path": "craigslist:8006818386",
    "url": "https://www.craigslist.org/view/d/new-york-beatiful-west-village-studio/snatzNHQjZ6zx6dxa2WLjs",
@@ -718,6 +782,31 @@
    ],
    "first_seen": "2026-11-30",
    "found_at": "2026-11-30T14:11:21+00:00"
+  },
+  {
+   "path": "corcoran:24082985",
+   "url": "https://www.corcoran.com/listing/for-rent/445-west-19th-street-3d-manhattan-ny-10011/24082985/regionId/1",
+   "address": "445 West 19th Street #3D",
+   "area": "Chelsea",
+   "rent": 4500,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": "2026-11-09",
+   "listed": "2026-11-09",
+   "walk_min": 9,
+   "no_fee": false,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": "https://media-cloud.corcoranlabs.com/ListingFullAPI/NewTaxi/10364968/mediarouting.vestahub.com/Media/164124350",
+   "unknowns": [
+    "size unknown"
+   ],
+   "first_seen": "2026-11-30",
+   "found_at": "2026-11-30T02:14:42.150097+00:00",
+   "source": "corcoran"
   },
   {
    "path": "craigslist:8002533930",
@@ -3526,8 +3615,8 @@
    "url": "https://streeteasy.com/building/the-vanguard-chelsea/19d",
    "address": "77 West 24th Street #19D",
    "area": "Flatiron",
-   "rent": 4830,
-   "prev_rent": null,
+   "rent": 4716,
+   "prev_rent": 4830,
    "beds": 0,
    "baths": 1.0,
    "sqft": 465,
@@ -8178,31 +8267,6 @@
     "no-fee status unknown"
    ],
    "first_seen": "2026-11-16"
-  },
-  {
-   "path": "corcoran:24082985",
-   "url": "https://www.corcoran.com/listing/for-rent/445-west-19th-street-3d-manhattan-ny-10011/24082985/regionId/1",
-   "address": "445 West 19th Street #3D",
-   "area": "Chelsea",
-   "rent": 4500,
-   "prev_rent": null,
-   "beds": 1,
-   "baths": 1,
-   "sqft": null,
-   "available": "2026-11-09",
-   "listed": "2026-11-09",
-   "walk_min": 9,
-   "no_fee": false,
-   "owner_direct": false,
-   "urgent": false,
-   "amenities": [],
-   "photo": "https://media-cloud.corcoranlabs.com/ListingFullAPI/NewTaxi/10364968/mediarouting.vestahub.com/Media/164124350",
-   "unknowns": [
-    "size unknown"
-   ],
-   "first_seen": "2026-11-30",
-   "found_at": "2026-11-30T02:14:42.150097+00:00",
-   "source": "corcoran"
   }
  ]
 }
