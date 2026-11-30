@@ -227,13 +227,14 @@
     {
       "address": "322 West 14th Street",
       "unit": "4A",
-      "state": "tour_requested",
+      "state": "tour_booked",
       "date": "2026-12-01",
-      "time": "12:30",
+      "time": "15:00",
       "notes": [
         "Requested on StreetEasy 11/27 (Tue 12/1 12:30pm or any time)",
         "$4,400 1BR, Metropolitan Property Group",
-        "11/30: agent says available; replied move-in ASAP/early Dec, proposed Tue 12/1 3pm or Wed before 4pm (12:30 now clashes), asked for video and to see #4B too"
+        "11/30: agent says available; replied move-in ASAP/early Dec, proposed Tue 12/1 3pm or Wed before 4pm (12:30 now clashes), asked for video and to see #4B too",
+        "11/30: agent confirmed Tue 12/1 3pm; video tour coming"
       ]
     },
     {
@@ -333,13 +334,15 @@
       "building": "221-west-21-street-new_york",
       "address": "221 West 21st Street",
       "unit": "2C",
-      "state": "tour_requested",
-      "date": "2026-11-29",
+      "state": "tour_booked",
+      "date": "2026-11-30",
       "notes": [
         "Requested on StreetEasy 11/29",
         "$4,550 1BR, co-op sublet (board approval)",
-        "11/30: agent offered today 2 or 2:30pm (clashes with 325 W 4th); proposed today ~3:45pm, Tue 12/1 3:30pm or Wed before 4pm; asked for video"
-      ]
+        "11/30: agent offered today 2 or 2:30pm (clashes with 325 W 4th); proposed today ~3:45pm, Tue 12/1 3:30pm or Wed before 4pm; asked for video",
+        "11/30: agent confirmed today 3:45pm, meets in front"
+      ],
+      "time": "15:45"
     },
     {
       "listing": "craigslist:8001481440",
