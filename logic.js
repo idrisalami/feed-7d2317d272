@@ -167,6 +167,35 @@
     return "";
   };
 
+  function rawUnit(rec) {
+    if (rec.unit != null) return String(rec.unit);
+    var addr = String(rec.address || ""), i = addr.indexOf("#");
+    if (i >= 0) return addr.slice(i + 1).split(/\s/)[0];
+    var parts = String(rec.path || "").split("/").filter(function (p) { return p; });
+    return parts.length === 3 && parts[0] === "building" ? parts[2] : "";
+  }
+
+  // A rough floor from the unit number: "10D" -> 10, "461" -> 4, "1920" -> 19, "5/C" -> 5.
+  // Null when the unit gives no clear floor: "PH", "N07J", "9", "2251R".
+  L.floorOf = function (rec) {
+    if (!rec) return null;
+    if (typeof rec.floor === "number" && rec.floor > 0 && rec.floor % 1 === 0) return rec.floor;
+    var m = /^(\d+)([-\/]?[A-Z]+(?:-[A-Z]+)?)?$/.exec(rawUnit(rec).trim().toUpperCase());
+    if (!m) return null;
+    var d = m[1], n = null;
+    if (d.length <= 2) n = m[2] ? Number(d) : null;
+    else if (d.length === 3) n = Number(d[0]);
+    else if (d.length === 4 && !m[2]) n = Number(d.slice(0, 2));
+    return n ? n : null;
+  };
+
+  L.floorLabel = function (rec) {
+    var n = L.floorOf(rec);
+    if (n == null) return null;
+    var t = n % 100 >= 11 && n % 100 <= 13 ? "th" : ({ 1: "st", 2: "nd", 3: "rd" })[n % 10] || "th";
+    return n + t + " floor";
+  };
+
   function sameBuilding(entry, id, street) {
     if (!entry || typeof entry !== "object") return false;
     if (id && entry.building && entry.building === id) return true;

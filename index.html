@@ -348,6 +348,8 @@
     var r = it.rec, tags = el("div", "tags");
     function tag(text, cls) { tags.appendChild(el("span", "tag" + (cls ? " " + cls : ""), text)); }
     if (r.beds != null) tag(r.beds === 0 ? "Studio" : r.beds + "BR");
+    var fl = F.floorLabel(r);
+    if (fl) tag(fl);
     if (r.walk_min != null) tag(r.walk_min + " min walk");
     var a = F.availability(it, today);
     if (a === "now") tag("Available now", "now");
@@ -441,7 +443,6 @@
     if (r.baths != null) line("Baths", String(r.baths));
     if (isUnit) line("Size", r.sqft != null ? r.sqft.toLocaleString("en-US") + " ft²" : "Size not listed");
     else if (r.sqft != null) line("Size", r.sqft.toLocaleString("en-US") + " ft²");
-    if (r.floor != null) line("Floor", String(r.floor));
     if (isUnit) {
       if (r.available_now) line("Available", "Now", "ok");
       else line("Available", r.available ? day(r.available) : "Not listed");
