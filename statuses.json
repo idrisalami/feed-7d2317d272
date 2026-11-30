@@ -364,6 +364,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "listing": "craigslist:7992895722",
+      "address": "CHARMING STUDIO IN THE HEART OF CHELSEA",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
