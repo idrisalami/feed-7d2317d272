@@ -14,11 +14,13 @@
   {
    "building": "110-9-avenue-new_york",
    "unit": "3A",
-   "state": "tour_booked",
+   "state": "visited",
    "date": "2026-11-29",
-   "time": "11:00",
    "notes": [
-    "The 11/25 showing was cancelled; this is the new slot"
+    "The 11/25 showing was cancelled; this is the new slot",
+    "11/29 visited: inside great, fully renovated",
+    "Little natural light (windows face walls)",
+    "Constant noise from the AC (worst point)"
    ]
   },
   {
@@ -27,7 +29,8 @@
    "state": "tour_requested",
    "date": "2026-11-29",
    "notes": [
-    "Asked for Sun 10:00 or any time; not confirmed"
+    "Asked for Sun 10:00 or any time; not confirmed",
+    "11/29: not shown or mentioned during the #3A tour"
    ]
   },
   {
@@ -170,12 +173,14 @@
    "building": "251-west-26-street-new_york",
    "address": "251 West 26th Street",
    "unit": "4B",
-   "state": "tour_booked",
+   "state": "visited",
    "date": "2026-11-29",
-   "time": "14:45",
    "notes": [
     "Requested on StreetEasy 11/26 (Mon 11/30 1:00pm or any time)",
-    "Confirmed Sun 11/29 2:45pm with Gabriel (Bond) 11/28"
+    "Confirmed Sun 11/29 2:45pm with Gabriel (Bond) 11/28",
+    "11/29 visited: best one so far, bedroom windows on the street",
+    "A bit expensive: ask about a free month / concession",
+    "Gabriel texted asking about an application"
    ]
   },
   {
@@ -194,12 +199,12 @@
    "unit": "1D",
    "state": "tour_requested",
    "date": "2026-11-29",
-   "time": "14:00",
    "notes": [
     "Open house slot requested on StreetEasy 11/27 (Sat 11/28 ~4:10pm)",
     "$3,795 1BR, Cooper & Cooper",
     "Not confirmed",
-    "Missed Sat 4–5pm; told Dayne 11/28 I'll come to Sun 2–3pm open house ~2pm, not confirmed"
+    "Missed Sat 4–5pm; told Dayne 11/28 I'll come to Sun 2–3pm open house ~2pm, not confirmed",
+    "11/29: didn't make it to the Sun 2–3pm open house"
    ]
   },
   {
@@ -264,13 +269,13 @@
    "building": "251-west-26-street-new_york",
    "address": "251 West 26th Street",
    "unit": "3C",
-   "state": "tour_requested",
+   "state": "dropped",
    "date": "2026-11-29",
-   "time": "15:30",
    "notes": [
     "Requested on StreetEasy 11/28 (Sun 11/29 3:30pm or any time)",
     "$4,250 1BR, Bond New York (same agent as #4B)",
-    "Not confirmed"
+    "Not confirmed",
+    "11/29 seen: too small, not well renovated → dropped"
    ]
   },
   {
