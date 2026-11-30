@@ -778,6 +778,11 @@
       "key": "/building/chelsea-park/10d",
       "label": "260 West 26th Street #10D",
       "date": "2026-11-30"
+    },
+    {
+      "key": "/building/chatham-in-chelsea/2d",
+      "label": "445 West 19th Street #2D",
+      "date": "2026-11-30"
     }
   ]
 }
