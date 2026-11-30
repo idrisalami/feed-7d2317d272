@@ -334,15 +334,16 @@
       "building": "221-west-21-street-new_york",
       "address": "221 West 21st Street",
       "unit": "2C",
-      "state": "tour_booked",
+      "state": "tour_requested",
       "date": "2026-11-30",
       "notes": [
         "Requested on StreetEasy 11/29",
         "$4,550 1BR, co-op sublet (board approval)",
         "11/30: agent offered today 2 or 2:30pm (clashes with 325 W 4th); proposed today ~3:45pm, Tue 12/1 3:30pm or Wed before 4pm; asked for video",
-        "11/30: agent confirmed today 3:45pm, meets in front"
+        "11/30: agent confirmed today 3:45pm, meets in front",
+        "11/30: couldn't make 3:45; asked for 4:30pm today (or Tue 3:30pm), not confirmed"
       ],
-      "time": "15:45"
+      "time": "16:30"
     },
     {
       "listing": "craigslist:8001481440",
