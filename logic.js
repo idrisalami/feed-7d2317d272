@@ -7,7 +7,7 @@
 
   L.DEFAULTS = {
     tab: "all", type: "both", min: 3000, max: 5500, areas: [],
-    walk: 0, avail: "any", found: "any", status: "any", sort: "newest"
+    walk: 0, avail: "any", found: "any", status: "any", fav: "any", sort: "newest"
   };
 
   var PRICE_STEPS = [];
@@ -118,6 +118,7 @@
       if (state.found === "3d" && f < minusDays(today, 2)) return false;
     }
     if (state.status && state.status !== "any" && L.stateOf(item) !== state.status) return false;
+    if (state.fav === "yes" && !item.fav) return false;
     return true;
   };
 
@@ -322,7 +323,7 @@
     return out;
   };
 
-  var HASH_ORDER = ["tab", "type", "min", "max", "area", "walk", "avail", "found", "status", "sort"];
+  var HASH_ORDER = ["tab", "type", "min", "max", "area", "walk", "avail", "found", "status", "fav", "sort"];
 
   L.toHash = function (state) {
     var D = L.DEFAULTS, parts = [];
@@ -361,6 +362,7 @@
     if (raw.avail != null && /^(any|now|\d{4}-\d{2})$/.test(raw.avail)) out.avail = raw.avail;
     if (has(["any", "today", "3d"], raw.found)) out.found = raw.found;
     if (raw.status === "any" || raw.status === "none" || has(L.STATES, raw.status)) out.status = raw.status;
+    if (has(["any", "yes"], raw.fav)) out.fav = raw.fav;
     if (has(["newest", "cheapest", "closest", "soonest"], raw.sort)) out.sort = raw.sort;
     if (raw.area != null) {
       var names = raw.area.split(",").filter(function (n) { return n; });
@@ -407,6 +409,7 @@
     if (state.status && state.status !== D.status) {
       chips.push({ key: "status", label: state.status === "none" ? "Not contacted" : (L.STATUS_LABELS[state.status] || state.status) });
     }
+    if (state.fav === "yes") chips.push({ key: "fav", label: "♥ Favorites" });
     return chips;
   };
 
@@ -481,6 +484,32 @@
     if (u.time) e.time = u.time; else delete e.time;
     if (u.notes) e.notes = u.notes; else delete e.notes;
     delete e.undo;
+    return s;
+  };
+
+  // ---- Favorites: a top-level list in statuses.json ----
+  L.favKey = function (rec) {
+    if (!rec) return null;
+    if (rec.path || rec.url) return rec.path || rec.url;
+    return "unit:" + rec.building + "#" + rec.unit;
+  };
+
+  function favList(statuses) {
+    return statuses && Array.isArray(statuses.favorites) ? statuses.favorites : [];
+  }
+
+  L.isFav = function (rec, statuses) {
+    var k = L.favKey(rec);
+    return favList(statuses).some(function (f) { return f && f.key === k; });
+  };
+
+  L.applyFav = function (statuses, rec, on, label, date) {
+    var s = base(statuses), k = L.favKey(rec);
+    if (!Array.isArray(s.favorites)) s.favorites = [];
+    var i = -1;
+    s.favorites.forEach(function (f, j) { if (i < 0 && f && f.key === k) i = j; });
+    if (on && i < 0) s.favorites.push({ key: k, label: String(label || k), date: date });
+    if (!on) s.favorites = s.favorites.filter(function (f) { return !(f && f.key === k); });
     return s;
   };
 

@@ -154,6 +154,10 @@
   .dropbtn:hover { color: var(--text); }
   .dropbtn.undo { color: var(--accent); }
   .dropbtn:disabled { cursor: default; opacity: 0.7; }
+  .favbtn { flex: none; border: 0; background: none; padding: 9px 0 1px; font-size: 17px; line-height: 1; color: var(--muted); cursor: pointer; }
+  .favbtn:hover { color: var(--hot); }
+  .favbtn[aria-pressed="true"] { color: var(--hot); }
+  .favbtn:disabled { cursor: default; opacity: 0.7; }
   .sync { font-size: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-top: 8px; }
   .sync p { margin: 0 0 8px; line-height: 1.4; }
   .sync ol { margin: 0 0 10px; padding-left: 20px; line-height: 1.5; }
@@ -491,6 +495,14 @@
       a.setAttribute("aria-label", "Open on " + name);
       acts.appendChild(a);
     }
+    var fb = el("button", "favbtn", it.fav ? "♥" : "♡");
+    fb.type = "button";
+    fb.disabled = !!it.saving;
+    fb.setAttribute("aria-pressed", it.fav ? "true" : "false");
+    fb.setAttribute("aria-label", (it.fav ? "Unfavorite " : "Favorite ") + title);
+    fb.title = it.fav ? "Remove from favorites" : "Add to favorites";
+    fb.addEventListener("click", function () { favClick(it, title); });
+    acts.appendChild(fb);
     var canUndo = F.canUndo(it);
     if (canUndo || F.stateOf(it) !== "dropped") {
       var db = el("button", "dropbtn" + (canUndo ? " undo" : ""), it.saving ? "Saving…" : canUndo ? "Undo" : "Drop");
@@ -648,6 +660,20 @@
       schips.appendChild(b);
     });
     controls.appendChild(group("Status", schips));
+
+    var nfav = tabItems.filter(function (it) { return it.fav; }).length;
+    var fchips = el("div", "tchips");
+    fchips.setAttribute("role", "group");
+    fchips.setAttribute("aria-label", "Favorites");
+    [["any", "Any", null], ["yes", "♥ Favorites", nfav]].forEach(function (o) {
+      var b = el("button", "tchip", o[1]);
+      b.type = "button";
+      b.setAttribute("aria-pressed", state.fav === o[0] ? "true" : "false");
+      if (o[2] != null) b.appendChild(el("span", "n", String(o[2])));
+      b.addEventListener("click", function () { change("fav", o[0]); });
+      fchips.appendChild(b);
+    });
+    controls.appendChild(group("Favorites", fchips));
   }
 
   function removeChip(key) {
@@ -790,22 +816,33 @@
   function restatus() {
     items.streeteasy.concat(items.buildings).forEach(function (it) {
       it.st = F.statusFor(it.rec, statuses);
+      it.fav = F.isFav(it.rec, statuses);
       it.node = null;
     });
   }
   function dropClick(it, undo, label) {
+    save(it, function () { dropClick(it, undo, label); }, function (cur) {
+      return undo ? F.applyUndo(cur, it.rec) : F.applyDrop(cur, it.rec, nyToday());
+    }, (undo ? "Undo drop: " : "Drop: ") + label + " (from the page)");
+  }
+  function favClick(it, label) {
+    var on = !it.fav;
+    save(it, function () { favClick(it, label); }, function (cur) {
+      return F.applyFav(cur, it.rec, on, label, nyToday());
+    }, (on ? "Favorite: " : "Unfavorite: ") + label + " (from the page)");
+  }
+  // Saves one change to statuses.json; without a token, asks for one and replays `again` after.
+  function save(it, again, mutate, msg) {
     var token = getToken();
     if (!token) {
-      pending = { it: it, undo: undo, label: label };
+      pending = again;
       syncOpen = true; syncMsg = null;
       render();
       tokenInput.focus();
       return;
     }
     it.saving = true; it.node = null; render();
-    F.ghSave(window.fetch.bind(window), token, function (cur) {
-      return undo ? F.applyUndo(cur, it.rec) : F.applyDrop(cur, it.rec, nyToday());
-    }, (undo ? "Undo drop: " : "Drop: ") + label + " (from the page)")
+    F.ghSave(window.fetch.bind(window), token, mutate, msg)
       .then(function (next) {
         it.saving = false;
         statuses = next; syncMsg = null;
@@ -824,7 +861,7 @@
   var tokenInput = el("input");
   var syncBox = (function () {
     var box = el("div", "sync");
-    box.appendChild(el("p", null, "To drop cards from this page, connect it to GitHub once on this device."));
+    box.appendChild(el("p", null, "To drop or favorite cards from this page, connect it to GitHub once on this device."));
     var ol = el("ol");
     var li = el("li");
     li.appendChild(document.createTextNode("Create a "));
@@ -851,7 +888,7 @@
       tokenInput.value = "";
       syncOpen = false;
       var p = pending; pending = null;
-      if (p) dropClick(p.it, p.undo, p.label); else render();
+      if (p) p(); else render();
     }
     save.addEventListener("click", doSave);
     tokenInput.addEventListener("keydown", function (e) { if (e.key === "Enter") doSave(); });
@@ -917,6 +954,7 @@
         r._urgent = isUrgent(r);
         var it = F.normalize(r, r.source || "streeteasy", i);
         it.st = F.statusFor(r, statuses);
+        it.fav = F.isFav(r, statuses);
         return it;
       });
       feeds.streeteasy = feed; setCount("streeteasy", rows.length);
@@ -931,6 +969,7 @@
       items.buildings = (feed.units || []).map(function (r, i) {
         var it = F.normalize(r, "building", i);
         it.st = F.statusFor(r, statuses);
+        it.fav = F.isFav(r, statuses);
         return it;
       });
       feeds.buildings = feed; setCount("buildings", items.buildings.length);
