@@ -160,6 +160,7 @@
   };
 
   L.listingUnit = function (rec) {
+    if (rec && rec.unit != null && String(rec.unit) !== "") return L.unitKey(rec.unit);
     var addr = String((rec && rec.address) || ""), i = addr.indexOf("#");
     if (i >= 0) return L.unitKey(addr.slice(i + 1).split(/\s/)[0]);
     var parts = String((rec && rec.path) || "").split("/").filter(function (p) { return p; });
@@ -211,7 +212,7 @@
     units.forEach(function (e) {
       // Hidden-address listings (e.g. Corcoran) are pinned by their feed path instead.
       if (e && e.listing) {
-        if (rec && rec.path === e.listing && !out.unit) out.unit = e;
+        if (rec && (rec.path || rec.url) === e.listing && !out.unit) out.unit = e;
         return;
       }
       if (!sameBuilding(e, id, street)) return;
@@ -414,6 +415,129 @@
     out.tab = state.tab;
     out.sort = state.sort;
     return out;
+  };
+
+  // ---- Drop from the page: edits statuses.json in the feed repo ----
+
+  var DROP_NOTE = "Dropped from the page";
+
+  function clone(x) { return JSON.parse(JSON.stringify(x)); }
+
+  // The statuses.json entry that will match this card: by building id, by street, or pinned by feed path.
+  L.dropEntryFor = function (rec) {
+    var id = L.buildingId(rec), u = L.listingUnit(rec), raw = rawUnit(rec).trim();
+    var addr = String(rec.address || ""), hash = addr.indexOf("#");
+    var street = (hash >= 0 ? addr.slice(0, hash) : addr).trim();
+    if (u && id) {
+      var e = { building: id };
+      if (street) e.address = street;
+      e.unit = raw;
+      return e;
+    }
+    if (u && street) return { address: street, unit: raw };
+    return { listing: rec.path || rec.url, address: addr.trim() || rec.area || "Unknown", unit: raw || "?" };
+  };
+
+  function base(statuses) {
+    var s = statuses && typeof statuses === "object" ? clone(statuses) : {};
+    if (!Array.isArray(s.units)) s.units = [];
+    if (!Array.isArray(s.buildings)) s.buildings = [];
+    return s;
+  }
+
+  L.applyDrop = function (statuses, rec, date) {
+    var s = base(statuses), e = L.statusFor(rec, s).unit;
+    if (e && e.state === "dropped") return s;
+    if (e) {
+      var undo = { state: e.state, date: e.date };
+      if (e.time) undo.time = e.time;
+      if (Array.isArray(e.notes)) undo.notes = e.notes.slice();
+      e.undo = undo;
+      e.state = "dropped";
+      e.date = date;
+      delete e.time;
+      e.notes = (Array.isArray(e.notes) ? e.notes : []).concat([DROP_NOTE]);
+      return s;
+    }
+    var n = L.dropEntryFor(rec);
+    n.state = "dropped";
+    n.date = date;
+    n.notes = [DROP_NOTE];
+    n.undo = "remove";
+    s.units.push(n);
+    return s;
+  };
+
+  L.applyUndo = function (statuses, rec) {
+    var s = base(statuses), e = L.statusFor(rec, s).unit;
+    if (!e || !e.undo) return s;
+    if (e.undo === "remove") {
+      s.units.splice(s.units.indexOf(e), 1);
+      return s;
+    }
+    var u = e.undo;
+    e.state = u.state;
+    e.date = u.date;
+    if (u.time) e.time = u.time; else delete e.time;
+    if (u.notes) e.notes = u.notes; else delete e.notes;
+    delete e.undo;
+    return s;
+  };
+
+  L.canUndo = function (item) {
+    return !!(item && item.st && item.st.unit && item.st.unit.undo);
+  };
+
+  L.textToB64 = function (text) {
+    var bytes = new TextEncoder().encode(text), bin = "";
+    for (var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  };
+
+  L.b64ToText = function (b64) {
+    var bin = atob(String(b64).replace(/\s/g, "")), bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  };
+
+  L.GH_API = "https://api.github.com/repos/idrisalami/feed-7d2317d272/contents/statuses.json";
+
+  function ghHeaders(token) {
+    return { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" };
+  }
+
+  function ghFail(res) {
+    var err = new Error("GitHub " + res.status);
+    err.status = res.status;
+    throw err;
+  }
+
+  L.ghRead = function (fetchFn, token) {
+    return fetchFn(L.GH_API, { headers: ghHeaders(token), cache: "no-store" }).then(function (res) {
+      if (!res.ok) ghFail(res);
+      return res.json();
+    }).then(function (j) {
+      return { data: JSON.parse(L.b64ToText(j.content)), sha: j.sha };
+    });
+  };
+
+  // Read, change, write. One retry when someone else wrote in between (409/422).
+  L.ghSave = function (fetchFn, token, mutate, message) {
+    function attempt(left) {
+      return L.ghRead(fetchFn, token).then(function (cur) {
+        var next = mutate(cur.data);
+        if (JSON.stringify(next) === JSON.stringify(cur.data)) return cur.data;
+        var body = { message: message, content: L.textToB64(JSON.stringify(next, null, 2) + "\n"), sha: cur.sha };
+        var h = ghHeaders(token);
+        h["Content-Type"] = "application/json";
+        return fetchFn(L.GH_API, { method: "PUT", headers: h, body: JSON.stringify(body) }).then(function (res) {
+          if (res.ok) return next;
+          if ((res.status === 409 || res.status === 422) && left > 0) return attempt(left - 1);
+          ghFail(res);
+        });
+      });
+    }
+    return attempt(1);
   };
 
   if (typeof module === "object" && module.exports) module.exports = L;

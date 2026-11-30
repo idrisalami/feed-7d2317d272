@@ -127,7 +127,7 @@
   .strip.st-building .lab::before { background: transparent; box-shadow: inset 0 0 0 1.5px currentColor; }
   .strip.st-building .when { color: var(--muted); font-weight: 600; }
   .card.dropped .thumb { filter: grayscale(1); opacity: 0.55; }
-  .card.dropped .main, .card.dropped .foot { opacity: 0.5; }
+  .card.dropped .main, .card.dropped .more, .card.dropped .srclink { opacity: 0.5; }
   .price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 8px; }
   .rent { font-weight: 750; font-size: 22px; letter-spacing: -0.01em; line-height: 1.15; }
   .rent.dropped { color: var(--drop); }
@@ -143,12 +143,25 @@
   .tag.src { background: transparent; border: 1px solid var(--line); color: var(--muted); padding: 1px 6px; }
 
   .foot { position: relative; margin-top: 10px; border-top: 1px solid var(--line); }
-  .more > summary { list-style: none; cursor: pointer; font-size: 14px; font-weight: 600; color: var(--muted); padding: 9px 140px 1px 0; }
+  .more > summary { list-style: none; cursor: pointer; font-size: 14px; font-weight: 600; color: var(--muted); padding: 9px 210px 1px 0; }
   .more > summary::-webkit-details-marker { display: none; }
   .more > summary::after { content: " \25BE"; }
   .more[open] > summary::after { content: " \25B4"; }
-  .srclink { position: absolute; top: 0; right: 0; padding: 9px 0 1px; font-size: 14px; font-weight: 650; color: var(--accent);
-    text-decoration: none; white-space: nowrap; max-width: 60%; overflow: hidden; text-overflow: ellipsis; }
+  .acts { position: absolute; top: 0; right: 0; display: flex; align-items: baseline; gap: 16px; max-width: 75%; }
+  .srclink { padding: 9px 0 1px; font-size: 14px; font-weight: 650; color: var(--accent); min-width: 0;
+    text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dropbtn { flex: none; border: 0; background: none; padding: 9px 0 1px; font-size: 14px; font-weight: 600; color: var(--muted); cursor: pointer; }
+  .dropbtn:hover { color: var(--text); }
+  .dropbtn.undo { color: var(--accent); }
+  .dropbtn:disabled { cursor: default; opacity: 0.7; }
+  .sync { font-size: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-top: 8px; }
+  .sync p { margin: 0 0 8px; line-height: 1.4; }
+  .sync ol { margin: 0 0 10px; padding-left: 20px; line-height: 1.5; }
+  .sync a { color: var(--accent); font-weight: 600; }
+  .sync .row2 { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .sync input { flex: 1 1 220px; min-width: 0; font-size: 14px; padding: 7px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+  .forget { font-size: 13px; color: var(--muted); padding: 4px 0 0; }
+  .warn .link { color: inherit; text-decoration: underline; padding: 0 0 0 6px; font-size: 13px; }
   .meta { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 8px 0 0; font-size: 14px; }
   .meta dt { color: var(--muted); }
   .meta dd { margin: 0; min-width: 0; }
@@ -202,6 +215,7 @@
   <header>
     <h1>Apartment finds</h1>
     <div class="sub" id="checked">Loading…</div>
+    <button class="link forget" type="button" id="forget" hidden>Forget sync token</button>
   </header>
 </div>
 <nav class="tabbar" aria-label="Source">
@@ -467,6 +481,7 @@
     if (r.unknowns && r.unknowns.length) more.appendChild(el("div", "unknown", "Unknown: " + r.unknowns.join(", ")));
     foot.appendChild(more);
 
+    var acts = el("div", "acts");
     var info = isUnit ? null : F.sourceInfo(it.source);
     var url = isUnit ? r.url && safeUrl(r.url, HOSTS[r.landlord]) : info && r.url && safeUrl(r.url, info.host);
     if (url) {
@@ -474,8 +489,18 @@
       var a = el("a", "srclink", name + " ↗");
       a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer";
       a.setAttribute("aria-label", "Open on " + name);
-      foot.appendChild(a);
+      acts.appendChild(a);
     }
+    var canUndo = F.canUndo(it);
+    if (canUndo || F.stateOf(it) !== "dropped") {
+      var db = el("button", "dropbtn" + (canUndo ? " undo" : ""), it.saving ? "Saving…" : canUndo ? "Undo" : "Drop");
+      db.type = "button";
+      db.disabled = !!it.saving;
+      db.setAttribute("aria-label", (canUndo ? "Undo drop of " : "Drop ") + title);
+      db.addEventListener("click", function () { dropClick(it, canUndo, title); });
+      acts.appendChild(db);
+    }
+    foot.appendChild(acts);
     c.appendChild(foot);
     return c;
   }
@@ -718,6 +743,13 @@
     failed.forEach(function (k) {
       topBox.appendChild(el("div", "warn", k === "buildings" ? "Couldn't load building units. Pull to refresh." : "Couldn't load listings. Pull to refresh."));
     });
+    if (syncMsg) {
+      var w = el("div", "warn", syncMsg.text);
+      if (syncMsg.forget) w.appendChild(linkBtn("Forget token", function () { setToken(""); syncMsg = null; render(); }));
+      w.appendChild(linkBtn("Dismiss", function () { syncMsg = null; render(); }));
+      topBox.appendChild(w);
+    }
+    if (syncOpen) topBox.appendChild(syncBox);
     if (tab === "buildings" && feeds.buildings) topBox.appendChild(sourcesBox(feeds.buildings));
 
     list.textContent = "";
@@ -736,6 +768,100 @@
       list.appendChild(it.node);
     });
   }
+
+  // ---- drop / undo: saved to statuses.json in the feed repo through the GitHub API ----
+  var TOKEN = "feed.ghToken";
+  var statuses = null;
+  var syncOpen = false, syncMsg = null, pending = null;
+  var forgetBtn = document.getElementById("forget");
+  function linkBtn(text, onClick) {
+    var b = el("button", "link", text);
+    b.type = "button";
+    b.addEventListener("click", onClick);
+    return b;
+  }
+  function getToken() {
+    try { return window.localStorage.getItem(TOKEN) || ""; } catch (e) { return ""; }
+  }
+  function setToken(t) {
+    try { if (t) window.localStorage.setItem(TOKEN, t); else window.localStorage.removeItem(TOKEN); } catch (e) {}
+    forgetBtn.hidden = !getToken();
+  }
+  function restatus() {
+    items.streeteasy.concat(items.buildings).forEach(function (it) {
+      it.st = F.statusFor(it.rec, statuses);
+      it.node = null;
+    });
+  }
+  function dropClick(it, undo, label) {
+    var token = getToken();
+    if (!token) {
+      pending = { it: it, undo: undo, label: label };
+      syncOpen = true; syncMsg = null;
+      render();
+      tokenInput.focus();
+      return;
+    }
+    it.saving = true; it.node = null; render();
+    F.ghSave(window.fetch.bind(window), token, function (cur) {
+      return undo ? F.applyUndo(cur, it.rec) : F.applyDrop(cur, it.rec, nyToday());
+    }, (undo ? "Undo drop: " : "Drop: ") + label + " (from the page)")
+      .then(function (next) {
+        it.saving = false;
+        statuses = next; syncMsg = null;
+        restatus(); render();
+      })
+      .catch(function (err) {
+        var s = err && err.status;
+        it.saving = false; it.node = null;
+        syncMsg = s === 401 || s === 403 || s === 404
+          ? { text: "GitHub refused the sync token, so nothing was saved.", forget: true }
+          : { text: "Couldn't save. Check your connection and try again." };
+        render();
+      });
+  }
+
+  var tokenInput = el("input");
+  var syncBox = (function () {
+    var box = el("div", "sync");
+    box.appendChild(el("p", null, "To drop cards from this page, connect it to GitHub once on this device."));
+    var ol = el("ol");
+    var li = el("li");
+    li.appendChild(document.createTextNode("Create a "));
+    var a = el("a", null, "fine-grained token");
+    a.href = "https://github.com/settings/personal-access-tokens/new"; a.target = "_blank"; a.rel = "noopener noreferrer";
+    li.appendChild(a);
+    li.appendChild(document.createTextNode(" with access to only the repository feed-7d2317d272."));
+    ol.appendChild(li);
+    ol.appendChild(el("li", null, "Under Repository permissions, set Contents to Read and write. Nothing else."));
+    ol.appendChild(el("li", null, "Paste it below. It is kept in this browser only."));
+    box.appendChild(ol);
+    var row = el("div", "row2");
+    tokenInput.type = "password"; tokenInput.autocomplete = "off"; tokenInput.spellcheck = false;
+    tokenInput.placeholder = "github_pat_…";
+    tokenInput.setAttribute("aria-label", "GitHub token");
+    var save = el("button", "btn primary", "Save");
+    save.type = "button";
+    var cancel = el("button", "btn", "Cancel");
+    cancel.type = "button";
+    function doSave() {
+      var t = tokenInput.value.trim();
+      if (!t) { tokenInput.focus(); return; }
+      setToken(t);
+      tokenInput.value = "";
+      syncOpen = false;
+      var p = pending; pending = null;
+      if (p) dropClick(p.it, p.undo, p.label); else render();
+    }
+    save.addEventListener("click", doSave);
+    tokenInput.addEventListener("keydown", function (e) { if (e.key === "Enter") doSave(); });
+    cancel.addEventListener("click", function () { syncOpen = false; pending = null; tokenInput.value = ""; render(); });
+    row.appendChild(tokenInput); row.appendChild(save); row.appendChild(cancel);
+    box.appendChild(row);
+    return box;
+  })();
+  forgetBtn.hidden = !getToken();
+  forgetBtn.addEventListener("click", function () { setToken(""); syncMsg = null; render(); });
 
   // ---- events ----
   tabs.forEach(function (b) {
@@ -784,7 +910,8 @@
   var statusesP = load("statuses.json").catch(function () { return null; });
   Promise.all([load("listings.json"), statusesP])
     .then(function (got) {
-      var feed = got[0], statuses = got[1];
+      var feed = got[0];
+      statuses = got[1];
       var rows = (feed.listings || []).filter(function (r) { return r.source !== "facebook"; });
       items.streeteasy = rows.map(function (r, i) {
         r._urgent = isUrgent(r);
@@ -797,9 +924,15 @@
     .catch(function () { feeds.streeteasy = null; })
     .then(function () { updateAllCount(); render(); });
 
-  load("buildings.json")
-    .then(function (feed) {
-      items.buildings = (feed.units || []).map(function (r, i) { return F.normalize(r, "building", i); });
+  Promise.all([load("buildings.json"), statusesP])
+    .then(function (got) {
+      var feed = got[0];
+      statuses = got[1];
+      items.buildings = (feed.units || []).map(function (r, i) {
+        var it = F.normalize(r, "building", i);
+        it.st = F.statusFor(r, statuses);
+        return it;
+      });
       feeds.buildings = feed; setCount("buildings", items.buildings.length);
     })
     .catch(function () { feeds.buildings = null; })
