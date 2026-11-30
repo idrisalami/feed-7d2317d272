@@ -755,5 +755,12 @@
       "date": "2026-11-28",
       "time": "11:00"
     }
+  ],
+  "favorites": [
+    {
+      "key": "/building/314-west-30-street-new_york/2d",
+      "label": "320 West 30th Street #2D",
+      "date": "2026-11-30"
+    }
   ]
 }
