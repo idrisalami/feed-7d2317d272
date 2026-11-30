@@ -297,6 +297,18 @@
     "$3,850 1BR (1 month free on 18-mo lease, ~$3,636 net)",
     "Not confirmed"
    ]
+  },
+  {
+   "building": "the-thomas-eddy",
+   "address": "85 8th Avenue",
+   "unit": "5J",
+   "state": "tour_requested",
+   "date": "2026-11-29",
+   "notes": [
+    "Requested on StreetEasy 11/29",
+    "$4,675 studio (cut from $4,850)",
+    "Not confirmed"
+   ]
   }
  ],
  "buildings": [
