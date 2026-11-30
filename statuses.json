@@ -327,7 +327,8 @@
         "Not confirmed",
         "11/30: agent asked for times; offered Mon 1:10pm or Tue 12/1 1pm; asked for video tour + cheaper units nearby",
         "11/30: agent offered after 4pm today or Tue; proposed Tue 12/1 2:15pm (or today 4:30pm); asked to resend video link",
-        "11/30: video received; told agent will take it now if 1 month free, otherwise over budget; asked for cheaper units nearby"
+        "11/30: video received; told agent will take it now if 1 month free, otherwise over budget; asked for cheaper units nearby",
+        "11/30: asked for 1 month free, flat-rate counter $4,250"
       ]
     },
     {
@@ -335,15 +336,16 @@
       "address": "221 West 21st Street",
       "unit": "2C",
       "state": "tour_requested",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "notes": [
         "Requested on StreetEasy 11/29",
         "$4,550 1BR, co-op sublet (board approval)",
         "11/30: agent offered today 2 or 2:30pm (clashes with 325 W 4th); proposed today ~3:45pm, Tue 12/1 3:30pm or Wed before 4pm; asked for video",
         "11/30: agent confirmed today 3:45pm, meets in front",
-        "11/30: couldn't make 3:45; asked for 4:30pm today (or Tue 3:30pm), not confirmed"
+        "11/30: couldn't make 3:45; asked for 4:30pm today (or Tue 3:30pm), not confirmed",
+        "11/30: 4:30 today not possible; agent offered Tue 12/1 3:30pm (to confirm)"
       ],
-      "time": "16:30"
+      "time": "15:30"
     },
     {
       "listing": "craigslist:8001481440",
