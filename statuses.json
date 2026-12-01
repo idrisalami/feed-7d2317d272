@@ -696,6 +696,17 @@
         "11/30: requested on RentHop and StreetEasy; no agent reply yet",
         "$4,350 1BR, exclusive, now shown as immediate move-in; same building as #3D"
       ]
+    },
+    {
+      "listing": "craigslist:8006818386",
+      "address": "Beatiful west village studio",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
