@@ -857,6 +857,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "the-caroline-60-west-23-street-new_york",
+      "address": "60 West 23rd Street",
+      "unit": "444",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
