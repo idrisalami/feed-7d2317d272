@@ -271,7 +271,8 @@
       "notes": [
         "Requested on StreetEasy 11/28 (Tue 12/1 12pm or any time)",
         "$3,950 1BR, Fortune Realty Management",
-        "11/30: on hold, owner reviewing another applicant; agent to answer by Tue; asked for Tue 12pm if still available"
+        "11/30: on hold, owner reviewing another applicant; agent to answer by Tue; asked for Tue 12pm if still available",
+        "Also listed on Craigslist (no fee, open houses 11/21-22); that duplicate was dropped"
       ]
     },
     {
@@ -810,6 +811,17 @@
       "date": "2026-11-30",
       "notes": [
         "Dropped from the page"
+      ],
+      "undo": "remove"
+    },
+    {
+      "listing": "craigslist:8000620599",
+      "address": "Manhattan Chealse One Bedroom for rent . NO FEE $3950/m OPEN HOUSE",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Duplicate of 207 West 20th Street #4A (same $3,950 4th-floor 1BR), tracked on that card"
       ],
       "undo": "remove"
     }
