@@ -1244,6 +1244,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "address": "337 West 30th Street",
+      "unit": "2B",
+      "notes": [
+        "Offered by Pierce (Living NY), same landlord as 345 W 30th #2D",
+        "$4,000 1BR, 18-month lease with 1 month free",
+        "11/30: visited with 345 W 30th #2D. Renovated, modern, well-renovated building, brand-new kitchen appliances. Only downside: far from the office. BACKUP for now"
+      ],
+      "state": "visited",
+      "date": "2026-11-30"
     }
   ],
   "buildings": [
