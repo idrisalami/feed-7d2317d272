@@ -217,13 +217,14 @@
     {
       "address": "325 West 4th Street",
       "unit": "3R",
-      "state": "tour_booked",
+      "state": "dropped",
       "date": "2026-11-30",
       "time": "14:30",
       "notes": [
         "Requested on StreetEasy 11/27 (Tue 12/1 12pm or any time)",
         "$3,695 1BR, Brown Harris Stevens",
-        "11/29: confirmed Mon 11/30 2:30pm with Geoffrey Wigdor"
+        "11/29: confirmed Mon 11/30 2:30pm with Geoffrey Wigdor",
+        "11/30: visited, dropped (too small)"
       ]
     },
     {
