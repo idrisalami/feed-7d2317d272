@@ -633,14 +633,15 @@
       "building": "429-west-24-street-new_york",
       "address": "429 West 24th Street",
       "unit": "5D",
-      "state": "tour_booked",
+      "state": "dropped",
       "date": "2026-12-01",
       "notes": [
         "Requested on RentHop 11/30",
         "$4,550 1BR on RentHop ($4,500 on StreetEasy), available Dec 1",
         "11/30: agent replied; proposed Tue 12/1 11am or 3pm",
         "11/30: agent offered Tue 12/1 12:30pm or 1:30pm",
-        "11/30: confirmed Tue 12/1 12:30pm by email"
+        "11/30: confirmed Tue 12/1 12:30pm by email",
+        "12/1: Dropped, $4,550 too expensive. Cancelled the 12:30 tour; asked for 1 month free (would reschedule) or cheaper units nearby"
       ],
       "time": "12:30"
     },
