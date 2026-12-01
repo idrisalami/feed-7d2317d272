@@ -1320,6 +1320,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "239-west-14-street-new_york",
+      "address": "239 West 14th Street",
+      "unit": "2/G",
+      "state": "dropped",
+      "date": "2026-12-01",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
