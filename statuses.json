@@ -753,7 +753,9 @@
       "unit": "19P",
       "state": "tour_requested",
       "date": "2026-11-30",
-      "notes": "Abington House, $4,695 alcove studio (Nest Seekers). Emailed agent 11/30 for Tue ~11am or after 4:30pm, else Wed/Thu before 4pm; asked sq ft and broker/amenity fees. Awaiting reply."
+      "notes": [
+        "Abington House, $4,695 alcove studio (Nest Seekers). Emailed agent 11/30 for Tue ~11am or after 4:30pm, else Wed/Thu before 4pm; asked sq ft and broker/amenity fees. Awaiting reply."
+      ]
     },
     {
       "listing": "craigslist:7994063868",
