@@ -1287,6 +1287,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "451-west-22-street-new_york",
+      "address": "451 West 22nd Street",
+      "unit": "4F",
+      "state": "dropped",
+      "date": "2026-12-01",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
