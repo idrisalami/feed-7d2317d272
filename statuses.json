@@ -1276,6 +1276,17 @@
         "Tue 12/1 11:30am agreed by phone, confirmed by email; unit number and price requested",
         "12/1: Florian updated the invite: West 26th confirmed, 11:30-12:00"
       ]
+    },
+    {
+      "listing": "craigslist:8009027988",
+      "address": "OVERSIZED OFF-MARKET WV STUDIO OASIS___FULLY LOADED DOORMAN BLDG!",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-12-01",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
