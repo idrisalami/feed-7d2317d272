@@ -1298,6 +1298,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "253-west-15-street-new_york",
+      "address": "253 West 15th Street",
+      "unit": "28",
+      "state": "dropped",
+      "date": "2026-12-01",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
