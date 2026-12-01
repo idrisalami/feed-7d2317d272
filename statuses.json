@@ -274,14 +274,15 @@
     {
       "address": "207 West 20th Street",
       "unit": "4A",
-      "state": "tour_requested",
+      "state": "dropped",
       "date": "2026-12-01",
       "time": "12:00",
       "notes": [
         "Requested on StreetEasy 11/28 (Tue 12/1 12pm or any time)",
         "$3,950 1BR, Fortune Realty Management",
         "11/30: on hold, owner reviewing another applicant; agent to answer by Tue; asked for Tue 12pm if still available",
-        "Also listed on Craigslist (no fee, open houses 11/21-22); that duplicate was dropped"
+        "Also listed on Craigslist (no fee, open houses 11/21-22); that duplicate was dropped",
+        "12/1: Broker says already rented"
       ]
     },
     {
@@ -311,7 +312,8 @@
         "11/29 Michael: it's 641 Hudson St, $4,500; also 319 W 13th St ($4,500, not on market yet, he'll follow up). No times given yet",
         "11/30: Michael proposed Tue 12/1 2:30pm; confirmed by email. No fee, 2nd floor ~600 sq ft, $4,500",
         "11/30 eve: agent will also show 319 W 13th St ($4,500, 2nd fl, elevator) right after, ~2:50pm",
-        "12/1: Reconfirmed by email: 2:30pm today, then 319 W 13th right after"
+        "12/1: Reconfirmed by email: 2:30pm today, then 319 W 13th right after",
+        "12/1: Agent sent the application link + document list after the tour"
       ],
       "time": "14:30"
     },
@@ -1350,7 +1352,8 @@
       "date": "2026-12-01",
       "notes": [
         "12/1: StreetEasy inquiry; Yigal (Addison) replied: studio 500 sq ft, $4,350; asked move-in date",
-        "12/1: Replied: move-in Dec/ASAP; offered Wed-Fri before 4pm; asked for video and other nearby units"
+        "12/1: Replied: move-in Dec/ASAP; offered Wed-Fri before 4pm; asked for video and other nearby units",
+        "12/1: Vacated yesterday, no video yet; showing today 4-5pm and Wed 12/2 8:30-9:30am"
       ]
     },
     {
@@ -1360,7 +1363,8 @@
       "state": "tour_requested",
       "date": "2026-12-01",
       "notes": [
-        "12/1: StreetEasy inquiry sent; 1 bed $4,365 (streeteasy.com/rental/5212236); no reply yet"
+        "12/1: StreetEasy inquiry sent; 1 bed $4,365 (streeteasy.com/rental/5212236); no reply yet",
+        "12/1: Agent replied: can show Wed 12/2 at 8:00am (only there 10 min)"
       ]
     }
   ],
