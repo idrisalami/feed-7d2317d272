@@ -45,11 +45,35 @@
     corcoran: { name: "Corcoran", host: "www.corcoran.com" },
     nestseekers: { name: "Nest Seekers", host: "www.nestseekers.com" },
     craigslist: { name: "Craigslist", host: "www.craigslist.org" },
-    heller: { name: "Heller", host: "hellerorg.com" }
+    heller: { name: "Heller", host: "hellerorg.com" },
+    email: { name: "By email", host: null }
   };
   L.sourceInfo = function (source) {
     var s = Object.prototype.hasOwnProperty.call(SOURCES, source) ? SOURCES[source] : null;
     return s ? { name: s.name, host: s.host } : null;
+  };
+
+  // Hand-added listings (statuses.manual): listing fields only, skipped when the feed already has them.
+  var MANUAL_KEYS = ["source", "path", "url", "address", "area", "rent", "beds", "baths", "sqft", "available",
+    "walk_min", "photo", "rent_note", "unknowns", "first_seen", "found_at", "listed", "no_fee"];
+  L.manualRecords = function (statuses, existing) {
+    var rows = statuses && Array.isArray(statuses.manual) ? statuses.manual : [];
+    var seen = {};
+    (existing || []).forEach(function (r) { if (r && r.path) seen[r.path] = true; });
+    var out = [];
+    rows.forEach(function (m) {
+      if (!m || typeof m !== "object") return;
+      var info = L.sourceInfo(m.source);
+      if (!info || typeof m.path !== "string" || !m.path || seen[m.path]) return;
+      if (typeof m.address !== "string" || !m.address) return;
+      if (typeof m.rent !== "number" || typeof m.beds !== "number") return;
+      var r = { manual: true };
+      MANUAL_KEYS.forEach(function (k) { if (m[k] !== undefined) r[k] = m[k]; });
+      if (!info.host) delete r.url;
+      seen[m.path] = true;
+      out.push(r);
+    });
+    return out;
   };
 
   L.availability = function (item, today) {

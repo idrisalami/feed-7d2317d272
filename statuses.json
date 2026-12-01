@@ -1540,5 +1540,77 @@
       "label": "226 West 15th Street #1A",
       "date": "2026-12-01"
     }
+  ],
+  "manual": [
+    {
+      "source": "streeteasy",
+      "path": "/building/345-west-30-street-new_york/2d",
+      "url": "https://streeteasy.com/building/345-west-30-street-new_york/2d",
+      "address": "345 West 30th Street #2D",
+      "area": "Hudson Yards",
+      "rent": 3850,
+      "beds": 1,
+      "available": "2026-11-23",
+      "walk_min": 17,
+      "photo": "https://photos.zillowstatic.com/fp/78cbfc21bd51ec9bfe39388c40d70473-p_e.webp",
+      "rent_note": "12-month lease, or 18 months with 1 month free",
+      "unknowns": [
+        "size unknown",
+        "no-fee status unknown"
+      ],
+      "first_seen": "2026-11-29",
+      "found_at": "2026-11-30T12:00:00-05:00"
+    },
+    {
+      "source": "email",
+      "path": "manual:309-west-30th-street/5d",
+      "address": "309 West 30th Street #5D",
+      "area": "Chelsea",
+      "rent": 3875,
+      "beds": 1,
+      "rent_note": "12-month lease, or 18 months with 1 month free",
+      "unknowns": [
+        "size unknown",
+        "walk time unknown",
+        "available date unknown",
+        "no-fee status unknown"
+      ],
+      "first_seen": "2026-11-29",
+      "found_at": "2026-11-30T12:00:00-05:00"
+    },
+    {
+      "source": "email",
+      "path": "manual:309-west-30th-street/6d",
+      "address": "309 West 30th Street #6D",
+      "area": "Chelsea",
+      "rent": 3995,
+      "beds": 1,
+      "rent_note": "12-month lease, or 18 months with 1 month free",
+      "unknowns": [
+        "size unknown",
+        "walk time unknown",
+        "available date unknown",
+        "no-fee status unknown"
+      ],
+      "first_seen": "2026-11-29",
+      "found_at": "2026-11-30T12:00:00-05:00"
+    },
+    {
+      "source": "email",
+      "path": "manual:337-west-30th-street/2b",
+      "address": "337 West 30th Street #2B",
+      "area": "Chelsea",
+      "rent": 4000,
+      "beds": 1,
+      "rent_note": "12-month lease, or 18 months with 1 month free",
+      "unknowns": [
+        "size unknown",
+        "walk time unknown",
+        "available date unknown",
+        "no-fee status unknown"
+      ],
+      "first_seen": "2026-11-29",
+      "found_at": "2026-11-30T12:00:00-05:00"
+    }
   ]
 }

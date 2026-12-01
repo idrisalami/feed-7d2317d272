@@ -440,7 +440,7 @@
     price.appendChild(el("span", "rent" + (dropped ? " dropped" : ""), money(r.rent)));
     if (dropped) price.appendChild(el("s", null, money(r.prev_rent)));
     main.appendChild(price);
-    if (isUnit && r.rent_note) main.appendChild(el("small", "note", r.rent_note));
+    if ((isUnit || r.manual) && r.rent_note) main.appendChild(el("small", "note", r.rent_note));
 
     var title = isUnit
       ? r.building + (r.unit ? (/^[0-9A-Za-z-]+$/.test(r.unit) ? " #" : " · ") + r.unit : "")
@@ -950,6 +950,7 @@
       var feed = got[0];
       statuses = got[1];
       var rows = (feed.listings || []).filter(function (r) { return r.source !== "facebook"; });
+      rows = rows.concat(F.manualRecords(statuses, rows));
       items.streeteasy = rows.map(function (r, i) {
         r._urgent = isUrgent(r);
         var it = F.normalize(r, r.source || "streeteasy", i);
