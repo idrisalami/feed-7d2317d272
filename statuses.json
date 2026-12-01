@@ -934,6 +934,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "754-greenwich-street-new_york",
+      "address": "754 Greenwich Street",
+      "unit": "4B",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
