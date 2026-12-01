@@ -177,7 +177,8 @@
         "Not confirmed",
         "12/1: Anne (Buchbinder) replied: now $3,975, move-in around 12/21, private showings from 12/2; wants her questionnaire answered first",
         "12/1: Sent questionnaire answers; asked to view Wed 12/2 before 4pm and for a video",
-        "12/1: Rent lowered to $3,975 (was $4,100) per Anne; favorited"
+        "12/1: Rent lowered to $3,975 (was $4,100) per Anne; favorited",
+        "12/1: Anne: no videos; pointed to 255 W 22nd #2C on StreetEasy; Wed 12/2 time not confirmed yet"
       ]
     },
     {
@@ -1333,6 +1334,26 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "401-west-22-street-new_york",
+      "address": "401 West 22nd Street",
+      "unit": "7F",
+      "state": "tour_requested",
+      "date": "2026-12-01",
+      "notes": [
+        "12/1: StreetEasy inquiry; Yigal (Addison) replied: studio 500 sq ft, $4,350; asked move-in date"
+      ]
+    },
+    {
+      "building": "223-west-16-street-new_york",
+      "address": "223 West 16th Street",
+      "unit": "2V",
+      "state": "tour_requested",
+      "date": "2026-12-01",
+      "notes": [
+        "12/1: StreetEasy inquiry sent; 1 bed $4,365 (streeteasy.com/rental/5212236); no reply yet"
+      ]
     }
   ],
   "buildings": [
