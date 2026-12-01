@@ -748,6 +748,16 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "address": "160 W 22nd St",
+      "unit": "606",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
