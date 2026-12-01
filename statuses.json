@@ -879,6 +879,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "205-west-13-street-new_york",
+      "address": "205 West 13th Street",
+      "unit": "4T",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
