@@ -174,7 +174,8 @@
         "Requested on StreetEasy 11/26 (Mon 11/30 12:30pm or any time)",
         "Not confirmed",
         "12/1: Anne (Buchbinder) replied: now $3,975, move-in around 12/21, private showings from 12/2; wants her questionnaire answered first",
-        "12/1: Sent questionnaire answers; asked to view Wed 12/2 before 4pm and for a video"
+        "12/1: Sent questionnaire answers; asked to view Wed 12/2 before 4pm and for a video",
+        "12/1: Rent lowered to $3,975 (was $4,100) per Anne; favorited"
       ]
     },
     {
@@ -1447,6 +1448,11 @@
       "key": "craigslist:8000620599",
       "label": "Manhattan Chealse One Bedroom for rent . NO FEE $3950/m OPEN HOUSE",
       "date": "2026-11-30"
+    },
+    {
+      "key": "/building/226-west-15-street-new_york/1a",
+      "label": "226 West 15th Street #1A",
+      "date": "2026-12-01"
     }
   ]
 }
