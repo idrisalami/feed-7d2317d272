@@ -868,6 +868,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "140-waverly-place-new_york",
+      "address": "140 Waverly Place",
+      "unit": "2C",
+      "state": "dropped",
+      "date": "2026-11-30",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
