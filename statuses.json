@@ -156,12 +156,13 @@
       "building": "366-west-23-street-new_york",
       "address": "366 West 23rd Street",
       "unit": "2A",
-      "state": "tour_requested",
+      "state": "dropped",
       "date": "2026-11-30",
       "time": "12:00",
       "notes": [
         "Requested on StreetEasy 11/26 (Mon 11/30 12:00pm or any time)",
-        "Not confirmed"
+        "Not confirmed",
+        "12/1: StreetEasy shows Rented 11/24; no agent reply"
       ]
     },
     {
