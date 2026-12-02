@@ -1381,6 +1381,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "263-west-19-street-new_york",
+      "address": "263 West 19th Street",
+      "unit": "5NE",
+      "state": "dropped",
+      "date": "2026-12-02",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
