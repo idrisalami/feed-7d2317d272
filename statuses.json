@@ -1370,6 +1370,17 @@
         "12/1: StreetEasy inquiry sent; 1 bed $4,365 (streeteasy.com/rental/5212236); no reply yet",
         "12/1: Agent replied: can show Wed 12/2 at 8:00am (only there 10 min)"
       ]
+    },
+    {
+      "building": "251-west-15-street-new_york",
+      "address": "251 West 15th Street",
+      "unit": "25",
+      "state": "dropped",
+      "date": "2026-12-02",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
