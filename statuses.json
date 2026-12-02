@@ -150,7 +150,8 @@
         "11/30: countered $3,900 or $4,000 with 2 weeks free; apply now, move in Dec 4-5",
         "12/1: No reply to the offer yet; follow-up sent to Ari",
         "12/1: Ari called; waiting on owner decision on the counter; he asked about the offer and applicant background",
-        "12/1 eve: Ari: owner counters $3,950, pending application approval"
+        "12/1 eve: Ari: owner counters $3,950, pending application approval",
+        "12/2 PM: Ari follow-up: wants to know if you want an application at $3,950"
       ],
       "time": "12:50"
     },
@@ -684,7 +685,7 @@
       "building": "314-west-30-street-new_york",
       "address": "320 West 30th Street",
       "unit": "2D",
-      "state": "tour_requested",
+      "state": "dropped",
       "date": "2026-11-30",
       "notes": [
         "Inquiry sent on StreetEasy",
@@ -693,7 +694,8 @@
         "11/30: replied with move-in and qualification info; asked to see it this week",
         "11/30: agent asked about credit; replied credit history is new, qualify on income; asked for Wed/Thu before 4pm",
         "11/30: agent: without credit, building requires guarantor at 80x rent or Insurent; no viewing time yet",
-        "12/1: Needs a guarantor (80x) or Insurent, about 1 month extra. Last try: asked for 1 month free or other units without this requirement"
+        "12/1: Needs a guarantor (80x) or Insurent, about 1 month extra. Last try: asked for 1 month free or other units without this requirement",
+        "12/2: StreetEasy shows it OFF-MARKET"
       ]
     },
     {
@@ -1371,7 +1373,8 @@
       "date": "2026-12-01",
       "notes": [
         "12/1: StreetEasy inquiry sent; 1 bed $4,365 (streeteasy.com/rental/5212236); no reply yet",
-        "12/1: Agent replied: can show Wed 12/2 at 8:00am (only there 10 min)"
+        "12/1: Agent replied: can show Wed 12/2 at 8:00am (only there 10 min)",
+        "12/2: 8am Wed slot passed (no reply sent); agent now offers Thu 12/3 1:10pm (10 min only)"
       ]
     },
     {
