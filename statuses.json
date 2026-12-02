@@ -1416,6 +1416,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "the-andrea-261-west-24th-street-new_york",
+      "address": "261 West 24th Street",
+      "unit": "5H",
+      "state": "dropped",
+      "date": "2026-12-02",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
