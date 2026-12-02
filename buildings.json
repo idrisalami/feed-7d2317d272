@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02T14:11:21.817301+00:00",
+ "checked_at": "2026-12-02T18:09:33.852854+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -22,7 +22,7 @@
    "landlord": "Related",
    "page": "https://www.relatedrentals.com/search?city%5B%5D=New%20York%20City&property%5B%5D=The%20Westminster",
    "ok": true,
-   "units_listed": 4,
+   "units_listed": 5,
    "matches": 0
   },
   {
@@ -150,8 +150,8 @@
    "landlord": "Brodsky",
    "page": "https://www.brodsky.com/rentals/greenwich-village/24-fifth-avenue",
    "ok": true,
-   "units_listed": 1,
-   "matches": 1
+   "units_listed": 0,
+   "matches": 0
   },
   {
    "building": "Chelsea Centro",
@@ -217,7 +217,7 @@
    "floor": 8,
    "rent": 4604,
    "rent_note": "incl. required monthly fees · 12-month lease",
-   "available": "2026-12-04",
+   "available": "2026-12-03",
    "available_now": false,
    "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-857",
    "walk_min": 22,
@@ -236,7 +236,7 @@
    "floor": 1,
    "rent": 4613,
    "rent_note": "incl. required monthly fees · 12-month lease",
-   "available": "2026-12-04",
+   "available": "2026-12-03",
    "available_now": false,
    "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-162",
    "walk_min": 22,
@@ -274,7 +274,7 @@
    "floor": 4,
    "rent": 4643,
    "rent_note": "incl. required monthly fees · 12-month lease",
-   "available": "2026-12-04",
+   "available": "2026-12-03",
    "available_now": false,
    "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-441",
    "walk_min": 22,
@@ -293,7 +293,7 @@
    "floor": 7,
    "rent": 4663,
    "rent_note": "incl. required monthly fees · 12-month lease",
-   "available": "2026-12-04",
+   "available": "2026-12-03",
    "available_now": false,
    "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-742",
    "walk_min": 22,
@@ -390,7 +390,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10069733054/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10069963953/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
@@ -412,25 +412,6 @@
    "url": "https://www.brodsky.com/rentals/west-village/140-waverly-place/140-waverly-place-apartment-2c",
    "walk_min": 15,
    "area": "West Village",
-   "first_seen": "2026-11-30",
-   "found_at": "2026-11-30T01:33:04.366173+00:00"
-  },
-  {
-   "building": "24 Fifth Avenue",
-   "landlord": "Brodsky",
-   "address": "24 Fifth Avenue",
-   "unit": "627",
-   "beds": 0,
-   "baths": null,
-   "sqft": null,
-   "floor": null,
-   "rent": 4300,
-   "rent_note": "$1,000 Reduced Security Deposit for Qualified Applicants",
-   "available": null,
-   "available_now": false,
-   "url": "https://www.brodsky.com/rentals/greenwich-village/24-fifth-avenue/24-fifth-avenue-apartment-627",
-   "walk_min": 17,
-   "area": "Greenwich Village",
    "first_seen": "2026-11-30",
    "found_at": "2026-11-30T01:33:04.366173+00:00"
   },
