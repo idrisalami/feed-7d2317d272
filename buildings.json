@@ -1,20 +1,20 @@
 {
- "checked_at": "2026-12-02T18:09:33.852854+00:00",
+ "checked_at": "2026-12-02T23:11:24.444195+00:00",
  "sources": [
   {
    "building": "AVA High Line",
    "landlord": "AvalonBay",
    "page": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line",
    "ok": true,
-   "units_listed": 20,
-   "matches": 6
+   "units_listed": 19,
+   "matches": 5
   },
   {
    "building": "21 Chelsea",
    "landlord": "UDR",
    "page": "https://www.udr.com/new-york-city-apartments/chelsea/21-chelsea/apartments-pricing/",
    "ok": true,
-   "units_listed": 9,
+   "units_listed": 8,
    "matches": 0
   },
   {
@@ -22,7 +22,7 @@
    "landlord": "Related",
    "page": "https://www.relatedrentals.com/search?city%5B%5D=New%20York%20City&property%5B%5D=The%20Westminster",
    "ok": true,
-   "units_listed": 5,
+   "units_listed": 3,
    "matches": 0
   },
   {
@@ -70,7 +70,7 @@
    "landlord": "Stonehenge",
    "page": "https://www.stonehengenyc.com/apartments",
    "ok": true,
-   "units_listed": 1,
+   "units_listed": 0,
    "matches": 0
   },
   {
@@ -201,25 +201,6 @@
    "available": "2026-12-16",
    "available_now": false,
    "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-461",
-   "walk_min": 22,
-   "area": "Chelsea",
-   "first_seen": "2026-11-30",
-   "found_at": "2026-11-30T01:33:04.366173+00:00"
-  },
-  {
-   "building": "AVA High Line",
-   "landlord": "AvalonBay",
-   "address": "525 West 28th Street",
-   "unit": "857",
-   "beds": 0,
-   "baths": 1,
-   "sqft": 587,
-   "floor": 8,
-   "rent": 4604,
-   "rent_note": "incl. required monthly fees · 12-month lease",
-   "available": "2026-12-03",
-   "available_now": false,
-   "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-857",
    "walk_min": 22,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
@@ -390,7 +371,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10069963953/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10070251787/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
