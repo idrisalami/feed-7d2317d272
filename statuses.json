@@ -1394,6 +1394,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "319-west-22-street-new_york",
+      "address": "319 West 22nd Street",
+      "unit": "3C",
+      "state": "dropped",
+      "date": "2026-12-02",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
