@@ -149,7 +149,8 @@
         "11/30: owner declined $3,700, sticking to asking $4,000",
         "11/30: countered $3,900 or $4,000 with 2 weeks free; apply now, move in Dec 4-5",
         "12/1: No reply to the offer yet; follow-up sent to Ari",
-        "12/1: Ari called; waiting on owner decision on the counter; he asked about the offer and applicant background"
+        "12/1: Ari called; waiting on owner decision on the counter; he asked about the offer and applicant background",
+        "12/1 eve: Ari: owner counters $3,950, pending application approval"
       ],
       "time": "12:50"
     },
@@ -261,14 +262,15 @@
     {
       "address": "220 West 17th Street",
       "unit": "3G",
-      "state": "tour_booked",
+      "state": "visited",
       "date": "2026-12-01",
       "time": "13:30",
       "notes": [
         "Requested on StreetEasy 11/28 (Tue 12/1 12pm or any time)",
         "$4,200 1BR, 3rd Ave Real Estate Management",
         "11/29: Phillip Bui confirmed Tue 12/1 1:30pm",
-        "11/30: confirmed Tue 12/1 1:30pm by email"
+        "11/30: confirmed Tue 12/1 1:30pm by email",
+        "12/2: Phillip: landlord agreed to the request from the tour if move-in ASAP (lease start no later than Dec 9); asks whether to apply"
       ]
     },
     {
