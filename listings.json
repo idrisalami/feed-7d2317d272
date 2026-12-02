@@ -1,6 +1,69 @@
 {
- "checked_at": "2026-12-02T18:06:56+00:00",
+ "checked_at": "2026-12-02T23:07:00+00:00",
  "listings": [
+  {
+   "path": "/building/224-sullivan-street-new_york/c4",
+   "url": "https://streeteasy.com/building/224-sullivan-street-new_york/c4",
+   "address": "224 Sullivan Street #C4",
+   "area": "Greenwich Village",
+   "rent": 3795,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-04",
+   "listed": "2026-12-02",
+   "walk_min": 22,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Fireplace",
+    "Dishwasher",
+    "Hardwood floors",
+    "Washer dryer",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/56e57a37be0fdd34180260fb7aa45c99-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-02",
+   "found_at": "2026-12-02T23:11:13+00:00"
+  },
+  {
+   "path": "/building/172-5-avenue-new_york/6h",
+   "url": "https://streeteasy.com/building/172-5-avenue-new_york/6h",
+   "address": "172 5th Avenue #6H",
+   "area": "Flatiron",
+   "rent": 3500,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-01-01",
+   "listed": "2026-12-02",
+   "walk_min": 17,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Hardwood floors",
+    "Fios available",
+    "Live in super",
+    "Storage space"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/64a5a978441c6f459cb46b5d9e563c35-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-02",
+   "found_at": "2026-12-02T23:11:13+00:00"
+  },
   {
    "path": "/building/35-christopher-street-new_york/1b",
    "url": "https://streeteasy.com/building/35-christopher-street-new_york/1b",
@@ -4006,8 +4069,8 @@
    "url": "https://streeteasy.com/building/128-mac-dougal-street-new_york/1c",
    "address": "128 MacDougal Street #1C",
    "area": "Greenwich Village",
-   "rent": 3880,
-   "prev_rent": null,
+   "rent": 3490,
+   "prev_rent": 3880,
    "beds": 1,
    "baths": 1.0,
    "sqft": null,
@@ -4184,8 +4247,8 @@
    "url": "https://streeteasy.com/building/126-mac-dougal-street-new_york/1d",
    "address": "126 MacDougal Street #1D",
    "area": "Greenwich Village",
-   "rent": 4590,
-   "prev_rent": null,
+   "rent": 4480,
+   "prev_rent": 4590,
    "beds": 1,
    "baths": 1.0,
    "sqft": null,
