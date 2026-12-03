@@ -1,6 +1,93 @@
 {
- "checked_at": "2026-12-03T14:07:12+00:00",
+ "checked_at": "2026-12-03T18:06:41+00:00",
  "listings": [
+  {
+   "path": "/building/19-jones-street-new_york/19",
+   "url": "https://streeteasy.com/building/19-jones-street-new_york/19",
+   "address": "19 Jones Street #19",
+   "area": "West Village",
+   "rent": 3695,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-03",
+   "listed": "2026-12-03",
+   "walk_min": 16,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Hardwood floors",
+    "Elevator",
+    "Fios available",
+    "Laundry"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/4aea7d2513a1e517cb3b104977a428c5-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-03",
+   "found_at": "2026-12-03T18:09:21+00:00"
+  },
+  {
+   "path": "/building/11-jones-street-new_york/19",
+   "url": "https://streeteasy.com/building/11-jones-street-new_york/19",
+   "address": "11 Jones Street #19",
+   "area": "West Village",
+   "rent": 3800,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-03",
+   "listed": "2026-12-03",
+   "walk_min": 16,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Hardwood floors",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/38eb8f2c89d54077ee832f7c4e83a450-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-03",
+   "found_at": "2026-12-03T18:09:21+00:00"
+  },
+  {
+   "path": "/building/1-bank-street-new_york/5d",
+   "url": "https://streeteasy.com/building/1-bank-street-new_york/5d",
+   "address": "1 Bank Street #5D",
+   "area": "West Village",
+   "rent": 4300,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-02-01",
+   "listed": "2026-12-03",
+   "walk_min": 7,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Elevator",
+    "Fios available",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/2df93d8dda3255f27986495ccc351812-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-03",
+   "found_at": "2026-12-03T18:09:21+00:00"
+  },
   {
    "path": "/building/777-6th-avenue/15b",
    "url": "https://streeteasy.com/building/777-6th-avenue/15b",
