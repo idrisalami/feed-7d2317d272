@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T14:10:51.009482+00:00",
+ "checked_at": "2026-12-03T18:09:31.467429+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -103,7 +103,7 @@
    "page": "https://engine.bklyngold.com/wp-json/lzn/v1/building_group_availabilities?building_group=Kadima%20Tenth%20Ave%20LLC",
    "ok": true,
    "units_listed": 4,
-   "matches": 2
+   "matches": 1
   },
   {
    "building": "Casa: 155 West 21 Street",
@@ -150,8 +150,8 @@
    "landlord": "Brodsky",
    "page": "https://www.brodsky.com/rentals/greenwich-village/24-fifth-avenue",
    "ok": true,
-   "units_listed": 0,
-   "matches": 0
+   "units_listed": 1,
+   "matches": 1
   },
   {
    "building": "Chelsea Centro",
@@ -173,8 +173,9 @@
    "building": "The Chelsea Grande",
    "landlord": "Hakimian",
    "page": "https://www.hakimian.com/?page=listings&bid=B460",
-   "ok": false,
-   "error": "HTTPError"
+   "ok": true,
+   "units_listed": 0,
+   "matches": 0
   },
   {
    "building": "The Olivia",
@@ -358,25 +359,6 @@
    "found_at": "2026-11-30T01:33:04.366173+00:00"
   },
   {
-   "building": "507 West Chelsea",
-   "landlord": "507 West Chelsea",
-   "address": "507 West 28th Street",
-   "unit": "4G",
-   "beds": 0,
-   "baths": null,
-   "sqft": null,
-   "floor": null,
-   "rent": 4400,
-   "rent_note": null,
-   "available": null,
-   "available_now": true,
-   "url": "https://507westchelsea.com/availability.html",
-   "walk_min": 20,
-   "area": "Chelsea",
-   "first_seen": "2026-11-30",
-   "found_at": "2026-11-30T01:33:04.366173+00:00"
-  },
-  {
    "building": "The Sierra Chelsea",
    "landlord": "The Sierra Chelsea",
    "address": "130 W 15th Street",
@@ -389,7 +371,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10071067048/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10071297003/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
@@ -413,6 +395,25 @@
    "area": "West Village",
    "first_seen": "2026-11-30",
    "found_at": "2026-11-30T01:33:04.366173+00:00"
+  },
+  {
+   "building": "24 Fifth Avenue",
+   "landlord": "Brodsky",
+   "address": "24 Fifth Avenue",
+   "unit": "1219",
+   "beds": 0,
+   "baths": null,
+   "sqft": null,
+   "floor": null,
+   "rent": 4450,
+   "rent_note": "$1,000 Reduced Security Deposit for Qualified Applicants",
+   "available": null,
+   "available_now": false,
+   "url": "https://www.brodsky.com/rentals/greenwich-village/24-fifth-avenue/24-fifth-avenue-apartment-1219",
+   "walk_min": 17,
+   "area": "Greenwich Village",
+   "first_seen": "2026-12-03",
+   "found_at": "2026-12-03T18:09:31.467429+00:00"
   }
  ]
 }
