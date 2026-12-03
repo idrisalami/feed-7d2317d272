@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T18:09:31.467429+00:00",
+ "checked_at": "2026-12-03T23:08:12.743304+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -118,7 +118,7 @@
    "landlord": "Ironstate",
    "page": "https://ironstate.com/property/chelsea-29/",
    "ok": true,
-   "units_listed": 3,
+   "units_listed": 2,
    "matches": 0
   },
   {
@@ -182,7 +182,7 @@
    "landlord": "The Olivia",
    "page": "https://theolivianyc.com/availabilities/",
    "ok": true,
-   "units_listed": 3,
+   "units_listed": 4,
    "matches": 0
   }
  ],
@@ -371,7 +371,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10071297003/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10071586194/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
