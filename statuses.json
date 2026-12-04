@@ -1640,6 +1640,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "listing": "craigslist:7992878874",
+      "address": "!!LARGE BRIGHT ONE BEDROOM!!    !!CHELSEA!!",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
