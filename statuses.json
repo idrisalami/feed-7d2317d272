@@ -1596,6 +1596,17 @@
         "12/4: requested on Corcoran; Corcoran confirmed receipt, agent to reach out",
         "Plan: call Corcoran Sat 12/5"
       ]
+    },
+    {
+      "building": "314-west-30-street-new_york",
+      "address": "320 West 30th Street",
+      "unit": "D2",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
