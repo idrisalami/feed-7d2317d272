@@ -1,6 +1,33 @@
 {
- "checked_at": "2026-12-04T18:05:58+00:00",
+ "checked_at": "2026-12-04T23:05:57+00:00",
  "listings": [
+  {
+   "path": "/building/49-west-16-street-new_york/a",
+   "url": "https://streeteasy.com/building/49-west-16-street-new_york/a",
+   "address": "49 West 16th Street #A",
+   "area": "Flatiron",
+   "rent": 4740,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": 475,
+   "available": "2026-12-04",
+   "listed": "2026-12-04",
+   "walk_min": 9,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/c004faa500105adfa8047fae8277486b-p_e.webp",
+   "unknowns": [
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-04",
+   "found_at": "2026-12-04T23:07:58+00:00"
+  },
   {
    "path": "/building/319-west-13-street-new_york/2b",
    "url": "https://streeteasy.com/building/319-west-13-street-new_york/2b",
@@ -4100,8 +4127,8 @@
    "url": "https://streeteasy.com/building/27-west-16-street-new_york/3f",
    "address": "27 West 16th Street #3F",
    "area": "Flatiron",
-   "rent": 3900,
-   "prev_rent": 3950,
+   "rent": 3800,
+   "prev_rent": 3900,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
