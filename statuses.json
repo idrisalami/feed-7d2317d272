@@ -26,11 +26,12 @@
     {
       "building": "110-9-avenue-new_york",
       "unit": "3Z",
-      "state": "tour_requested",
+      "state": "dropped",
       "date": "2026-11-29",
       "notes": [
         "Asked for Sun 10:00 or any time; not confirmed",
-        "11/29: not shown or mentioned during the #3A tour"
+        "11/29: not shown or mentioned during the #3A tour",
+        "12/3: rented"
       ]
     },
     {
@@ -152,7 +153,8 @@
         "12/1: Ari called; waiting on owner decision on the counter; he asked about the offer and applicant background",
         "12/1 eve: Ari: owner counters $3,950, pending application approval",
         "12/2 PM: Ari follow-up: wants to know if you want an application at $3,950",
-        "12/2: asked Ari what documents the application needs"
+        "12/2: asked Ari what documents the application needs",
+        "12/3: application link received"
       ],
       "time": "12:50"
     },
@@ -182,7 +184,8 @@
         "12/1: Anne (Buchbinder) replied: now $3,975, move-in around 12/21, private showings from 12/2; wants her questionnaire answered first",
         "12/1: Sent questionnaire answers; asked to view Wed 12/2 before 4pm and for a video",
         "12/1: Rent lowered to $3,975 (was $4,100) per Anne; favorited",
-        "12/1: Anne: no videos; pointed to 255 W 22nd #2C on StreetEasy; Wed 12/2 time not confirmed yet"
+        "12/1: Anne: no videos; pointed to 255 W 22nd #2C on StreetEasy; Wed 12/2 time not confirmed yet",
+        "12/4: StreetEasy shows $4,100 again; no reply from Anne yet"
       ]
     },
     {
@@ -264,7 +267,7 @@
     {
       "address": "220 West 17th Street",
       "unit": "3G",
-      "state": "visited",
+      "state": "dropped",
       "date": "2026-12-01",
       "time": "13:30",
       "notes": [
@@ -273,7 +276,8 @@
         "11/29: Phillip Bui confirmed Tue 12/1 1:30pm",
         "11/30: confirmed Tue 12/1 1:30pm by email",
         "12/2: Phillip: landlord agreed to the request from the tour if move-in ASAP (lease start no later than Dec 9); asks whether to apply",
-        "12/2: the request was $4,000 rent; still too expensive for a very small unit. Kept as a backup, no reply for now"
+        "12/2: the request was $4,000 rent; still too expensive for a very small unit. Kept as a backup, no reply for now",
+        "12/4: dropped (too small); told Phillip no"
       ]
     },
     {
@@ -1371,13 +1375,15 @@
       "building": "223-west-16-street-new_york",
       "address": "223 West 16th Street",
       "unit": "2V",
-      "state": "tour_requested",
-      "date": "2026-12-01",
+      "state": "tour_booked",
+      "date": "2026-12-05",
       "notes": [
         "12/1: StreetEasy inquiry sent; 1 bed $4,365 (streeteasy.com/rental/5212236); no reply yet",
         "12/1: Agent replied: can show Wed 12/2 at 8:00am (only there 10 min)",
-        "12/2: 8am Wed slot passed (no reply sent); agent now offers Thu 12/3 1:10pm (10 min only)"
-      ]
+        "12/2: 8am Wed slot passed (no reply sent); agent now offers Thu 12/3 1:10pm (10 min only)",
+        "12/4: confirmed Sat 12/5 9:00am at the building (10 min only)"
+      ],
+      "time": "09:00"
     },
     {
       "building": "251-west-15-street-new_york",
@@ -1433,6 +1439,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "366-west-23-street-new_york",
+      "address": "366 West 23rd Street",
+      "unit": "4th floor",
+      "state": "tour_requested",
+      "date": "2026-12-04",
+      "notes": [
+        "#2A is rented; agent offered this one instead",
+        "12/4: asked for the rent, size and a viewing time"
+      ]
     }
   ],
   "buildings": [
