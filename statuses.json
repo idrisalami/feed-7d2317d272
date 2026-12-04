@@ -1474,6 +1474,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "49-west-16-street-new_york",
+      "address": "49 West 16th Street",
+      "unit": "A",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
