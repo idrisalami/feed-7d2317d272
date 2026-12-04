@@ -1518,6 +1518,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "30-east-22-street-new_york",
+      "address": "30 East 22nd Street",
+      "unit": "4B",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
