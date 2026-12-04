@@ -1453,6 +1453,16 @@
         "#2A is rented; agent offered this one instead",
         "12/4: asked for the rent, size and a viewing time"
       ]
+    },
+    {
+      "address": "327 West 30th Street",
+      "unit": "7E",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
