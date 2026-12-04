@@ -684,7 +684,8 @@
       "notes": [
         "Tour requested directly on Corcoran 11/30; Corcoran confirmed receipt, agent to reach out",
         "$4,500 1BR, 9 min walk, exclusive Corcoran listing (condo)",
-        "Same building as #2D (requested on RentHop 11/30); hoping to see both"
+        "Same building as #2D (requested on RentHop 11/30); hoping to see both",
+        "12/4: no agent reply yet"
       ]
     },
     {
@@ -1584,6 +1585,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "listing": "corcoran:24100042",
+      "address": "305 West 18th Street",
+      "unit": "2H",
+      "state": "tour_requested",
+      "date": "2026-12-04",
+      "notes": [
+        "12/4: requested on Corcoran; Corcoran confirmed receipt, agent to reach out",
+        "Plan: call Corcoran Sat 12/5"
+      ]
     }
   ],
   "buildings": [
