@@ -1551,6 +1551,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "listing": "craigslist:8010249999",
+      "address": "Studio in West Village! Dishwasher!",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
