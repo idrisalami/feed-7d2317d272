@@ -1618,6 +1618,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "366-west-23-street-new_york",
+      "address": "366 West 23rd Street",
+      "unit": "4E",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
