@@ -1540,6 +1540,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "24-5-avenue-new_york",
+      "address": "24 Fifth Avenue",
+      "unit": "1219",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
