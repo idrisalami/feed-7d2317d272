@@ -1801,6 +1801,18 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "606w30-606-west-30th-street-new_york",
+      "address": "606 West 30th Street",
+      "unit": "14D",
+      "state": "tour_booked",
+      "date": "2026-12-06",
+      "time": "14:00",
+      "notes": [
+        "$4,425 studio, West Chelsea",
+        "12/5: tour booked Sun 12/6 2pm (leasing office confirmed)"
+      ]
     }
   ],
   "buildings": [
