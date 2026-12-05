@@ -1978,6 +1978,11 @@
       "key": "/building/226-west-15-street-new_york/1a",
       "label": "226 West 15th Street #1A",
       "date": "2026-12-01"
+    },
+    {
+      "key": "/building/606w30-606-west-30th-street-new_york/14d",
+      "label": "606 West 30th Street #14D",
+      "date": "2026-12-05"
     }
   ],
   "manual": [
