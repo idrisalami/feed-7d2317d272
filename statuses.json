@@ -1869,6 +1869,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "listing": "craigslist:8002032489",
+      "address": "RENOVATED CHELSEA STUDIO! 24HR DOORMAN! (W/D OPTIONS)",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-12-05",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
