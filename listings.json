@@ -2,6 +2,32 @@
  "checked_at": "2026-12-05T18:05:54+00:00",
  "listings": [
   {
+   "path": "corcoran:24092478",
+   "url": "https://www.corcoran.com/listing/for-rent/west-village/24092478/ad/2325309/regionId/1",
+   "address": "West Village (address hidden)",
+   "area": "West Village",
+   "rent": 3800,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": "2027-01-01",
+   "listed": "2026-11-17",
+   "walk_min": 16,
+   "no_fee": false,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": "https://media-cloud.corcoranlabs.com/AdAPI/NewTaxi/2325309/mediarouting.vestahub.com/Media/164187833",
+   "unknowns": [
+    "size unknown",
+    "address hidden — may duplicate a StreetEasy listing"
+   ],
+   "first_seen": "2026-12-05",
+   "found_at": "2026-12-05T23:07:53.232485+00:00",
+   "source": "corcoran"
+  },
+  {
    "path": "craigslist:8011293420",
    "url": "https://www.craigslist.org/view/d/new-york-oversized-off-market-wv-studio/dr4iq5K7g27sot8at3ShDS",
    "address": "OVERSIZED OFF-MARKET WV STUDIO OASIS___FULLY LOADED DOORMAN BLDG!",
