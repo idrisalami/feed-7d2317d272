@@ -1786,6 +1786,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "listing": "craigslist:8009028390",
+      "address": "OFF-MARKET GV STUDIO CHARMER___LNDRY BLDG - UNBEATABLE LOCATION!",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-12-05",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
