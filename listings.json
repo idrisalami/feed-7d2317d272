@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05T14:06:00+00:00",
+ "checked_at": "2026-12-05T18:05:54+00:00",
  "listings": [
   {
    "path": "craigslist:8011293420",
@@ -433,8 +433,8 @@
    "url": "https://streeteasy.com/building/1-bank-street-new_york/5d",
    "address": "1 Bank Street #5D",
    "area": "West Village",
-   "rent": 4300,
-   "prev_rent": null,
+   "rent": 3800,
+   "prev_rent": 4300,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
