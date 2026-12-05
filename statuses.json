@@ -1848,6 +1848,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "172-5-avenue-new_york",
+      "address": "172 5th Avenue",
+      "unit": "6H",
+      "state": "dropped",
+      "date": "2026-12-05",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
