@@ -1826,6 +1826,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "317-west-22-street-new_york",
+      "address": "317 West 22nd Street",
+      "unit": "3C",
+      "state": "dropped",
+      "date": "2026-12-05",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
