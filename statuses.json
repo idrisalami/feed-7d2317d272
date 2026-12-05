@@ -1724,6 +1724,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "181-thompson-street-new_york",
+      "address": "181 Thompson Street",
+      "unit": "16",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
