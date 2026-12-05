@@ -1593,25 +1593,27 @@
       "listing": "corcoran:24100042",
       "address": "305 West 18th Street",
       "unit": "2H",
-      "state": "tour_requested",
-      "date": "2026-12-04",
+      "state": "dropped",
+      "date": "2026-12-05",
       "notes": [
         "12/4: requested on Corcoran; Corcoran confirmed receipt, agent to reach out",
         "Plan: call Corcoran Sat 12/5",
-        "12/5: agent (Kay Moon) asks if a 1/15 or 2/1 move-in works"
+        "12/5: agent (Kay Moon) asks if a 1/15 or 2/1 move-in works",
+        "12/5: dropped (move-in only 1/15 or 2/1); asked the agent for other units"
       ]
     },
     {
       "building": "314-west-30-street-new_york",
       "address": "320 West 30th Street",
       "unit": "D2",
-      "state": "tour_booked",
+      "state": "visited",
       "date": "2026-12-05",
       "notes": [
         "$4,100 1BR, listed 12/2; looks like the same apartment as #2D",
         "12/4: asked the #2D broker if it is available and if the building accepts an out-of-state guarantor",
         "12/4: broker says they can try with the out-of-state guarantor; offered a viewing Sat 12/5 11am",
-        "12/5: confirmed the 11am viewing"
+        "12/5: confirmed the 11am viewing",
+        "12/5: toured; broker sent the application ($20 fee per applicant + credit check)"
       ],
       "time": "11:00"
     },
