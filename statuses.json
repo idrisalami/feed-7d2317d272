@@ -1859,6 +1859,16 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "address": "60 West 23rd Street",
+      "unit": "617",
+      "state": "dropped",
+      "date": "2026-12-05",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
