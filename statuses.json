@@ -1815,6 +1815,17 @@
         "$4,425 studio, West Chelsea",
         "12/5: tour booked Sun 12/6 2pm (leasing office confirmed)"
       ]
+    },
+    {
+      "building": "the-amanda-i",
+      "address": "264 West 21st Street",
+      "unit": "2",
+      "state": "dropped",
+      "date": "2026-12-05",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
