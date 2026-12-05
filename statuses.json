@@ -1764,6 +1764,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "listing": "craigslist:8011293420",
+      "address": "OVERSIZED OFF-MARKET WV STUDIO OASIS___FULLY LOADED DOORMAN BLDG!",
+      "unit": "?",
+      "state": "dropped",
+      "date": "2026-12-05",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
