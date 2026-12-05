@@ -1671,6 +1671,16 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "address": "192 Bleecker Street",
+      "unit": "21",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
