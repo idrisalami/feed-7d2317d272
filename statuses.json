@@ -1702,6 +1702,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "128-mac-dougal-street-new_york",
+      "address": "128 MacDougal Street",
+      "unit": "1C",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
