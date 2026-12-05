@@ -1601,12 +1601,12 @@
       "building": "314-west-30-street-new_york",
       "address": "320 West 30th Street",
       "unit": "D2",
-      "state": "dropped",
+      "state": "tour_requested",
       "date": "2026-12-04",
       "notes": [
-        "Dropped from the page"
-      ],
-      "undo": "remove"
+        "$4,100 1BR, listed 12/2; looks like the same apartment as #2D",
+        "12/4: asked the #2D broker if it is available and if the building accepts an out-of-state guarantor"
+      ]
     },
     {
       "building": "35-christopher-street-new_york",
