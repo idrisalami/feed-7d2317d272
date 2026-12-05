@@ -1604,13 +1604,15 @@
       "building": "314-west-30-street-new_york",
       "address": "320 West 30th Street",
       "unit": "D2",
-      "state": "tour_requested",
-      "date": "2026-12-04",
+      "state": "tour_booked",
+      "date": "2026-12-05",
       "notes": [
         "$4,100 1BR, listed 12/2; looks like the same apartment as #2D",
         "12/4: asked the #2D broker if it is available and if the building accepts an out-of-state guarantor",
-        "12/4: broker says they can try with the out-of-state guarantor; offered a viewing Sat 12/5 11am"
-      ]
+        "12/4: broker says they can try with the out-of-state guarantor; offered a viewing Sat 12/5 11am",
+        "12/5: confirmed the 11am viewing"
+      ],
+      "time": "11:00"
     },
     {
       "building": "35-christopher-street-new_york",
