@@ -1735,6 +1735,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "126-mac-dougal-street-new_york",
+      "address": "126 MacDougal Street",
+      "unit": "1D",
+      "state": "dropped",
+      "date": "2026-12-04",
+      "notes": [
+        "Dropped from the page"
+      ],
+      "undo": "remove"
     }
   ],
   "buildings": [
