@@ -1,6 +1,36 @@
 {
- "checked_at": "2026-12-05T18:05:54+00:00",
+ "checked_at": "2026-12-06T14:06:01+00:00",
  "listings": [
+  {
+   "path": "/building/200-west-18th-street-new_york/2f",
+   "url": "https://streeteasy.com/building/200-west-18th-street-new_york/2f",
+   "address": "200 West 18th Street #2F",
+   "area": "Chelsea",
+   "rent": 4600,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-05",
+   "listed": "2026-12-05",
+   "walk_min": 5,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Elevator",
+    "Fios available",
+    "Laundry",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/4f2567ffec20caf342d1dd22b1ef0512-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-06",
+   "found_at": "2026-12-06T14:08:36+00:00"
+  },
   {
    "path": "corcoran:24092478",
    "url": "https://www.corcoran.com/listing/for-rent/west-village/24092478/ad/2325309/regionId/1",
@@ -2051,8 +2081,8 @@
    "url": "https://streeteasy.com/building/777-6th-avenue/10b",
    "address": "777 6th Avenue #10B",
    "area": "Chelsea",
-   "rent": 4698,
-   "prev_rent": 4713,
+   "rent": 4693,
+   "prev_rent": 4698,
    "beds": 0,
    "baths": 1.0,
    "sqft": 525,
@@ -6238,8 +6268,8 @@
    "url": "https://streeteasy.com/building/336-west-19-street-new_york/2d",
    "address": "336 West 19th Street #2D",
    "area": "Chelsea",
-   "rent": 3200,
-   "prev_rent": null,
+   "rent": 3100,
+   "prev_rent": 3200,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
