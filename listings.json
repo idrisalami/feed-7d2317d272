@@ -2,6 +2,34 @@
  "checked_at": "2026-12-06T14:06:01+00:00",
  "listings": [
   {
+   "path": "craigslist:8011897803",
+   "url": "https://www.craigslist.org/view/d/new-york-stunning-renovated-chelsea-1br/gzhUpu4bRHEqfW9Kg7Th6E",
+   "address": "$4,495 | Stunning Renovated Chelsea 1BR | Washer & Dryer",
+   "area": "SoHo",
+   "rent": 4495,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": null,
+   "available": null,
+   "listed": "2026-12-06",
+   "walk_min": 3,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": null,
+   "unknowns": [
+    "size unknown",
+    "available date unknown",
+    "no-fee status unknown",
+    "no unit number — may duplicate another listing"
+   ],
+   "first_seen": "2026-12-06",
+   "found_at": "2026-12-06T23:09:04.616538+00:00",
+   "source": "craigslist"
+  },
+  {
    "path": "corcoran:112465795",
    "url": "https://www.corcoran.com/listing/for-rent/26-e-13th-street-6c-manhattan-ny-10010/vow/112465795/regionId/1",
    "address": "26 East 13th Street #6C",
