@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-07T18:07:51.954628+00:00",
+ "checked_at": "2026-12-07T23:05:59.201912+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -22,7 +22,7 @@
    "landlord": "Related",
    "page": "https://www.relatedrentals.com/search?city%5B%5D=New%20York%20City&property%5B%5D=The%20Westminster",
    "ok": true,
-   "units_listed": 5,
+   "units_listed": 4,
    "matches": 0
   },
   {
@@ -182,7 +182,7 @@
    "landlord": "The Olivia",
    "page": "https://theolivianyc.com/availabilities/",
    "ok": true,
-   "units_listed": 2,
+   "units_listed": 3,
    "matches": 0
   }
  ],
@@ -352,7 +352,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10076556988/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10076844638/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
