@@ -1812,11 +1812,12 @@
       "address": "606 West 30th Street",
       "unit": "14D",
       "state": "tour_booked",
-      "date": "2026-12-06",
-      "time": "14:00",
+      "date": "2026-12-07",
+      "time": "12:30",
       "notes": [
         "$4,425 studio, West Chelsea",
-        "12/5: tour booked Sun 12/6 2pm (leasing office confirmed)"
+        "12/5: tour booked Sun 12/6 2pm (leasing office confirmed)",
+        "12/7: rescheduled via Calendly to Mon 12/7 12:30pm"
       ]
     },
     {
@@ -1848,7 +1849,8 @@
       "state": "dropped",
       "date": "2026-12-05",
       "notes": [
-        "Dropped from the page"
+        "Dropped from the page",
+        "12/7: passed (studio); asked the broker for 1-beds in the area, listed or off-market"
       ],
       "undo": "remove"
     },
@@ -1894,6 +1896,17 @@
         "Dropped from the page"
       ],
       "undo": "remove"
+    },
+    {
+      "building": "507-west-chelsea",
+      "address": "507 West 28th Street",
+      "unit": "4E",
+      "state": "tour_requested",
+      "date": "2026-12-07",
+      "notes": [
+        "$4,107 studio, West Chelsea (Lalezarian leasing office)",
+        "12/7: leasing office asked move-in + preferred time; replied December ASAP, asked to visit Tue 12/8 1pm"
+      ]
     }
   ],
   "buildings": [
