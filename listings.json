@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-06T14:06:01+00:00",
+ "checked_at": "2026-12-07T14:05:59+00:00",
  "listings": [
   {
    "path": "craigslist:8011897803",
@@ -1229,8 +1229,8 @@
    "url": "https://streeteasy.com/building/451-west-22-street-new_york/4f",
    "address": "451 West 22nd Street #4F",
    "area": "West Chelsea",
-   "rent": 3750,
-   "prev_rent": null,
+   "rent": 3450,
+   "prev_rent": 3750,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
