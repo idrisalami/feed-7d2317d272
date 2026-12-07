@@ -1811,13 +1811,13 @@
       "building": "606w30-606-west-30th-street-new_york",
       "address": "606 West 30th Street",
       "unit": "14D",
-      "state": "tour_booked",
+      "state": "contacted",
       "date": "2026-12-07",
-      "time": "12:30",
       "notes": [
         "$4,425 studio, West Chelsea",
         "12/5: tour booked Sun 12/6 2pm (leasing office confirmed)",
-        "12/7: rescheduled via Calendly to Mon 12/7 12:30pm"
+        "12/7: rescheduled via Calendly to Mon 12/7 12:30pm",
+        "12/7: tour cancelled for now (12:30pm slot); not dropped"
       ]
     },
     {
