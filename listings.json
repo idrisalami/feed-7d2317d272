@@ -1,6 +1,33 @@
 {
- "checked_at": "2026-12-07T14:05:59+00:00",
+ "checked_at": "2026-12-07T18:05:49+00:00",
  "listings": [
+  {
+   "path": "/building/266-west-11-street-new_york/1fw",
+   "url": "https://streeteasy.com/building/266-west-11-street-new_york/1fw",
+   "address": "266 West 11th Street #1FW",
+   "area": "West Village",
+   "rent": 3800,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-07",
+   "listed": "2026-12-07",
+   "walk_min": 8,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/f0a206b8115308cbd794fb072d8325a6-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-07",
+   "found_at": "2026-12-07T18:07:45+00:00"
+  },
   {
    "path": "craigslist:8011897803",
    "url": "https://www.craigslist.org/view/d/new-york-stunning-renovated-chelsea-1br/gzhUpu4bRHEqfW9Kg7Th6E",
@@ -2550,8 +2577,8 @@
    "url": "https://streeteasy.com/building/226-west-4-street-new_york/3",
    "address": "226 West 4th Street #3",
    "area": "West Village",
-   "rent": 4300,
-   "prev_rent": null,
+   "rent": 4100,
+   "prev_rent": 4300,
    "beds": 1,
    "baths": 1.0,
    "sqft": null,
