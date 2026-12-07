@@ -1817,7 +1817,8 @@
         "$4,425 studio, West Chelsea",
         "12/5: tour booked Sun 12/6 2pm (leasing office confirmed)",
         "12/7: rescheduled via Calendly to Mon 12/7 12:30pm",
-        "12/7: tour cancelled for now (12:30pm slot); not dropped"
+        "12/7: tour cancelled for now (12:30pm slot); not dropped",
+        "12/7: cancelled by user"
       ]
     },
     {
@@ -1901,12 +1902,14 @@
       "building": "507-west-chelsea",
       "address": "507 West 28th Street",
       "unit": "4E",
-      "state": "tour_requested",
-      "date": "2026-12-07",
+      "state": "tour_booked",
+      "date": "2026-12-08",
       "notes": [
         "$4,107 studio, West Chelsea (Lalezarian leasing office)",
-        "12/7: leasing office asked move-in + preferred time; replied December ASAP, asked to visit Tue 12/8 1pm"
-      ]
+        "12/7: leasing office asked move-in + preferred time; replied December ASAP, asked to visit Tue 12/8 1pm",
+        "12/7: leasing office confirmed Tue 12/8 1pm; application processing up to a week"
+      ],
+      "time": "1:00pm"
     }
   ],
   "buildings": [
