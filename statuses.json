@@ -1610,8 +1610,8 @@
       "building": "314-west-30-street-new_york",
       "address": "320 West 30th Street",
       "unit": "D2",
-      "state": "visited",
-      "date": "2026-12-05",
+      "state": "applied",
+      "date": "2026-12-07",
       "notes": [
         "$4,100 1BR, listed 12/2; looks like the same apartment as #2D",
         "12/4: asked the #2D broker if it is available and if the building accepts an out-of-state guarantor",
@@ -1621,9 +1621,9 @@
         "12/5: paid the $20 screening fee; sending the application package to the broker",
         "12/5: application submitted (with sister as guarantor); waiting on the building decision",
         "12/5: broker asks for more documents (extra pay stubs and bank statements, passport) and for the guarantor to do the credit check too",
-        "12/5: broker asked for US visa + all guarantor documents; sent visa and guarantor pay stubs/statements"
-      ],
-      "time": "11:00"
+        "12/5: broker asked for US visa + all guarantor documents; sent visa and guarantor pay stubs/statements",
+        "12/7: broker says the application was sent to the building; waiting on decision"
+      ]
     },
     {
       "building": "35-christopher-street-new_york",
