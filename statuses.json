@@ -1387,7 +1387,8 @@
         "12/1: Agent replied: can show Wed 12/2 at 8:00am (only there 10 min)",
         "12/2: 8am Wed slot passed (no reply sent); agent now offers Thu 12/3 1:10pm (10 min only)",
         "12/4: confirmed Sat 12/5 9:00am at the building (10 min only)",
-        "12/7: asked broker about the application process (docs, fee, new credit + CA guarantor)"
+        "12/7: asked broker about the application process (docs, fee, new credit + CA guarantor)",
+        "12/7: G&A sent application info (co-signer OK, no guarantors; $20/applicant); their email mentions #2AA $4,325, asked if a different unit + video"
       ],
       "time": "09:00"
     },
