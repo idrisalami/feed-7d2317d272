@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T18:08:17.865498+00:00",
+ "checked_at": "2026-12-08T23:09:29.195596+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -14,7 +14,7 @@
    "landlord": "UDR",
    "page": "https://www.udr.com/new-york-city-apartments/chelsea/21-chelsea/apartments-pricing/",
    "ok": true,
-   "units_listed": 6,
+   "units_listed": 7,
    "matches": 0
   },
   {
@@ -94,8 +94,8 @@
    "landlord": "Brodsky",
    "page": "https://www.brodsky.com/rentals/chelsea/208-west-23rd-street",
    "ok": true,
-   "units_listed": 1,
-   "matches": 1
+   "units_listed": 0,
+   "matches": 0
   },
   {
    "building": "507 West Chelsea",
@@ -302,25 +302,6 @@
    "found_at": "2026-11-30T01:33:04.366173+00:00"
   },
   {
-   "building": "The Carteret",
-   "landlord": "Brodsky",
-   "address": "208 West 23rd Street",
-   "unit": "1402",
-   "beds": 0,
-   "baths": null,
-   "sqft": null,
-   "floor": null,
-   "rent": 3700,
-   "rent_note": "$1,000 Reduced Security Deposit for Qualified Applicants",
-   "available": null,
-   "available_now": true,
-   "url": "https://www.brodsky.com/rentals/chelsea/208-west-23rd-street/208-west-23rd-street-apartment-1402",
-   "walk_min": 10,
-   "area": "Chelsea",
-   "first_seen": "2026-12-05",
-   "found_at": "2026-12-05T23:07:41.376324+00:00"
-  },
-  {
    "building": "507 West Chelsea",
    "landlord": "507 West Chelsea",
    "address": "507 West 28th Street",
@@ -352,7 +333,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10077844124/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10078131544/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
