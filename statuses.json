@@ -1624,7 +1624,8 @@
         "12/5: broker asks for more documents (extra pay stubs and bank statements, passport) and for the guarantor to do the credit check too",
         "12/5: broker asked for US visa + all guarantor documents; sent visa and guarantor pay stubs/statements",
         "12/7: broker says the application was sent to the building; waiting on decision",
-        "12/7: guarantor completed the TenantAlert credit check + $20 fee"
+        "12/7: guarantor completed the TenantAlert credit check + $20 fee",
+        "12/8: broker says the building needs a NY-area guarantor or a guarantor company; out-of-state guarantor likely not accepted"
       ]
     },
     {
