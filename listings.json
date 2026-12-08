@@ -1,6 +1,66 @@
 {
- "checked_at": "2026-12-08T13:33:29+00:00",
+ "checked_at": "2026-12-08T18:05:57+00:00",
  "listings": [
+  {
+   "path": "/building/11-cornelia-street-new_york/5r",
+   "url": "https://streeteasy.com/building/11-cornelia-street-new_york/5r",
+   "address": "11 Cornelia Street #5R",
+   "area": "West Village",
+   "rent": 4600,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-08",
+   "listed": "2026-12-08",
+   "walk_min": 17,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Hardwood floors",
+    "Shared outdoor space",
+    "Fios available",
+    "Laundry",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/68ec239ce4b0916c3bf3efc827cb6082-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T18:08:07+00:00"
+  },
+  {
+   "path": "/building/19-barrow-street-new_york/3c",
+   "url": "https://streeteasy.com/building/19-barrow-street-new_york/3c",
+   "address": "19 Barrow Street #3C",
+   "area": "West Village",
+   "rent": 3850,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-14",
+   "listed": "2026-12-07",
+   "walk_min": 15,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Hardwood floors",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/35436ef0a5f9a21c9ce654ecef8a5e62-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T18:08:07+00:00"
+  },
   {
    "path": "corcoran:24053817",
    "url": "https://www.corcoran.com/listing/for-rent/west-village/24053817/ad/2325431/regionId/1",
@@ -5972,8 +6032,8 @@
    "url": "https://streeteasy.com/building/119-bank-street-new_york/4f",
    "address": "119 Bank Street #4F",
    "area": "West Village",
-   "rent": 4250,
-   "prev_rent": null,
+   "rent": 4000,
+   "prev_rent": 4250,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
@@ -6156,8 +6216,8 @@
    "url": "https://streeteasy.com/building/45-carmine-street-new_york/3f",
    "address": "45 Carmine Street #3F",
    "area": "West Village",
-   "rent": 4495,
-   "prev_rent": 4595,
+   "rent": 4395,
+   "prev_rent": 4495,
    "beds": 1,
    "baths": 1.0,
    "sqft": null,
