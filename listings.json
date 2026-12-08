@@ -1,6 +1,166 @@
 {
- "checked_at": "2026-12-07T18:05:49+00:00",
+ "checked_at": "2026-12-08T13:33:29+00:00",
  "listings": [
+  {
+   "path": "/building/ruby-chelsea/n12d",
+   "url": "https://streeteasy.com/building/ruby-chelsea/n12d",
+   "address": "244 West 29th Street #N12D",
+   "area": "Chelsea",
+   "rent": 4686,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-10-11",
+   "listed": "2026-12-07",
+   "walk_min": 14,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Washer dryer",
+    "Bike room",
+    "Childrens playroom",
+    "Concierge",
+    "Shared outdoor space"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/58e1d49a52b3ccd01a7e3720deba161a-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T13:36:26+00:00"
+  },
+  {
+   "path": "/building/255-west-14-street-new_york/3b",
+   "url": "https://streeteasy.com/building/255-west-14-street-new_york/3b",
+   "address": "255 West 14th Street #3B",
+   "area": "Chelsea",
+   "rent": 3600,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-18",
+   "listed": "2026-12-07",
+   "walk_min": 2,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Dishwasher",
+    "Hardwood floors",
+    "Elevator",
+    "Fios available",
+    "Gym"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/488bde6036deb199d50a6f15d1473067-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T13:36:26+00:00"
+  },
+  {
+   "path": "/building/ruby-chelsea/s02g",
+   "url": "https://streeteasy.com/building/ruby-chelsea/s02g",
+   "address": "243 West 28th Street #S2G",
+   "area": "Chelsea",
+   "rent": 4513,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-11-17",
+   "listed": "2026-11-10",
+   "walk_min": 14,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "Dishwasher",
+    "Washer dryer",
+    "Bike room",
+    "Childrens playroom",
+    "Concierge",
+    "Shared outdoor space"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/1868270318193a83dba5ca9ab7260306-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T13:36:26+00:00"
+  },
+  {
+   "path": "/building/ruby-chelsea/n02m",
+   "url": "https://streeteasy.com/building/ruby-chelsea/n02m",
+   "address": "244 West 29th Street #N2M",
+   "area": "Chelsea",
+   "rent": 4793,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-10-07",
+   "listed": "2026-12-07",
+   "walk_min": 14,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Washer dryer",
+    "Bike room",
+    "Childrens playroom",
+    "Concierge",
+    "Shared outdoor space"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/b9d17b414fdf4dccc3a249667acb75e6-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T13:36:26+00:00"
+  },
+  {
+   "path": "/building/ruby-chelsea/n18p",
+   "url": "https://streeteasy.com/building/ruby-chelsea/n18p",
+   "address": "244 West 29th Street #N18P",
+   "area": "Chelsea",
+   "rent": 4874,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-08-03",
+   "listed": "2026-12-07",
+   "walk_min": 14,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Washer dryer",
+    "Bike room",
+    "Childrens playroom",
+    "Concierge",
+    "Shared outdoor space"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/a7f3640710be2d48085fa1947c5e9b26-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T13:36:26+00:00"
+  },
   {
    "path": "corcoran:24109839",
    "url": "https://www.corcoran.com/listing/for-rent/165-christopher-street-lt-manhattan-ny-10014/24109839/regionId/1",
@@ -650,8 +810,8 @@
    "url": "https://streeteasy.com/building/777-6th-avenue/15b",
    "address": "777 6th Avenue #15B",
    "area": "Chelsea",
-   "rent": 4701,
-   "prev_rent": 4706,
+   "rent": 4686,
+   "prev_rent": 4701,
    "beds": 0,
    "baths": 1.0,
    "sqft": 525,
