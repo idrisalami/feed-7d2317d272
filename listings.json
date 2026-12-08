@@ -2,6 +2,32 @@
  "checked_at": "2026-12-08T18:05:57+00:00",
  "listings": [
   {
+   "path": "corcoran:112223342",
+   "url": "https://www.corcoran.com/listing/for-rent/313-w-29th-street-a-manhattan-ny-10001/vow/112223342/regionId/1",
+   "address": "313 West 29th Street #A",
+   "area": "Chelsea",
+   "rent": 3300,
+   "prev_rent": 3700,
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "available": null,
+   "listed": "2026-11-19",
+   "walk_min": 14,
+   "no_fee": false,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": "https://media-cloud.corcoranlabs.com/ListingFullAPI/TrestleIdx/534030/43448519",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "available date unknown"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T18:08:33.335203+00:00",
+   "source": "corcoran"
+  },
+  {
    "path": "/building/11-cornelia-street-new_york/5r",
    "url": "https://streeteasy.com/building/11-cornelia-street-new_york/5r",
    "address": "11 Cornelia Street #5R",
