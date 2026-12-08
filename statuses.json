@@ -342,7 +342,8 @@
         "11/30: Pierce sent this week's times + video; confirmed Mon 11/30 5:30pm (text on arrival); asked for a daytime revisit before Fri for light, and to also see 309 W 30th #5D/#6D, 337 W 30th #2B",
         "11/30: visited. Renovated, modern, well-renovated building, brand-new kitchen appliances. Only downside: far from the office. BACKUP for now",
         "11/30: Pierce said 309 W 30th #5D and #6D are already rented",
-        "12/8: emailed the agent: still available? ready to apply ASAP; asked if new credit history + out-of-state guarantor OK"
+        "12/8: emailed the agent: still available? ready to apply ASAP; asked if new credit history + out-of-state guarantor OK",
+        "12/8: agent: still available; 18-month lease with 1 month free still OK; no US credit = guarantor earning 80x rent with 700+ score (any US state) or a guarantor company"
       ],
       "time": "17:30"
     },
@@ -1390,7 +1391,8 @@
         "12/2: 8am Wed slot passed (no reply sent); agent now offers Thu 12/3 1:10pm (10 min only)",
         "12/4: confirmed Sat 12/5 9:00am at the building (10 min only)",
         "12/7: asked broker about the application process (docs, fee, new credit + CA guarantor)",
-        "12/7: G&A sent application info (co-signer OK, no guarantors; $20/applicant); their email mentions #2AA $4,325, asked if a different unit + video"
+        "12/7: G&A sent application info (co-signer OK, no guarantors; $20/applicant); their email mentions #2AA $4,325, asked if a different unit + video",
+        "12/7: G&A: the unit toured is #2AA (no #2V in the building; StreetEasy hides unit numbers), $4,325"
       ],
       "time": "09:00"
     },
@@ -1917,6 +1919,29 @@
         "12/7: leasing office confirmed Tue 12/8 1pm; application processing up to a week"
       ],
       "time": "1:00pm"
+    },
+    {
+      "building": "135-west-24-street-new_york",
+      "address": "135 West 24th Street",
+      "unit": "2LD",
+      "state": "tour_requested",
+      "date": "2026-12-08",
+      "time": null,
+      "notes": [
+        "$4,345 1-bed, Chelsea (346 Realty)",
+        "12/8: tour requested on StreetEasy (Tue 3pm or anytime); no reply yet"
+      ]
+    },
+    {
+      "address": "19 Barrow Street",
+      "unit": "3C",
+      "state": "tour_requested",
+      "date": "2026-12-08",
+      "time": null,
+      "notes": [
+        "$3,850 1-bed, West Village (Compass)",
+        "12/8: tour requested on StreetEasy (Wed 12pm); agent offers a showing today 5-6pm and asks move-in date"
+      ]
     }
   ],
   "buildings": [
