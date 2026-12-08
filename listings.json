@@ -2,6 +2,32 @@
  "checked_at": "2026-12-08T13:33:29+00:00",
  "listings": [
   {
+   "path": "corcoran:24053817",
+   "url": "https://www.corcoran.com/listing/for-rent/west-village/24053817/ad/2325431/regionId/1",
+   "address": "West Village (address hidden)",
+   "area": "West Village",
+   "rent": 4100,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "available": "2026-10-31",
+   "listed": "2026-10-13",
+   "walk_min": 15,
+   "no_fee": false,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": "https://media-cloud.corcoranlabs.com/AdAPI/NewTaxi/2325431/mediarouting.vestahub.com/Media/164189776",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "address hidden — may duplicate a StreetEasy listing"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T13:36:50.027341+00:00",
+   "source": "corcoran"
+  },
+  {
    "path": "/building/ruby-chelsea/n12d",
    "url": "https://streeteasy.com/building/ruby-chelsea/n12d",
    "address": "244 West 29th Street #N12D",
