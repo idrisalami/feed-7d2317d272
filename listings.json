@@ -1,6 +1,67 @@
 {
- "checked_at": "2026-12-08T18:05:57+00:00",
+ "checked_at": "2026-12-08T23:05:57+00:00",
  "listings": [
+  {
+   "path": "/building/29-west-12-street-new_york/ph",
+   "url": "https://streeteasy.com/building/29-west-12-street-new_york/ph",
+   "address": "29 West 12th Street #PH",
+   "area": "Greenwich Village",
+   "rent": 3650,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-15",
+   "listed": "2026-12-08",
+   "walk_min": 13,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Hardwood floors",
+    "Private outdoor space",
+    "Fios available",
+    "Laundry"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/c3985eb2549ce1485204fec1c3a1b3a3-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T23:09:21+00:00"
+  },
+  {
+   "path": "/building/111-mac-dougal-street-new_york/15",
+   "url": "https://streeteasy.com/building/111-mac-dougal-street-new_york/15",
+   "address": "111 MacDougal Street #15",
+   "area": "Greenwich Village",
+   "rent": 3995,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-07",
+   "listed": "2026-12-07",
+   "walk_min": 21,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Furnished",
+    "Hardwood floors",
+    "Fios available",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/d9997ab1f37189779900a4527de8632d-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-08",
+   "found_at": "2026-12-08T23:09:21+00:00"
+  },
   {
    "path": "corcoran:112223342",
    "url": "https://www.corcoran.com/listing/for-rent/313-w-29th-street-a-manhattan-ny-10001/vow/112223342/regionId/1",
@@ -246,8 +307,8 @@
    "url": "https://streeteasy.com/building/ruby-chelsea/n18p",
    "address": "244 West 29th Street #N18P",
    "area": "Chelsea",
-   "rent": 4874,
-   "prev_rent": null,
+   "rent": 4802,
+   "prev_rent": 4874,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
