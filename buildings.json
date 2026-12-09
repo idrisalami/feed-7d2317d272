@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T23:09:29.195596+00:00",
+ "checked_at": "2026-12-09T14:14:55.075870+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -14,7 +14,7 @@
    "landlord": "UDR",
    "page": "https://www.udr.com/new-york-city-apartments/chelsea/21-chelsea/apartments-pricing/",
    "ok": true,
-   "units_listed": 7,
+   "units_listed": 6,
    "matches": 0
   },
   {
@@ -198,7 +198,7 @@
    "floor": 1,
    "rent": 4568,
    "rent_note": "incl. required monthly fees · 12-month lease",
-   "available": "2026-12-09",
+   "available": "2026-12-10",
    "available_now": false,
    "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-162",
    "walk_min": 22,
@@ -255,7 +255,7 @@
    "floor": 4,
    "rent": 4598,
    "rent_note": "incl. required monthly fees · 12-month lease",
-   "available": "2026-12-09",
+   "available": "2026-12-10",
    "available_now": false,
    "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-441",
    "walk_min": 22,
@@ -274,7 +274,7 @@
    "floor": 7,
    "rent": 4618,
    "rent_note": "incl. required monthly fees · 12-month lease",
-   "available": "2026-12-09",
+   "available": "2026-12-10",
    "available_now": false,
    "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-742",
    "walk_min": 22,
@@ -333,7 +333,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10078131544/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10078989197/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
