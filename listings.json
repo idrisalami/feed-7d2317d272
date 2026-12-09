@@ -1,6 +1,70 @@
 {
- "checked_at": "2026-12-08T23:05:57+00:00",
+ "checked_at": "2026-12-09T18:05:58+00:00",
  "listings": [
+  {
+   "path": "/building/13-carmine-street-new_york/thirteen",
+   "url": "https://streeteasy.com/building/13-carmine-street-new_york/thirteen",
+   "address": "13 Carmine Street THIRTEEN",
+   "area": "West Village",
+   "rent": 3300,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-09",
+   "listed": "2026-12-09",
+   "walk_min": 19,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Fireplace",
+    "Hardwood floors",
+    "Loft",
+    "Fios available",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/729cf15b38d424575b13ef08b6fe81b5-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-09",
+   "found_at": "2026-12-09T18:08:27+00:00"
+  },
+  {
+   "path": "/building/165-christopher-street-new_york/5o",
+   "url": "https://streeteasy.com/building/165-christopher-street-new_york/5o",
+   "address": "165 Christopher Street #5O",
+   "area": "West Village",
+   "rent": 3995,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-09",
+   "listed": "2026-12-09",
+   "walk_min": 14,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Hardwood floors",
+    "Bike room",
+    "Shared outdoor space",
+    "Doorman",
+    "Elevator",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/d7a10c0cd2369a5c346a9db965d7a4b4-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-09",
+   "found_at": "2026-12-09T18:08:27+00:00"
+  },
   {
    "path": "craigslist:8013237336",
    "url": "https://www.craigslist.org/view/d/new-york-open-loft-high-ceiling-full/4Ud4Fzt3R5js84V5JFbd4X",
