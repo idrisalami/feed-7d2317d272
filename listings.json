@@ -1,6 +1,38 @@
 {
- "checked_at": "2026-12-09T18:05:58+00:00",
+ "checked_at": "2026-12-09T23:05:53+00:00",
  "listings": [
+  {
+   "path": "/building/1-university-place-new_york/4o",
+   "url": "https://streeteasy.com/building/1-university-place-new_york/4o",
+   "address": "1 University Place #4O",
+   "area": "Greenwich Village",
+   "rent": 3925,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-21",
+   "listed": "2026-12-09",
+   "walk_min": 22,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Hardwood floors",
+    "Doorman",
+    "Elevator",
+    "Fios available",
+    "Laundry"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/15687b13873dd7bf38cc05e62d765319-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-09",
+   "found_at": "2026-12-09T23:08:04+00:00"
+  },
   {
    "path": "/building/13-carmine-street-new_york/thirteen",
    "url": "https://streeteasy.com/building/13-carmine-street-new_york/thirteen",
@@ -387,8 +419,8 @@
    "url": "https://streeteasy.com/building/ruby-chelsea/s02g",
    "address": "243 West 28th Street #S2G",
    "area": "Chelsea",
-   "rent": 4513,
-   "prev_rent": null,
+   "rent": 4447,
+   "prev_rent": 4513,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
