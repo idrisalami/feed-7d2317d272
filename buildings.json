@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T14:14:55.075870+00:00",
+ "checked_at": "2026-12-09T18:08:47.043713+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -54,7 +54,7 @@
    "landlord": "Stonehenge",
    "page": "https://www.stonehengenyc.com/apartments",
    "ok": true,
-   "units_listed": 3,
+   "units_listed": 2,
    "matches": 0
   },
   {
@@ -333,7 +333,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10078989197/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10079160956/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
