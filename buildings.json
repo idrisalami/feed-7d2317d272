@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-10T18:08:07.658030+00:00",
+ "checked_at": "2026-12-10T23:07:38.489768+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -182,8 +182,8 @@
    "landlord": "The Olivia",
    "page": "https://theolivianyc.com/availabilities/",
    "ok": true,
-   "units_listed": 1,
-   "matches": 0
+   "units_listed": 3,
+   "matches": 1
   }
  ],
  "units": [
@@ -333,7 +333,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10080493212/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10080780183/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
@@ -357,6 +357,25 @@
    "area": "Greenwich Village",
    "first_seen": "2026-12-03",
    "found_at": "2026-12-03T18:09:31.467429+00:00"
+  },
+  {
+   "building": "The Olivia",
+   "landlord": "The Olivia",
+   "address": "315 W 33rd Street, New York, NY 10001",
+   "unit": "0-08N",
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "floor": null,
+   "rent": 4225,
+   "rent_note": null,
+   "available": null,
+   "available_now": false,
+   "url": "https://theolivianyc.com/availabilities/",
+   "walk_min": 19,
+   "area": "Hudson Yards",
+   "first_seen": "2026-12-10",
+   "found_at": "2026-12-10T23:07:38.489768+00:00"
   }
  ]
 }
