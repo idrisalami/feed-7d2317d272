@@ -2,6 +2,34 @@
  "checked_at": "2026-12-10T23:05:49+00:00",
  "listings": [
   {
+   "path": "craigslist:8014183257",
+   "url": "https://www.craigslist.org/view/d/new-york-bright-chelsea-alcove-studio/67jyBn9pHzxLzBH4rXDVeh",
+   "address": "🎄Bright Chelsea Alcove Studio!",
+   "area": "Chelsea",
+   "rent": 4600,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": null,
+   "sqft": null,
+   "available": null,
+   "listed": "2026-12-10",
+   "walk_min": 12,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": null,
+   "unknowns": [
+    "size unknown",
+    "available date unknown",
+    "no-fee status unknown",
+    "no unit number — may duplicate another listing"
+   ],
+   "first_seen": "2026-12-10",
+   "found_at": "2026-12-10T23:08:17.802042+00:00",
+   "source": "craigslist"
+  },
+  {
    "path": "/building/220-park-avenue-south-new_york/6a",
    "url": "https://streeteasy.com/building/220-park-avenue-south-new_york/6a",
    "address": "220 Park Avenue South #6A",
