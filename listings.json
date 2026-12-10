@@ -1,6 +1,34 @@
 {
- "checked_at": "2026-12-10T14:05:58+00:00",
+ "checked_at": "2026-12-10T18:05:53+00:00",
  "listings": [
+  {
+   "path": "/building/35-carmine-street-new_york/12",
+   "url": "https://streeteasy.com/building/35-carmine-street-new_york/12",
+   "address": "35 Carmine Street #12",
+   "area": "West Village",
+   "rent": 4000,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-10",
+   "listed": "2026-12-10",
+   "walk_min": 19,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Hardwood floors",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/3eb258d04a07f431314f4361e4261b26-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-10",
+   "found_at": "2026-12-10T18:07:56+00:00"
+  },
   {
    "path": "/building/312-west-23-street-new_york/4n",
    "url": "https://streeteasy.com/building/312-west-23-street-new_york/4n",
