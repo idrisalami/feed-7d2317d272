@@ -1,6 +1,38 @@
 {
- "checked_at": "2026-12-10T18:05:53+00:00",
+ "checked_at": "2026-12-10T23:05:49+00:00",
  "listings": [
+  {
+   "path": "/building/220-park-avenue-south-new_york/6a",
+   "url": "https://streeteasy.com/building/220-park-avenue-south-new_york/6a",
+   "address": "220 Park Avenue South #6A",
+   "area": "Flatiron",
+   "rent": 3900,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-10",
+   "listed": "2026-12-10",
+   "walk_min": 17,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Hardwood floors",
+    "Doorman",
+    "Elevator",
+    "Fios available",
+    "Laundry"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/b8c533a5e9eb9e6776beeecde787596b-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-10",
+   "found_at": "2026-12-10T23:07:30+00:00"
+  },
   {
    "path": "/building/35-carmine-street-new_york/12",
    "url": "https://streeteasy.com/building/35-carmine-street-new_york/12",
