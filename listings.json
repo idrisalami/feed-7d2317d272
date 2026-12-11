@@ -2,6 +2,34 @@
  "checked_at": "2026-12-11T23:05:56+00:00",
  "listings": [
   {
+   "path": "craigslist:8014584945",
+   "url": "https://www.craigslist.org/view/d/new-york-pre-war-chelsea-studio-24hr/c49LL4W61PEhtf5FSpoPmj",
+   "address": "PRE-WAR CHELSEA STUDIO | 24hr DOORMAN",
+   "area": "Chelsea",
+   "rent": 3800,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": null,
+   "sqft": null,
+   "available": null,
+   "listed": "2026-12-11",
+   "walk_min": 17,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": null,
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "available date unknown",
+    "no-fee status unknown",
+    "no unit number — may duplicate another listing"
+   ],
+   "first_seen": "2026-12-11",
+   "found_at": "2026-12-11T23:08:55.514983+00:00",
+   "source": "craigslist"
+  },
+  {
    "path": "/building/the-vanguard-chelsea/4d",
    "url": "https://streeteasy.com/building/the-vanguard-chelsea/4d",
    "address": "77 West 24th Street #4D",
