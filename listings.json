@@ -1,6 +1,132 @@
 {
- "checked_at": "2026-12-10T23:05:49+00:00",
+ "checked_at": "2026-12-11T14:06:11+00:00",
  "listings": [
+  {
+   "path": "/building/the-amanda-ii/1a",
+   "url": "https://streeteasy.com/building/the-amanda-ii/1a",
+   "address": "266 West 21st Street #1A",
+   "area": "Chelsea",
+   "rent": 3900,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-10",
+   "listed": "2026-12-10",
+   "walk_min": 6,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Hardwood floors",
+    "Washer dryer",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/8b32eaa6ce7accf2ee43e2743b26e342-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-11",
+   "found_at": "2026-12-11T14:08:57+00:00"
+  },
+  {
+   "path": "/building/401-west-22-street-new_york/6b",
+   "url": "https://streeteasy.com/building/401-west-22-street-new_york/6b",
+   "address": "401 West 22nd Street #6B",
+   "area": "West Chelsea",
+   "rent": 4100,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-01-01",
+   "listed": "2026-12-10",
+   "walk_min": 10,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Central ac",
+    "Dishwasher",
+    "Hardwood floors",
+    "View",
+    "Concierge",
+    "Shared outdoor space"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/1511d004ca98cf9115b0a6be1aa12f1e-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-11",
+   "found_at": "2026-12-11T14:08:57+00:00"
+  },
+  {
+   "path": "/building/408-west-25-street-new_york/18",
+   "url": "https://streeteasy.com/building/408-west-25-street-new_york/18",
+   "address": "408 West 25th Street #18",
+   "area": "West Chelsea",
+   "rent": 4250,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-09",
+   "listed": "2026-12-10",
+   "walk_min": 13,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Fireplace",
+    "Dishwasher",
+    "Furnished",
+    "Hardwood floors",
+    "Washer dryer"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/906f3a991d41a796216f6b2ffb14430e-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-11",
+   "found_at": "2026-12-11T14:08:57+00:00"
+  },
+  {
+   "path": "/building/333-west-19-street-new_york/107",
+   "url": "https://streeteasy.com/building/333-west-19-street-new_york/107",
+   "address": "333 West 19th Street #107",
+   "area": "Chelsea",
+   "rent": 4400,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-10",
+   "listed": "2026-12-10",
+   "walk_min": 5,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Fireplace",
+    "Dishwasher",
+    "Hardwood floors",
+    "Washer dryer",
+    "Fios available",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/b651a095136e94fc46ef3295adbec4f8-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-11",
+   "found_at": "2026-12-11T14:08:57+00:00"
+  },
   {
    "path": "craigslist:8014183257",
    "url": "https://www.craigslist.org/view/d/new-york-bright-chelsea-alcove-studio/67jyBn9pHzxLzBH4rXDVeh",
@@ -8562,8 +8688,8 @@
    "url": "https://streeteasy.com/building/777-6th-avenue/11b",
    "address": "777 6th Avenue #11B",
    "area": "Chelsea",
-   "rent": 4618,
-   "prev_rent": 4633,
+   "rent": 4633,
+   "prev_rent": 4638,
    "beds": 0,
    "baths": 1.0,
    "sqft": 525,
