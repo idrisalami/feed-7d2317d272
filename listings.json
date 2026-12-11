@@ -2,6 +2,34 @@
  "checked_at": "2026-12-11T14:06:11+00:00",
  "listings": [
   {
+   "path": "craigslist:8014235799",
+   "url": "https://www.craigslist.org/view/d/new-york-bedroom-apartment-in-chelsea/jvCnDibbCXEjsoXgbMo9jD",
+   "address": "1 BEDROOM APARTMENT IN CHELSEA — $3,700/MONTH",
+   "area": "Chelsea",
+   "rent": 3700,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": null,
+   "available": null,
+   "listed": "2026-12-10",
+   "walk_min": 3,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": null,
+   "unknowns": [
+    "size unknown",
+    "available date unknown",
+    "no-fee status unknown",
+    "no unit number — may duplicate another listing"
+   ],
+   "first_seen": "2026-12-11",
+   "found_at": "2026-12-11T14:10:07.526494+00:00",
+   "source": "craigslist"
+  },
+  {
    "path": "/building/the-amanda-ii/1a",
    "url": "https://streeteasy.com/building/the-amanda-ii/1a",
    "address": "266 West 21st Street #1A",
