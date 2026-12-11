@@ -1,6 +1,36 @@
 {
- "checked_at": "2026-12-11T14:06:11+00:00",
+ "checked_at": "2026-12-11T18:05:52+00:00",
  "listings": [
+  {
+   "path": "/building/519-hudson-street-new_york/2rn",
+   "url": "https://streeteasy.com/building/519-hudson-street-new_york/2rn",
+   "address": "255 West 10th Street #2RN",
+   "area": "West Village",
+   "rent": 4350,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-02-08",
+   "listed": "2026-12-10",
+   "walk_min": 11,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Hardwood floors",
+    "Fios available",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/1dc4cd633d20e7873a6d825fc46c70cc-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-11",
+   "found_at": "2026-12-11T18:08:40+00:00"
+  },
   {
    "path": "craigslist:8014235799",
    "url": "https://www.craigslist.org/view/d/new-york-bedroom-apartment-in-chelsea/jvCnDibbCXEjsoXgbMo9jD",
@@ -6810,8 +6840,8 @@
    "url": "https://streeteasy.com/building/322-west-14-street-new_york/4a",
    "address": "322 West 14th Street #4A",
    "area": "West Village",
-   "rent": 4400,
-   "prev_rent": null,
+   "rent": 4200,
+   "prev_rent": 4400,
    "beds": 1,
    "baths": 1.0,
    "sqft": null,
