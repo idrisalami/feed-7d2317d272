@@ -1,13 +1,13 @@
 {
- "checked_at": "2026-12-11T14:09:08.782892+00:00",
+ "checked_at": "2026-12-11T18:08:48.574269+00:00",
  "sources": [
   {
    "building": "AVA High Line",
    "landlord": "AvalonBay",
    "page": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line",
    "ok": true,
-   "units_listed": 19,
-   "matches": 7
+   "units_listed": 18,
+   "matches": 6
   },
   {
    "building": "21 Chelsea",
@@ -182,30 +182,11 @@
    "landlord": "The Olivia",
    "page": "https://theolivianyc.com/availabilities/",
    "ok": true,
-   "units_listed": 2,
+   "units_listed": 1,
    "matches": 1
   }
  ],
  "units": [
-  {
-   "building": "AVA High Line",
-   "landlord": "AvalonBay",
-   "address": "525 West 28th Street",
-   "unit": "162",
-   "beds": 0,
-   "baths": 1,
-   "sqft": 525,
-   "floor": 1,
-   "rent": 4463,
-   "rent_note": "incl. required monthly fees · 12-month lease",
-   "available": "2026-12-12",
-   "available_now": false,
-   "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-162",
-   "walk_min": 22,
-   "area": "Chelsea",
-   "first_seen": "2026-11-30",
-   "found_at": "2026-11-30T01:33:04.366173+00:00"
-  },
   {
    "building": "AVA High Line",
    "landlord": "AvalonBay",
@@ -371,7 +352,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10081581128/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10081810600/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
