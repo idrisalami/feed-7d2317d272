@@ -1392,12 +1392,13 @@
       "building": "401-west-22-street-new_york",
       "address": "401 West 22nd Street",
       "unit": "7F",
-      "state": "tour_requested",
-      "date": "2026-12-01",
+      "state": "dropped",
+      "date": "2026-12-11",
       "notes": [
         "12/1: StreetEasy inquiry; Yigal (Addison) replied: studio 500 sq ft, $4,350; asked move-in date",
         "12/1: Replied: move-in Dec/ASAP; offered Wed-Fri before 4pm; asked for video and other nearby units",
-        "12/1: Vacated yesterday, no video yet; showing today 4-5pm and Wed 12/2 8:30-9:30am"
+        "12/1: Vacated yesterday, no video yet; showing today 4-5pm and Wed 12/2 8:30-9:30am",
+        "12/11: StreetEasy: rented"
       ]
     },
     {
