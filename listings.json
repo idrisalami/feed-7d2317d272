@@ -1,6 +1,68 @@
 {
- "checked_at": "2026-12-11T18:05:52+00:00",
+ "checked_at": "2026-12-11T23:05:56+00:00",
  "listings": [
+  {
+   "path": "/building/the-vanguard-chelsea/4d",
+   "url": "https://streeteasy.com/building/the-vanguard-chelsea/4d",
+   "address": "77 West 24th Street #4D",
+   "area": "Flatiron",
+   "rent": 4425,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": 479,
+   "available": "2026-12-28",
+   "listed": "2026-12-11",
+   "walk_min": 16,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Parking",
+    "Bike room",
+    "Childrens playroom",
+    "Storage space",
+    "Concierge"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/f085479eb6c76e7fbe41d190375c6d48-p_e.webp",
+   "unknowns": [
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-11",
+   "found_at": "2026-12-11T23:08:06+00:00"
+  },
+  {
+   "path": "/building/8-patchin-place-new_york/3r",
+   "url": "https://streeteasy.com/building/8-patchin-place-new_york/3r",
+   "address": "8 Patchin Place #3R",
+   "area": "Greenwich Village",
+   "rent": 3645,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-18",
+   "listed": "2026-12-11",
+   "walk_min": 12,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Fireplace",
+    "Private outdoor space",
+    "Hardwood floors",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/c622a3f8ac4f973b94dba49792b16f46-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-11",
+   "found_at": "2026-12-11T23:08:06+00:00"
+  },
   {
    "path": "craigslist:8014563837",
    "url": "https://www.craigslist.org/view/d/new-york-stunning-chelsea-1br-brand-new/2kppne7GBoAzu1h5fVAd3n",
