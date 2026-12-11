@@ -1972,6 +1972,18 @@
         "$3,850 1-bed, West Village (Compass)",
         "12/8: tour requested on StreetEasy (Wed 12pm); agent offers a showing today 5-6pm and asks move-in date"
       ]
+    },
+    {
+      "address": "110 West 32nd Street",
+      "unit": "3L",
+      "state": "tour_requested",
+      "date": "2026-12-10",
+      "time": null,
+      "notes": [
+        "$4,600 1-bed, Midtown South (Corcoran)",
+        "12/10: tour requested on StreetEasy (Fri 12pm or anytime)",
+        "12/11: agent offered Sun 12/13 1-2pm or Mon 12/14 12-1:30pm; not answered yet"
+      ]
     }
   ],
   "buildings": [
