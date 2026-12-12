@@ -1,6 +1,126 @@
 {
- "checked_at": "2026-12-11T23:05:56+00:00",
+ "checked_at": "2026-12-12T14:06:07+00:00",
  "listings": [
+  {
+   "path": "/building/222-west-16-street-new_york/1w",
+   "url": "https://streeteasy.com/building/222-west-16-street-new_york/1w",
+   "address": "222 West 16th Street #1W",
+   "area": "Chelsea",
+   "rent": 3249,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-01-01",
+   "listed": "2026-12-11",
+   "walk_min": 2,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Hardwood floors",
+    "Shared outdoor space",
+    "Fios available",
+    "Laundry"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/65aad0fc1743aab4fe892001f74f673f-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-12",
+   "found_at": "2026-12-12T14:08:47+00:00"
+  },
+  {
+   "path": "/building/243-west-21-street-new_york/1a",
+   "url": "https://streeteasy.com/building/243-west-21-street-new_york/1a",
+   "address": "243 West 21st Street #1A",
+   "area": "Chelsea",
+   "rent": 2975,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-05",
+   "listed": "2026-12-11",
+   "walk_min": 7,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Hardwood floors",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/5e8eacf4b86bf73333fa44c83eb2b60e-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-12",
+   "found_at": "2026-12-12T14:08:47+00:00"
+  },
+  {
+   "path": "/building/247-west-21-street-new_york/4b",
+   "url": "https://streeteasy.com/building/247-west-21-street-new_york/4b",
+   "address": "247 West 21st Street #4B",
+   "area": "Chelsea",
+   "rent": 3595,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-05",
+   "listed": "2026-12-11",
+   "walk_min": 7,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Hardwood floors",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/5e8eacf4b86bf73333fa44c83eb2b60e-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-12",
+   "found_at": "2026-12-12T14:08:47+00:00"
+  },
+  {
+   "path": "/building/ruby-chelsea/n11k",
+   "url": "https://streeteasy.com/building/ruby-chelsea/n11k",
+   "address": "244 West 29th Street #N11K",
+   "area": "Chelsea",
+   "rent": 4686,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-02-22",
+   "listed": "2026-12-11",
+   "walk_min": 14,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Washer dryer",
+    "Bike room",
+    "Childrens playroom",
+    "Concierge",
+    "Shared outdoor space"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/a7f3640710be2d48085fa1947c5e9b26-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-12",
+   "found_at": "2026-12-12T14:08:47+00:00"
+  },
   {
    "path": "craigslist:8014584945",
    "url": "https://www.craigslist.org/view/d/new-york-pre-war-chelsea-studio-24hr/c49LL4W61PEhtf5FSpoPmj",
