@@ -1,6 +1,33 @@
 {
- "checked_at": "2026-12-12T14:06:07+00:00",
+ "checked_at": "2026-12-12T18:05:55+00:00",
  "listings": [
+  {
+   "path": "/building/8-jones-street-new_york/6d",
+   "url": "https://streeteasy.com/building/8-jones-street-new_york/6d",
+   "address": "8 Jones Street #6D",
+   "area": "West Village",
+   "rent": 3995,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-11",
+   "listed": "2026-12-11",
+   "walk_min": 17,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/d0f1a868f61e2ef3d11ea29c4ebc2575-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-12",
+   "found_at": "2026-12-12T18:07:33+00:00"
+  },
   {
    "path": "/building/222-west-16-street-new_york/1w",
    "url": "https://streeteasy.com/building/222-west-16-street-new_york/1w",
