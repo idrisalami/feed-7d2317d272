@@ -1,6 +1,96 @@
 {
- "checked_at": "2026-12-12T18:05:55+00:00",
+ "checked_at": "2026-12-12T23:05:59+00:00",
  "listings": [
+  {
+   "path": "/building/922-broadway-new_york/340",
+   "url": "https://streeteasy.com/building/922-broadway-new_york/340",
+   "address": "15 East 21st Street #340",
+   "area": "Flatiron",
+   "rent": 3995,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-09",
+   "listed": "2026-12-12",
+   "walk_min": 18,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Hardwood floors",
+    "Washer dryer",
+    "Fios available",
+    "Doorman"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/963988fb885c10eb04da5822644093ed-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-12",
+   "found_at": "2026-12-12T23:08:05+00:00"
+  },
+  {
+   "path": "/building/229-sullivan-street-new_york/3c",
+   "url": "https://streeteasy.com/building/229-sullivan-street-new_york/3c",
+   "address": "229 Sullivan Street #3C",
+   "area": "Greenwich Village",
+   "rent": 3700,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-10",
+   "listed": "2026-12-12",
+   "walk_min": 22,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Fios available",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/f37d21a7f9b64d1f488c861dfeea6fb4-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-12",
+   "found_at": "2026-12-12T23:08:05+00:00"
+  },
+  {
+   "path": "/building/26-east-13-street-new_york/6g",
+   "url": "https://streeteasy.com/building/26-east-13-street-new_york/6g",
+   "address": "26 East 13th Street #6G",
+   "area": "Greenwich Village",
+   "rent": 3800,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-01-01",
+   "listed": "2026-12-12",
+   "walk_min": 15,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Hardwood floors",
+    "Elevator",
+    "Fios available",
+    "Package room",
+    "Doorman"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/8778757e82d13aec9168b0f50ed09ac8-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-12",
+   "found_at": "2026-12-12T23:08:05+00:00"
+  },
   {
    "path": "/building/8-jones-street-new_york/6d",
    "url": "https://streeteasy.com/building/8-jones-street-new_york/6d",
