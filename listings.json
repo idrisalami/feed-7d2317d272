@@ -1,6 +1,37 @@
 {
- "checked_at": "2026-12-13T18:05:58+00:00",
+ "checked_at": "2026-12-13T23:06:01+00:00",
  "listings": [
+  {
+   "path": "/building/28-west-26-street-new_york/3c",
+   "url": "https://streeteasy.com/building/28-west-26-street-new_york/3c",
+   "address": "28 West 26th Street #3C",
+   "area": "NoMad",
+   "rent": 4000,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-01-01",
+   "listed": "2026-12-13",
+   "walk_min": 18,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Dishwasher",
+    "Hardwood floors",
+    "Elevator",
+    "Laundry",
+    "Shared outdoor space"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/e64fa863f947133125ce1ff9fc19e058-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-13",
+   "found_at": "2026-12-13T23:08:15+00:00"
+  },
   {
    "path": "/building/328-west-12-street-new_york/3s",
    "url": "https://streeteasy.com/building/328-west-12-street-new_york/3s",
