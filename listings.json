@@ -1,6 +1,35 @@
 {
- "checked_at": "2026-12-13T14:05:58+00:00",
+ "checked_at": "2026-12-13T18:05:58+00:00",
  "listings": [
+  {
+   "path": "/building/328-west-12-street-new_york/3s",
+   "url": "https://streeteasy.com/building/328-west-12-street-new_york/3s",
+   "address": "328 West 12th Street #3S",
+   "area": "West Village",
+   "rent": 4500,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-10",
+   "listed": "2026-12-12",
+   "walk_min": 9,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Hardwood floors",
+    "View",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/7136819fb94fc16f6326f36e081438c8-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-13",
+   "found_at": "2026-12-13T18:07:58+00:00"
+  },
   {
    "path": "/building/310-west-22-street-new_york/2b",
    "url": "https://streeteasy.com/building/310-west-22-street-new_york/2b",
