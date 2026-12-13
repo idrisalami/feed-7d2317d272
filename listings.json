@@ -1,6 +1,66 @@
 {
- "checked_at": "2026-12-12T23:05:59+00:00",
+ "checked_at": "2026-12-13T14:05:58+00:00",
  "listings": [
+  {
+   "path": "/building/310-west-22-street-new_york/2b",
+   "url": "https://streeteasy.com/building/310-west-22-street-new_york/2b",
+   "address": "310 West 22nd Street #2B",
+   "area": "Chelsea",
+   "rent": 3400,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-15",
+   "listed": "2026-12-10",
+   "walk_min": 7,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "View",
+    "Hardwood floors",
+    "Doorman"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/b17d4fd7efaec5aecc884692bb9c54e5-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-13",
+   "found_at": "2026-12-13T14:08:11+00:00"
+  },
+  {
+   "path": "/building/ten23-500-west-23rd-street-new_york/04c",
+   "url": "https://streeteasy.com/building/ten23-500-west-23rd-street-new_york/04c",
+   "address": "500 West 23rd Street #4C",
+   "area": "West Chelsea",
+   "rent": 4444,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": 475,
+   "available": "2026-12-18",
+   "listed": "2026-12-12",
+   "walk_min": 14,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Private outdoor space",
+    "Central ac",
+    "Dishwasher",
+    "Washer dryer",
+    "Concierge",
+    "Shared outdoor space"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/292083ed00abdae314a6b1e624707ba5-p_e.webp",
+   "unknowns": [
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-13",
+   "found_at": "2026-12-13T14:08:11+00:00"
+  },
   {
    "path": "/building/922-broadway-new_york/340",
    "url": "https://streeteasy.com/building/922-broadway-new_york/340",
