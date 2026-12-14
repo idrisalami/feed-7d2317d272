@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T14:08:18.421830+00:00",
+ "checked_at": "2026-12-14T18:06:11.565163+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -182,7 +182,7 @@
    "landlord": "The Olivia",
    "page": "https://theolivianyc.com/availabilities/",
    "ok": true,
-   "units_listed": 2,
+   "units_listed": 3,
    "matches": 1
   }
  ],
@@ -409,7 +409,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10085523616/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10085752505/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
