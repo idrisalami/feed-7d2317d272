@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14T18:06:11.565163+00:00",
+ "checked_at": "2026-12-14T23:06:09.056196+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -86,7 +86,7 @@
    "landlord": "Stonehenge",
    "page": "https://www.stonehengenyc.com/apartments",
    "ok": true,
-   "units_listed": 0,
+   "units_listed": 1,
    "matches": 0
   },
   {
@@ -255,7 +255,7 @@
    "floor": 4,
    "rent": 4418,
    "rent_note": "incl. required monthly fees · 12-month lease",
-   "available": "2026-12-16",
+   "available": "2026-12-15",
    "available_now": false,
    "url": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line/apartment/NY834-NY834-001-461",
    "walk_min": 22,
@@ -409,7 +409,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10085752505/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10086038848/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
