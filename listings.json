@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-13T23:06:01+00:00",
+ "checked_at": "2026-12-14T14:05:57+00:00",
  "listings": [
   {
    "path": "/building/28-west-26-street-new_york/3c",
@@ -95,8 +95,8 @@
    "url": "https://streeteasy.com/building/ten23-500-west-23rd-street-new_york/04c",
    "address": "500 West 23rd Street #4C",
    "area": "West Chelsea",
-   "rent": 4444,
-   "prev_rent": null,
+   "rent": 4369,
+   "prev_rent": 4444,
    "beds": 0,
    "baths": 1.0,
    "sqft": 475,
