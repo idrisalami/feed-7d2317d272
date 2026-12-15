@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-15T14:06:06.830042+00:00",
+ "checked_at": "2026-12-15T18:06:15.244397+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -173,9 +173,8 @@
    "building": "The Chelsea Grande",
    "landlord": "Hakimian",
    "page": "https://www.hakimian.com/?page=listings&bid=B460",
-   "ok": true,
-   "units_listed": 0,
-   "matches": 0
+   "ok": false,
+   "error": "HTTPError"
   },
   {
    "building": "The Olivia",
@@ -409,7 +408,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10086821909/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10087051639/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
