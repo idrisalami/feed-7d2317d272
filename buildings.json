@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T14:06:01.581364+00:00",
+ "checked_at": "2026-12-16T18:06:05.895745+00:00",
  "sources": [
   {
    "building": "AVA High Line",
@@ -117,8 +117,9 @@
    "building": "Chelsea 29",
    "landlord": "Ironstate",
    "page": "https://ironstate.com/property/chelsea-29/",
-   "ok": false,
-   "error": "ParseError"
+   "ok": true,
+   "units_listed": 2,
+   "matches": 0
   },
   {
    "building": "The Sierra Chelsea",
@@ -164,9 +165,8 @@
    "building": "Maverick Chelsea",
    "landlord": "Greystar",
    "page": "https://225west28th.com/availability/",
-   "ok": true,
-   "units_listed": 0,
-   "matches": 0
+   "ok": false,
+   "error": "ParseError"
   },
   {
    "building": "The Chelsea Grande",
@@ -180,8 +180,9 @@
    "building": "The Olivia",
    "landlord": "The Olivia",
    "page": "https://theolivianyc.com/availabilities/",
-   "ok": false,
-   "error": "ParseError"
+   "ok": true,
+   "units_listed": 3,
+   "matches": 0
   }
  ],
  "units": [
@@ -369,7 +370,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10088061821/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10088193943/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
