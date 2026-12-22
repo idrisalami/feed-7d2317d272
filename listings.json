@@ -2,6 +2,32 @@
  "checked_at": "2026-12-14T14:05:57+00:00",
  "listings": [
   {
+   "path": "corcoran:112701147",
+   "url": "https://www.corcoran.com/listing/for-rent/321-w-29th-street-4a-manhattan-ny-10001/vow/112701147/regionId/1",
+   "address": "321 West 29th Street #4A",
+   "area": "Chelsea",
+   "rent": 4000,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": null,
+   "listed": "2026-12-22",
+   "walk_min": 15,
+   "no_fee": false,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": "https://media-cloud.corcoranlabs.com/ListingFullAPI/TrestleIdx/535742/45123714",
+   "unknowns": [
+    "size unknown",
+    "available date unknown"
+   ],
+   "first_seen": "2026-12-22",
+   "found_at": "2026-12-22T18:16:24.165126+00:00",
+   "source": "corcoran"
+  },
+  {
    "path": "craigslist:8019484272",
    "url": "https://www.craigslist.org/view/d/new-york-no-fee-gorg-vill-studio-elev/eBrr5gTjS2FZZ9QFR1mBDT",
    "address": "NO FEE-GORG E VILL STUDIO-ELEV/LNDRY-SPAC LIV RM-SEP LG KIT-DW-VIEW-AC",
@@ -1909,8 +1935,8 @@
    "url": "https://www.corcoran.com/listing/for-rent/west-village/24092478/ad/2325309/regionId/1",
    "address": "West Village (address hidden)",
    "area": "West Village",
-   "rent": 3800,
-   "prev_rent": null,
+   "rent": 3750,
+   "prev_rent": 3800,
    "beds": 1,
    "baths": 1,
    "sqft": null,
