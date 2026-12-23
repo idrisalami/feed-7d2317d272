@@ -2,6 +2,32 @@
  "checked_at": "2026-12-14T14:05:57+00:00",
  "listings": [
   {
+   "path": "corcoran:112721409",
+   "url": "https://www.corcoran.com/listing/for-rent/321-w-29th-street-3d-manhattan-ny-10001/vow/112721409/regionId/1",
+   "address": "321 West 29th Street #3D",
+   "area": "Chelsea",
+   "rent": 4000,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": null,
+   "listed": "2026-12-22",
+   "walk_min": 15,
+   "no_fee": false,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": "https://media-cloud.corcoranlabs.com/ListingFullAPI/TrestleIdx/535791/45221618",
+   "unknowns": [
+    "size unknown",
+    "available date unknown"
+   ],
+   "first_seen": "2026-12-23",
+   "found_at": "2026-12-23T23:06:44.213728+00:00",
+   "source": "corcoran"
+  },
+  {
    "path": "craigslist:8020092546",
    "url": "https://www.craigslist.org/view/d/new-york-something-special-west-village/3XAevxkX9aPhvxJq4Cjxmq",
    "address": "💐Something Special | West Village 1-Bed",
