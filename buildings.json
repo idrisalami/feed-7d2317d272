@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-25T14:06:06.545531+00:00",
+ "checked_at": "2026-12-25T18:06:01.942636+00:00",
  "sources": [
   {
    "building": "AVA High Line",
    "landlord": "AvalonBay",
    "page": "https://www.avaloncommunities.com/new-york/new-york-city-apartments/ava-high-line",
    "ok": true,
-   "units_listed": 22,
+   "units_listed": 21,
    "matches": 11
   },
   {
@@ -447,7 +447,7 @@
    "rent_note": null,
    "available": null,
    "available_now": true,
-   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10099747977/",
+   "url": "https://www.thesierrachelsea.com/apartments/ny/new-york/floor-plans#/floorplans/10099915241/",
    "walk_min": 6,
    "area": "Chelsea",
    "first_seen": "2026-11-30",
