@@ -2,6 +2,33 @@
  "checked_at": "2026-12-14T14:05:57+00:00",
  "listings": [
   {
+   "path": "craigslist:8021333919",
+   "url": "https://www.craigslist.org/view/d/new-york-no-fee-beautfl-spac-loft/cM8N8RazUP1yHHCRZf7eEs",
+   "address": "NO FEE-BEAUTFL SPAC LOFT STUDIO-DM/ELEV/LNDRY-LG LIV RM-SS KIT-DINE-DW",
+   "area": "Murray Hill",
+   "rent": 4250,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": null,
+   "sqft": null,
+   "available": null,
+   "listed": "2026-12-25",
+   "walk_min": 20,
+   "no_fee": true,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": null,
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "available date unknown",
+    "no unit number — may duplicate another listing"
+   ],
+   "first_seen": "2026-12-26",
+   "found_at": "2026-12-26T14:06:59.050986+00:00",
+   "source": "craigslist"
+  },
+  {
    "path": "corcoran:24121092",
    "url": "https://www.corcoran.com/listing/for-rent/west-village/24121092/ad/2325884/regionId/1",
    "address": "West Village (address hidden)",
