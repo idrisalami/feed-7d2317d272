@@ -2,6 +2,32 @@
  "checked_at": "2026-12-14T14:05:57+00:00",
  "listings": [
   {
+   "path": "corcoran:24121092",
+   "url": "https://www.corcoran.com/listing/for-rent/west-village/24121092/ad/2325884/regionId/1",
+   "address": "West Village (address hidden)",
+   "area": "West Village",
+   "rent": 3950,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1,
+   "sqft": null,
+   "available": "2026-12-19",
+   "listed": "2026-12-19",
+   "walk_min": 17,
+   "no_fee": false,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": "https://media-cloud.corcoranlabs.com/AdAPI/NewTaxi/2325884/mediarouting.vestahub.com/Media/164231939",
+   "unknowns": [
+    "size unknown",
+    "address hidden — may duplicate a StreetEasy listing"
+   ],
+   "first_seen": "2026-12-26",
+   "found_at": "2026-12-26T14:06:16.373204+00:00",
+   "source": "corcoran"
+  },
+  {
    "path": "corcoran:112721409",
    "url": "https://www.corcoran.com/listing/for-rent/321-w-29th-street-3d-manhattan-ny-10001/vow/112721409/regionId/1",
    "address": "321 West 29th Street #3D",
