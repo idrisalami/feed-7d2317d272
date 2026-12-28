@@ -2,6 +2,32 @@
  "checked_at": "2026-12-14T14:05:57+00:00",
  "listings": [
   {
+   "path": "corcoran:24000547",
+   "url": "https://www.corcoran.com/listing/for-rent/290-west-11th-street-c-manhattan-ny-10014/24000547/regionId/1",
+   "address": "290 West 11th Street #C",
+   "area": "West Village",
+   "rent": 3995,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1,
+   "sqft": null,
+   "available": "2026-08-25",
+   "listed": "2026-08-25",
+   "walk_min": 8,
+   "no_fee": false,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": "https://media-cloud.corcoranlabs.com/ListingFullAPI/NewTaxi/10349028/mediarouting.vestahub.com/Media/164227162",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "listed 125 days ago"
+   ],
+   "first_seen": "2026-12-28",
+   "found_at": "2026-12-28T14:06:21.293781+00:00",
+   "source": "corcoran"
+  },
+  {
    "path": "craigslist:8021333919",
    "url": "https://www.craigslist.org/view/d/new-york-no-fee-beautfl-spac-loft/cM8N8RazUP1yHHCRZf7eEs",
    "address": "NO FEE-BEAUTFL SPAC LOFT STUDIO-DM/ELEV/LNDRY-LG LIV RM-SS KIT-DINE-DW",
