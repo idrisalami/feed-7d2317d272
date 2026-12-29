@@ -2,6 +2,34 @@
  "checked_at": "2026-12-14T14:05:57+00:00",
  "listings": [
   {
+   "path": "craigslist:8023051635",
+   "url": "https://www.craigslist.org/view/d/new-york-beautiful-1br-1ba-apartment/7YwfUHW2TwMb7zCZyZ31fG",
+   "address": "🏡 BEAUTIFUL 1BR / 1BA APARTMENT 🌟 PRIME WEST VILLAGE LOCATION ✨",
+   "area": "West Village",
+   "rent": 3950,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": null,
+   "available": null,
+   "listed": "2026-12-29",
+   "walk_min": 17,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": null,
+   "unknowns": [
+    "size unknown",
+    "available date unknown",
+    "no-fee status unknown",
+    "no unit number — may duplicate another listing"
+   ],
+   "first_seen": "2026-12-29",
+   "found_at": "2026-12-29T23:07:24.362582+00:00",
+   "source": "craigslist"
+  },
+  {
    "path": "craigslist:8022664800",
    "url": "https://www.craigslist.org/view/d/new-york-stunning-chelsea-1br-brand-new/5gDtUk14SkQ4uGRSdKScMj",
    "address": "Stunning Chelsea 1BR | Brand New Reno | W/D | Designer Kitchen",
