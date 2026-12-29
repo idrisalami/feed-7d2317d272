@@ -2,6 +2,34 @@
  "checked_at": "2026-12-14T14:05:57+00:00",
  "listings": [
   {
+   "path": "craigslist:8022664800",
+   "url": "https://www.craigslist.org/view/d/new-york-stunning-chelsea-1br-brand-new/5gDtUk14SkQ4uGRSdKScMj",
+   "address": "Stunning Chelsea 1BR | Brand New Reno | W/D | Designer Kitchen",
+   "area": "Chelsea",
+   "rent": 4495,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": null,
+   "sqft": null,
+   "available": null,
+   "listed": "2026-12-28",
+   "walk_min": 3,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [],
+   "photo": null,
+   "unknowns": [
+    "size unknown",
+    "available date unknown",
+    "no-fee status unknown",
+    "no unit number — may duplicate another listing"
+   ],
+   "first_seen": "2026-12-29",
+   "found_at": "2026-12-29T14:07:08.983704+00:00",
+   "source": "craigslist"
+  },
+  {
    "path": "corcoran:24125668",
    "url": "https://www.corcoran.com/listing/for-rent/chelsea-hudson-yards/24125668/ad/2325938/regionId/1",
    "address": "Chelsea/Hudson Yards (address hidden)",
