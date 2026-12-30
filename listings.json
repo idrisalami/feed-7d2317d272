@@ -1,6 +1,188 @@
 {
- "checked_at": "2026-12-30T14:06:10+00:00",
+ "checked_at": "2026-12-30T18:05:59+00:00",
  "listings": [
+  {
+   "path": "/building/45-carmine-street-new_york/1bb",
+   "url": "https://streeteasy.com/building/45-carmine-street-new_york/1bb",
+   "address": "45 Carmine Street #1BB",
+   "area": "West Village",
+   "rent": 4850,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-15",
+   "listed": "2026-12-14",
+   "walk_min": 19,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "Dishwasher",
+    "View",
+    "Hardwood floors",
+    "Elevator"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/b9e73275409e3e4cb3862ce3fc16a96d-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T18:07:51+00:00"
+  },
+  {
+   "path": "/building/5-morton-street-new_york/2a",
+   "url": "https://streeteasy.com/building/5-morton-street-new_york/2a",
+   "address": "5 Morton Street #2A",
+   "area": "West Village",
+   "rent": 3950,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-22",
+   "listed": "2026-12-25",
+   "walk_min": 17,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "Hardwood floors",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/dc330246181f6cc7ca487ef1b36ecaed-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T18:07:51+00:00"
+  },
+  {
+   "path": "/building/6-jones-street-new_york/1c",
+   "url": "https://streeteasy.com/building/6-jones-street-new_york/1c",
+   "address": "6 Jones Street #1C",
+   "area": "West Village",
+   "rent": 3600,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-14",
+   "listed": "2026-12-14",
+   "walk_min": 17,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "Dishwasher",
+    "View",
+    "Hardwood floors",
+    "Private outdoor space",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/ce3d11190c9724f46b476a05725198a1-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T18:07:51+00:00"
+  },
+  {
+   "path": "/building/290-west-11-street-new_york/d",
+   "url": "https://streeteasy.com/building/290-west-11-street-new_york/d",
+   "address": "290 West 11th Street #D",
+   "area": "West Village",
+   "rent": 3995,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-01-01",
+   "listed": "2026-12-14",
+   "walk_min": 8,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "Fireplace",
+    "Private outdoor space",
+    "View",
+    "Hardwood floors",
+    "Shared outdoor space",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/968a4336036fdd9442eb2a55936268ee-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T18:07:51+00:00"
+  },
+  {
+   "path": "/building/67-8-avenue-new_york/11",
+   "url": "https://streeteasy.com/building/67-8-avenue-new_york/11",
+   "address": "67 8th Avenue #11",
+   "area": "West Village",
+   "rent": 4000,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-01-01",
+   "listed": "2026-12-08",
+   "walk_min": 3,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "Dishwasher",
+    "Furnished",
+    "View",
+    "Hardwood floors",
+    "Loft",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/3e86a3bdc2de5efddad328e1256e3b0e-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T18:07:51+00:00"
+  },
+  {
+   "path": "/building/41-bedford-street-new_york/3a",
+   "url": "https://streeteasy.com/building/41-bedford-street-new_york/3a",
+   "address": "41 Bedford Street #3A",
+   "area": "West Village",
+   "rent": 4000,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-01-15",
+   "listed": "2026-12-14",
+   "walk_min": 19,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "Hardwood floors",
+    "Fios available",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/28a3293619ea228d9fcb9db2c194c18e-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T18:07:51+00:00"
+  },
   {
    "path": "/building/the-carteret/418",
    "url": "https://streeteasy.com/building/the-carteret/418",
@@ -952,8 +1134,8 @@
    "url": "https://streeteasy.com/building/8-jones-street-new_york/6d",
    "address": "8 Jones Street #6D",
    "area": "West Village",
-   "rent": 3995,
-   "prev_rent": null,
+   "rent": 3895,
+   "prev_rent": 3995,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
@@ -11596,8 +11778,8 @@
    "url": "https://streeteasy.com/building/165-christopher-street-new_york/lqq",
    "address": "165 Christopher Street #LQQ",
    "area": "West Village",
-   "rent": 4000,
-   "prev_rent": 4500,
+   "rent": 3850,
+   "prev_rent": 4000,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
