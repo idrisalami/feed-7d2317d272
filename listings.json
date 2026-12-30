@@ -1,6 +1,215 @@
 {
- "checked_at": "2026-12-30T18:05:59+00:00",
+ "checked_at": "2026-12-30T23:06:10+00:00",
  "listings": [
+  {
+   "path": "/building/49-west-16-street-new_york/aa",
+   "url": "https://streeteasy.com/building/49-west-16-street-new_york/aa",
+   "address": "49 West 16th Street #AA",
+   "area": "Flatiron",
+   "rent": 4410,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": 475,
+   "available": "2026-12-26",
+   "listed": "2026-12-26",
+   "walk_min": 9,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "Dishwasher",
+    "Furnished",
+    "Hardwood floors",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/c004faa500105adfa8047fae8277486b-p_e.webp",
+   "unknowns": [
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T23:08:35+00:00"
+  },
+  {
+   "path": "/building/96-5-avenue-new_york/7p",
+   "url": "https://streeteasy.com/building/96-5-avenue-new_york/7p",
+   "address": "96 5th Avenue #7P",
+   "area": "Flatiron",
+   "rent": 4750,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-19",
+   "listed": "2026-12-19",
+   "walk_min": 11,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "Central ac",
+    "Dishwasher",
+    "Doorman",
+    "Elevator",
+    "Fios available",
+    "Laundry"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/f01d06a2a6dc73c6f61b137b2976ae61-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T23:08:35+00:00"
+  },
+  {
+   "path": "/building/193_195-bleecker-street-new_york/15",
+   "url": "https://streeteasy.com/building/193_195-bleecker-street-new_york/15",
+   "address": "193 Bleecker Street #15",
+   "area": "Greenwich Village",
+   "rent": 3500,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-01-08",
+   "listed": "2026-12-28",
+   "walk_min": 22,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "View",
+    "Dishwasher",
+    "Hardwood floors",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/50a5b5052561191197be6f03df277be6-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T23:08:35+00:00"
+  },
+  {
+   "path": "/building/25-west-13-street-new_york/2as",
+   "url": "https://streeteasy.com/building/25-west-13-street-new_york/2as",
+   "address": "25 West 13th Street #2AS",
+   "area": "Greenwich Village",
+   "rent": 3995,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": 500,
+   "available": "2026-12-28",
+   "listed": "2026-12-29",
+   "walk_min": 11,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Hardwood floors",
+    "Bike room",
+    "Doorman",
+    "Elevator",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/c32a8a687ca2a8b609be5edce199a33b-p_e.webp",
+   "unknowns": [
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T23:08:35+00:00"
+  },
+  {
+   "path": "/building/203-bleecker-street-new_york/12",
+   "url": "https://streeteasy.com/building/203-bleecker-street-new_york/12",
+   "address": "203 Bleecker Street #12",
+   "area": "Greenwich Village",
+   "rent": 4000,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-02-01",
+   "listed": "2026-12-30",
+   "walk_min": 21,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "View",
+    "Hardwood floors",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/1ea16be5d2bd75e2b597c9cb74c7e760-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T23:08:35+00:00"
+  },
+  {
+   "path": "/building/2-east-12-street-new_york/two",
+   "url": "https://streeteasy.com/building/2-east-12-street-new_york/two",
+   "address": "2 East 12th Street #TWO",
+   "area": "Greenwich Village",
+   "rent": 4250,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2026-12-25",
+   "listed": "2026-12-25",
+   "walk_min": 16,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": false,
+   "amenities": [
+    "Private outdoor space",
+    "Dishwasher",
+    "Fios available"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/51fe0654ac0788607eac5d01b5c7a4bc-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T23:08:35+00:00"
+  },
+  {
+   "path": "/building/27-east-13-street-new_york/2h",
+   "url": "https://streeteasy.com/building/27-east-13-street-new_york/2h",
+   "address": "27 East 13th Street #2H",
+   "area": "Greenwich Village",
+   "rent": 4300,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-01-01",
+   "listed": "2026-12-30",
+   "walk_min": 15,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Fios available",
+    "Laundry",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/5a9a732e14a7af5379bb2cca44771e62-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2026-12-30",
+   "found_at": "2026-12-30T23:08:35+00:00"
+  },
   {
    "path": "/building/45-carmine-street-new_york/1bb",
    "url": "https://streeteasy.com/building/45-carmine-street-new_york/1bb",
@@ -1102,8 +1311,8 @@
    "url": "https://streeteasy.com/building/26-east-13-street-new_york/6g",
    "address": "26 East 13th Street #6G",
    "area": "Greenwich Village",
-   "rent": 3800,
-   "prev_rent": null,
+   "rent": 3600,
+   "prev_rent": 3800,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
@@ -7365,8 +7574,8 @@
    "url": "https://streeteasy.com/building/117-west-13-street-new_york/41",
    "address": "117 West 13th Street #41",
    "area": "Greenwich Village",
-   "rent": 4900,
-   "prev_rent": null,
+   "rent": 4700,
+   "prev_rent": 4900,
    "beds": 0,
    "baths": 1.0,
    "sqft": null,
