@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T23:06:10+00:00",
+ "checked_at": "2026-12-31T14:06:02+00:00",
  "listings": [
   {
    "path": "/building/49-west-16-street-new_york/aa",
@@ -10502,8 +10502,8 @@
    "url": "https://streeteasy.com/building/ava-high-line/1438",
    "address": "525 West 28th Street #1438",
    "area": "West Chelsea",
-   "rent": 4435,
-   "prev_rent": 4715,
+   "rent": 4330,
+   "prev_rent": 4435,
    "beds": 0,
    "baths": 1.0,
    "sqft": 543,
