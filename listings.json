@@ -1,6 +1,67 @@
 {
- "checked_at": "2026-12-31T14:06:02+00:00",
+ "checked_at": "2027-01-01T14:06:09+00:00",
  "listings": [
+  {
+   "path": "/building/140-west-19-street-new_york/6c",
+   "url": "https://streeteasy.com/building/140-west-19-street-new_york/6c",
+   "address": "140 West 19th Street #6C",
+   "area": "Chelsea",
+   "rent": 4250,
+   "prev_rent": null,
+   "beds": 0,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-02-03",
+   "listed": "2027-01-01",
+   "walk_min": 8,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Private outdoor space",
+    "Central ac",
+    "Dishwasher",
+    "Hardwood floors",
+    "Elevator",
+    "Laundry"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/637cfb92c0bb3031a014e48af3d9b5af-p_e.webp",
+   "unknowns": [
+    "studio size unknown – check floor plan",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2027-01-01",
+   "found_at": "2027-01-01T14:07:42+00:00"
+  },
+  {
+   "path": "/building/111-west-16-street-new_york/6o",
+   "url": "https://streeteasy.com/building/111-west-16-street-new_york/6o",
+   "address": "111 West 16th Street #6O",
+   "area": "Chelsea",
+   "rent": 4429,
+   "prev_rent": null,
+   "beds": 1,
+   "baths": 1.0,
+   "sqft": null,
+   "available": "2027-02-01",
+   "listed": "2027-01-01",
+   "walk_min": 7,
+   "no_fee": null,
+   "owner_direct": false,
+   "urgent": true,
+   "amenities": [
+    "Elevator",
+    "Laundry",
+    "Live in super"
+   ],
+   "photo": "https://photos.zillowstatic.com/fp/8f3d16c9bba19cf5c620aa52046aeb59-p_e.webp",
+   "unknowns": [
+    "size unknown",
+    "no-fee status unknown"
+   ],
+   "first_seen": "2027-01-01",
+   "found_at": "2027-01-01T14:07:42+00:00"
+  },
   {
    "path": "corcoran:24127831",
    "url": "https://www.corcoran.com/listing/for-rent/212-west-16th-street-2r-manhattan-ny-10011/24127831/regionId/1",
